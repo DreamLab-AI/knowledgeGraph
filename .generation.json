@@ -1,22 +1,22 @@
 {
   "built_by": {
     "name": "ontomark-compile",
-    "version": "0.10.0"
+    "version": "0.11.0"
   },
-  "id": "visionGraph@870a4f12e4547b6c2994a12c3b970047a2359777",
-  "commit": "870a4f12e4547b6c2994a12c3b970047a2359777",
+  "id": "visionGraph@1073b4ba45d75751630764f169a6d76931aa3289",
+  "commit": "1073b4ba45d75751630764f169a6d76931aa3289",
   "dirty": false,
   "content_digest": "78eb75b4980569bb9786a3cb95b018538abd57d76adea24d38a6db97973db1cf",
-  "ontology_digest": "sha256-12-26fa57743e99",
-  "generated_at": "2026-11-29T09:16:21.622178+00:00",
+  "ontology_digest": "sha256-12-0669aaa37d02",
+  "generated_at": "2026-11-29T11:02:11.667865+00:00",
   "class_count": 9276,
   "page_count": 9276,
   "vocabulary_version": 3,
   "artifacts": [
     {
       "name": "certificate/asserted.tsv",
-      "sha256": "ff1b7447fc2e0be1c9c1368ab8d6bf1a066486d61c0bab344682b130e6c9f613",
-      "bytes": 60587905
+      "sha256": "f14615c8466c56bc5c506262e7ed316d07efe07c33ad9b012f6706f75875afa3",
+      "bytes": 60736988
     },
     {
       "name": "certificate/derivations.tsv",
@@ -25,18 +25,23 @@
     },
     {
       "name": "certificate/asserted.sha256",
-      "sha256": "13e8a945abf4ccbd056b8558f691c40ecf07b09470e079291d5c524a0a24b3ce",
+      "sha256": "50f5b93e8cf41c4923e68b1fd0d4f52f3236839df51b452375f5b447eb5c0448",
       "bytes": 65
     },
     {
       "name": "certificate/scope.tsv",
-      "sha256": "ef140b16cc3e23779e54a49e581aded84bf4f073f7b60123251a8751e08a832b",
+      "sha256": "595b52e2e2941d85e238b1f974927cc3ccafaa26776cc849bdb772f44eec7d16",
       "bytes": 179
     },
     {
       "name": "data/ontology.ttl",
-      "sha256": "162a84bab981b088c9b93297832ccd0de2c00822bb6675ea697d9022f55580d2",
-      "bytes": 22103911
+      "sha256": "54d889a51025aa05ee3f15015655d20f444bb27a59a1bfae751c3f0a2f1d1e87",
+      "bytes": 22146585
+    },
+    {
+      "name": "data/ontology-dl.ttl",
+      "sha256": "8caa18219cd506d3f3da02fc59b988421d5b52f558f5b72ed00821b314410427",
+      "bytes": 22146438
     },
     {
       "name": "data/history.ttl",
@@ -45,17 +50,17 @@
     },
     {
       "name": "data/ontology-inferred.ttl",
-      "sha256": "1ea83b36a423dd3c8fd76c9f0faba9ba08adaf44397eb29d7b587fe511476339",
+      "sha256": "ddde3f00b37bd8ba3715aad00cef3b72c3d4a28ad7ff26fa85dd207bc4a89547",
       "bytes": 3875960
     },
     {
       "name": "data/scaffold-index.json",
-      "sha256": "545c606d4b91e1c9e5af2cfb54bdff47cb038bc682d2da088e269d75b6372003",
+      "sha256": "056d11e2c47863238fb8847fcd68e1bebc7e570b190518d41859c0cc5296102c",
       "bytes": 12581004
     },
     {
       "name": "data/prose-index.json",
-      "sha256": "78acaf8f6cc39ab907283d5994ab5f98e426f800335c44c47fe7f91a22e755ab",
+      "sha256": "eb0566644b7185aa7c99e27c453052eaf61664cf6a481d9877f86e1372709d8a",
       "bytes": 4140997
     },
     {
@@ -140800,7 +140805,7 @@
     },
     {
       "name": "okf/index.md",
-      "sha256": "4b4c048718a9d292b357687f5ac3713110c8b83e940c779a26937d18e6c2d8d2",
+      "sha256": "ba1de6ee98239893de8cc83fdb3f361a5755b197f9728aef477eb82f674fec79",
       "bytes": 868966
     },
     {
@@ -234425,8 +234430,8 @@
     },
     {
       "name": "data/.generation.json",
-      "sha256": "0a01f570e2184c8056f2365440d749656f4f905523fcfa2936f2ce0a2e6e4be7",
-      "bytes": 3601
+      "sha256": "a72cedafcff79f4077f04214499ab433f97f7db9ef2279a1fd4f6be2158a92c2",
+      "bytes": 3755
     }
   ]
 }
