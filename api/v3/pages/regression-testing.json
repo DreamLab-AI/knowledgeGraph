@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:unit-testing",
-        "label": "Unit Testing"
-      },
-      {
         "id": "urn:ngm:class:integration-testing",
         "label": "Integration Testing"
       }
@@ -97,6 +93,10 @@
       {
         "id": "urn:ngm:class:observability",
         "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:unit-testing",
+        "label": "Unit Testing"
       }
     ]
   },
@@ -152,6 +152,10 @@
         "label": "System Testing"
       },
       {
+        "id": "urn:ngm:class:unit-testing",
+        "label": "Unit Testing"
+      },
+      {
         "id": "urn:ngm:class:code-generation",
         "label": "Code Generation"
       },
@@ -166,10 +170,6 @@
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:programming-language",
-        "label": "Programming Language"
       }
     ],
     "requires": [

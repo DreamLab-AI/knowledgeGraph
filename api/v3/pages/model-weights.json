@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:weight-matrix",
         "label": "Weight Matrix"
-      },
-      {
-        "id": "urn:ngm:class:bias",
-        "label": "Bias"
       }
     ],
     "requires": [
@@ -142,6 +138,10 @@
       {
         "id": "urn:ngm:class:model-serialisation",
         "label": "Model Serialisation"
+      },
+      {
+        "id": "urn:ngm:class:bias",
+        "label": "Bias"
       }
     ]
   },

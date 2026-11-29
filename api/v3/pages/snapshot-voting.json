@@ -412,6 +412,26 @@
       "slug": "decentralised-web"
     },
     {
+      "id": "urn:ngm:class:digital-signature",
+      "label": "Digital Signature",
+      "slug": "digital-signature"
+    },
+    {
+      "id": "urn:ngm:class:voting-system",
+      "label": "Voting System",
+      "slug": "voting-system"
+    },
+    {
+      "id": "urn:ngm:class:asymmetric-encryption",
+      "label": "Asymmetric Encryption",
+      "slug": "asymmetric-encryption"
+    },
+    {
+      "id": "urn:ngm:class:authentication-mechanism",
+      "label": "Authentication Mechanism",
+      "slug": "authentication-mechanism"
+    },
+    {
       "id": "urn:ngm:class:collective-action",
       "label": "Collective Action",
       "slug": "collective-action"
@@ -420,6 +440,11 @@
       "id": "urn:ngm:class:common-pool-resources",
       "label": "Common Pool Resources",
       "slug": "common-pool-resources"
+    },
+    {
+      "id": "urn:ngm:class:cryptographic-primitive",
+      "label": "Cryptographic Primitive",
+      "slug": "cryptographic-primitive"
     },
     {
       "id": "urn:ngm:class:distributed-system",
@@ -457,6 +482,11 @@
       "slug": "peer-to-peer-network"
     },
     {
+      "id": "urn:ngm:class:public-key-cryptosystem",
+      "label": "Public-Key Cryptosystem",
+      "slug": "public-key-cryptosystem"
+    },
+    {
       "id": "urn:ngm:class:sociotechnical-system",
       "label": "Sociotechnical System",
       "slug": "sociotechnical-system"
@@ -465,6 +495,16 @@
       "id": "urn:ngm:class:web-architecture",
       "label": "Web Architecture",
       "slug": "web-architecture"
+    },
+    {
+      "id": "urn:ngm:class:authentication",
+      "label": "Authentication",
+      "slug": "authentication"
+    },
+    {
+      "id": "urn:ngm:class:bc-cryptographic-primitive",
+      "label": "Cryptographic Primitive (Blockchain)",
+      "slug": "bc-cryptographic-primitive"
     },
     {
       "id": "urn:ngm:class:blockchain-entity",
@@ -485,6 +525,11 @@
       "id": "urn:ngm:class:coordination-mechanisms",
       "label": "Coordination Mechanisms",
       "slug": "coordination-mechanisms"
+    },
+    {
+      "id": "urn:ngm:class:cryptography",
+      "label": "Cryptography",
+      "slug": "cryptography"
     },
     {
       "id": "urn:ngm:class:economics",
@@ -527,6 +572,11 @@
       "slug": "resource-management"
     },
     {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -552,6 +602,11 @@
       "slug": "computing-infrastructure"
     },
     {
+      "id": "urn:ngm:class:cryptographic-security",
+      "label": "Cryptographic Security",
+      "slug": "cryptographic-security"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -560,6 +615,11 @@
       "id": "urn:ngm:class:distributed-ledger",
       "label": "Distributed Ledger",
       "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:identity-and-access-management",
+      "label": "Identity and Access Management",
+      "slug": "identity-and-access-management"
     },
     {
       "id": "urn:ngm:class:information-theory",
@@ -575,6 +635,11 @@
       "id": "urn:ngm:class:open-standard",
       "label": "Open Standard",
       "slug": "open-standard"
+    },
+    {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
     },
     {
       "id": "urn:ngm:class:social-science",
@@ -612,6 +677,11 @@
       "slug": "distributed-collaboration"
     },
     {
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
+    },
+    {
       "id": "urn:ngm:class:multi-party-database",
       "label": "Multi-Party Database",
       "slug": "multi-party-database"
@@ -620,6 +690,11 @@
       "id": "urn:ngm:class:sc-standards-and-interop",
       "label": "Standards and Interoperability",
       "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -637,9 +712,19 @@
       "slug": "technical-standard"
     },
     {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:distributed-computing",
@@ -677,6 +762,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -712,19 +802,24 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:data",
-      "label": "Data",
-      "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
     }
   ],
   "inheritedRelations": {
@@ -1064,7 +1159,7 @@
         "label": "Internet Archive"
       },
       {
-        "id": "urn:ngm:class:open-sats",
+        "id": "urn:ngm:class:opensats",
         "label": "OpenSats"
       }
     ],
@@ -1609,12 +1704,24 @@
   ],
   "backlinks": [
     {
+      "slug": "cryptographic-signalling",
+      "label": "Cryptographic Signalling"
+    },
+    {
       "slug": "dao-legal-structures",
       "label": "DAO Legal Structures"
     },
     {
       "slug": "decentralised-governance",
       "label": "Decentralised Governance"
+    },
+    {
+      "slug": "decentralised-voting",
+      "label": "Decentralised Voting"
+    },
+    {
+      "slug": "gasless-governance",
+      "label": "Gasless Governance"
     },
     {
       "slug": "governance-token",

@@ -30,12 +30,8 @@
       "label": "Carbon Credits"
     },
     {
-      "id": "urn:ngm:class:sustainabilityinstrument",
-      "label": "SustainabilityInstrument"
-    },
-    {
-      "id": "urn:ngm:class:environmentalcommodity",
-      "label": "EnvironmentalCommodity"
+      "id": "urn:ngm:class:environmental-certificate",
+      "label": "Environmental Certificate"
     }
   ],
   "entityType": "Class",
@@ -127,6 +123,11 @@
       "slug": "infra-legal-and-regulatory"
     },
     {
+      "id": "urn:ngm:class:sc-governance-and-safety",
+      "label": "Governance and Safety",
+      "slug": "sc-governance-and-safety"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -137,6 +138,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -145,6 +151,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -208,12 +219,12 @@
         "label": "Measurement Reporting and Verification"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       },
       {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       }
     ],
     "enables": [
@@ -246,8 +257,8 @@
         "label": "Scope 3 Emissions Reporting"
       },
       {
-        "id": "urn:ngm:class:blockchain-provenance",
-        "label": "Blockchain Provenance"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       }
     ],
     "dependsOn": [
@@ -398,6 +409,14 @@
       {
         "id": "urn:ngm:class:scalability",
         "label": "Scalability"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -422,16 +441,16 @@
         "label": "Verified Carbon Standard"
       },
       {
+        "id": "urn:ngm:class:interoperability-framework",
+        "label": "Interoperability Framework"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23257-2021",
         "label": "ISO-IEC 23257 2021"
       },
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
       }
     ],
     "partOf": [

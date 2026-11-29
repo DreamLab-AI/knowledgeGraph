@@ -18,7 +18,7 @@ hasPart:
 requires:
   - urn:ngm:class:distance-metric
   - urn:ngm:class:coordinate-system
-  - urn:ngm:class:geometric-primitives
+  - urn:ngm:class:geometric-primitive
   - urn:ngm:class:bounding-box
 enables:
   - urn:ngm:class:level-of-detail

@@ -333,6 +333,11 @@
       "slug": "scientific-machine-learning"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"

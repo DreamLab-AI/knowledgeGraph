@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:consensus-protocol
 hasPart:
-  - urn:ngm:class:mining
   - urn:ngm:class:reward-distribution
 requires:
   - urn:ngm:class:proof-of-work
@@ -47,6 +46,7 @@ relatedTo:
   - urn:ngm:class:51-attack
   - urn:ngm:class:difficulty-adjustment
   - urn:ngm:class:stratum-protocol
+  - urn:ngm:class:mining
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

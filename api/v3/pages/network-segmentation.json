@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:microsegmentation",
         "label": "Microsegmentation"
-      },
-      {
-        "id": "urn:ngm:class:firewall",
-        "label": "Firewall"
       }
     ],
     "requires": [
@@ -110,6 +106,10 @@
       {
         "id": "urn:ngm:class:access-control",
         "label": "Access Control"
+      },
+      {
+        "id": "urn:ngm:class:firewall",
+        "label": "Firewall"
       }
     ]
   },
@@ -158,6 +158,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:firewall",
+        "label": "Firewall"
+      },
+      {
         "id": "urn:ngm:class:intrusion-detection",
         "label": "Intrusion Detection"
       },
@@ -184,10 +188,6 @@
       {
         "id": "urn:ngm:class:threat-intelligence",
         "label": "Threat Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
       }
     ],
     "requires": [

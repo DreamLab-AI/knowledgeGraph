@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:gradient-aggregation
   - urn:ngm:class:all-reduce
   - urn:ngm:class:mini-batch
-  - urn:ngm:class:ring-all-reduce
+  - urn:ngm:class:ring-allreduce
   - urn:ngm:class:gradient-compression
   - urn:ngm:class:gradient-checkpointing
 requires:

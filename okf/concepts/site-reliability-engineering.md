@@ -13,7 +13,7 @@ hasPart:
   - urn:ngm:class:service-level-objective
   - urn:ngm:class:error-budget
   - urn:ngm:class:toil-reduction
-  - urn:ngm:class:postmortem
+  - urn:ngm:class:post-mortem
 requires:
   - urn:ngm:class:observability
   - urn:ngm:class:monitoring

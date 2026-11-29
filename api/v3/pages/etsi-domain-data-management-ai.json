@@ -323,6 +323,36 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:standardisation",
+      "label": "Standardisation",
+      "slug": "standardisation"
+    },
+    {
+      "id": "urn:ngm:class:standards",
+      "label": "Standards",
+      "slug": "standards"
+    },
+    {
+      "id": "urn:ngm:class:metaverse",
+      "label": "Metaverse",
+      "slug": "metaverse"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:multiverse",
+      "label": "Multiverse",
+      "slug": "multiverse"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     }
   ],
   "inheritedRelations": {
@@ -686,6 +716,18 @@
       {
         "id": "urn:ngm:class:knowledge-organization-system",
         "label": "Knowledge Organisation System"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:multiverse",
+        "label": "Multiverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [

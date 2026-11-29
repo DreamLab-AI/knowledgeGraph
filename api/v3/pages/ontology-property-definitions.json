@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:ontology-structure",
-        "label": "Ontology Structure"
-      },
-      {
         "id": "urn:ngm:class:ontology-definition",
         "label": "Ontology Definition"
       }
@@ -83,6 +79,10 @@
       {
         "id": "urn:ngm:class:owl-class-hierarchy",
         "label": "OWL Class Hierarchy"
+      },
+      {
+        "id": "urn:ngm:class:ontology-structure",
+        "label": "Ontology Structure"
       }
     ]
   },
@@ -149,8 +149,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       }
     ],
     "requires": [

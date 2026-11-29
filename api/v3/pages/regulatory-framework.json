@@ -132,8 +132,8 @@
         "label": "Policy"
       },
       {
-        "id": "urn:ngm:class:international-agreements",
-        "label": "International Agreements"
+        "id": "urn:ngm:class:international-agreement",
+        "label": "International Agreement"
       }
     ],
     "contrastsWith": [

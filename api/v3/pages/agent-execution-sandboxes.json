@@ -442,6 +442,16 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
@@ -470,11 +480,6 @@
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",

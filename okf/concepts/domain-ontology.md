@@ -64,7 +64,7 @@ uses:
   - urn:ngm:class:sparql
   - urn:ngm:class:tableaux-reasoning
   - urn:ngm:class:prot-g
-  - urn:ngm:class:ontology-design-patterns
+  - urn:ngm:class:ontology-design-pattern
 supports:
   - urn:ngm:class:linked-open-data
   - urn:ngm:class:clinical-decision-support

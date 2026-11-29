@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:aztec-network",
         "label": "Aztec Network"
-      },
-      {
-        "id": "urn:ngm:class:aztec",
-        "label": "Aztec Connect"
       }
     ],
     "requires": [
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:cryptographic-commitment",
         "label": "Cryptographic Commitment"
+      },
+      {
+        "id": "urn:ngm:class:aztec",
+        "label": "Aztec Connect"
       }
     ]
   },
@@ -234,14 +234,39 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:open-standard",
       "label": "Open Standard",
       "slug": "open-standard"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -257,11 +282,6 @@
       "id": "urn:ngm:class:technical-standard",
       "label": "Technical Standard",
       "slug": "technical-standard"
-    },
-    {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -641,8 +661,8 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       }
     ],
     "partOf": [

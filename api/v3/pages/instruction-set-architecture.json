@@ -167,10 +167,6 @@
         "label": "Cache"
       },
       {
-        "id": "urn:ngm:class:computer-hardware",
-        "label": "Computer Hardware"
-      },
-      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
@@ -193,6 +189,10 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:cloud-storage",
+        "label": "Cloud Storage"
       }
     ],
     "requires": [
@@ -445,6 +445,10 @@
         "label": "Computer Architecture"
       },
       {
+        "id": "urn:ngm:class:computer-hardware",
+        "label": "Computer Hardware"
+      },
+      {
         "id": "urn:ngm:class:edge-computing",
         "label": "Edge Computing"
       },
@@ -467,10 +471,6 @@
       {
         "id": "urn:ngm:class:throughput",
         "label": "Throughput"
-      },
-      {
-        "id": "urn:ngm:class:distributed-computing",
-        "label": "Distributed Computing"
       }
     ]
   },

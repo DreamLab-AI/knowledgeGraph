@@ -364,6 +364,16 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:compliance-management",
+      "label": "Compliance Management",
+      "slug": "compliance-management"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -372,6 +382,21 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -442,20 +467,20 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-participation",
+        "label": "Stakeholder Participation"
+      },
+      {
         "id": "urn:ngm:class:audit",
         "label": "Audit and Oversight"
-      },
-      {
-        "id": "urn:ngm:class:executive-sponsorship",
-        "label": "Executive Sponsorship"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
       }
     ],
     "enables": [
@@ -480,16 +505,16 @@
         "label": "Regulatory Compliance"
       },
       {
-        "id": "urn:ngm:class:resource-management",
-        "label": "Resource Management"
+        "id": "urn:ngm:class:collective-action",
+        "label": "Collective Action"
       },
       {
-        "id": "urn:ngm:class:risk-management",
-        "label": "Risk Management"
+        "id": "urn:ngm:class:coordination",
+        "label": "Coordination"
       },
       {
-        "id": "urn:ngm:class:strategic-alignment",
-        "label": "Strategic Alignment"
+        "id": "urn:ngm:class:legitimacy",
+        "label": "Legitimacy"
       }
     ],
     "dependsOn": [
@@ -500,6 +525,22 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
+      },
+      {
+        "id": "urn:ngm:class:jurisdiction",
+        "label": "Jurisdiction"
+      },
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modeling"
       }
     ],
     "implements": [
@@ -522,12 +563,32 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "Transparency"
+      },
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Data Protection by Design"
+      },
+      {
+        "id": "urn:ngm:class:privacy-requirements",
+        "label": "Privacy Requirements"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security Obligations"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:self-regulation",
         "label": "Self-Regulation"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -552,10 +613,6 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -566,12 +623,28 @@
       {
         "id": "urn:ngm:class:decentralised-autonomous-organisation",
         "label": "Decentralised Autonomous Organisation"
+      },
+      {
+        "id": "urn:ngm:class:internet-governance",
+        "label": "Internet Governance"
       }
     ],
     "uses": [
       {
+        "id": "urn:ngm:class:policy-enforcement",
+        "label": "Policy Enforcement"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:bias-detection-methods",
+        "label": "Bias Detection"
+      },
+      {
+        "id": "urn:ngm:class:failure-mode-analysis",
+        "label": "Failure Mode Analysis"
       }
     ],
     "supports": [
@@ -586,6 +659,26 @@
       {
         "id": "urn:ngm:class:scalability",
         "label": "Scalability"
+      },
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:trust-framework",
+        "label": "Trust Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-trust",
+        "label": "Stakeholder Trust"
       }
     ],
     "standardizedBy": [
@@ -598,12 +691,16 @@
         "label": "UK Corporate Governance Code"
       },
       {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
-      },
-      {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
+      },
+      {
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD Principles on AI"
+      },
+      {
+        "id": "urn:ngm:class:cobit",
+        "label": "COBIT"
       },
       {
         "id": "urn:ngm:class:itil",
@@ -616,16 +713,20 @@
       {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:institutional-framework",
         "label": "Institutional Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-risk-management",
+        "label": "Enterprise Risk Management"
       }
     ],
     "relatedTo": [
@@ -650,16 +751,16 @@
         "label": "Stewardship"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:change-management",
-        "label": "Change Management"
+        "id": "urn:ngm:class:algorithmic-accountability",
+        "label": "Algorithmic Accountability"
       },
       {
         "id": "urn:ngm:class:corporate-governance",
         "label": "Corporate Governance"
+      },
+      {
+        "id": "urn:ngm:class:institutional-trust",
+        "label": "Institutional Trust"
       }
     ]
   },
@@ -1127,8 +1228,20 @@
   ],
   "backlinks": [
     {
+      "slug": "compliance-programs",
+      "label": "Compliance Programs"
+    },
+    {
       "slug": "instant-value-settlement",
       "label": "Instant value settlement"
+    },
+    {
+      "slug": "international-law",
+      "label": "International Law"
+    },
+    {
+      "slug": "legal-risk-management",
+      "label": "Legal Risk Management"
     },
     {
       "slug": "lightning-network",
@@ -1137,6 +1250,10 @@
     {
       "slug": "policy-enforcement",
       "label": "Policy Enforcement"
+    },
+    {
+      "slug": "regulatory-governance",
+      "label": "Regulatory Governance"
     },
     {
       "slug": "stablecoin-regulation",

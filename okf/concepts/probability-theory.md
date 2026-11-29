@@ -40,7 +40,7 @@ bridgesTo:
 supports:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:graphical-model
-  - urn:ngm:class:bayesian-networks
+  - urn:ngm:class:bayesian-network
 partOf:
   - urn:ngm:class:measure-theory
 relatedTo:

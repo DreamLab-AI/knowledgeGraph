@@ -171,6 +171,26 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-technology",
+      "label": "Digital Technology",
+      "slug": "digital-technology"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     }
   ],
   "inheritedRelations": {

@@ -9,7 +9,7 @@ maturity: established
 quality: 0.6
 is-a:
   - urn:ngm:class:dc-protocol-and-infra
-  - urn:ngm:class:real-time-communication-protocol
+  - urn:ngm:class:real-time-communication
   - urn:ngm:class:peer-to-peer-network-protocol
 hasPart:
   - urn:ngm:class:ice-protocol

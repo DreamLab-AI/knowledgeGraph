@@ -19,7 +19,7 @@ requires:
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:web-socket
   - urn:ngm:class:activitystreams-vocabulary
-  - urn:ngm:class:event-schemas
+  - urn:ngm:class:event-schema
 enables:
   - urn:ngm:class:anomaly-detection
   - urn:ngm:class:real-time-monitoring

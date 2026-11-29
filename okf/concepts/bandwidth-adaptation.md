@@ -9,7 +9,7 @@ maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:dc-protocol-and-infra
-  - urn:ngm:class:network-quality-of-service
+  - urn:ngm:class:quality-of-service
   - urn:ngm:class:real-time-transport-optimisation
   - urn:ngm:class:adaptive-bitrate-streaming
   - urn:ngm:class:congestion-control

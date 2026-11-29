@@ -72,10 +72,6 @@
         "label": "PDDL"
       },
       {
-        "id": "urn:ngm:class:task-and-motion-planning",
-        "label": "Task and Motion Planning"
-      },
-      {
         "id": "urn:ngm:class:world-model",
         "label": "World Model"
       },
@@ -314,6 +310,10 @@
       {
         "id": "urn:ngm:class:motion-planning",
         "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:task-and-motion-planning",
+        "label": "Task and Motion Planning"
       }
     ]
   },

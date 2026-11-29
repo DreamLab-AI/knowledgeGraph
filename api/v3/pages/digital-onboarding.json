@@ -134,6 +134,11 @@
       "slug": "trust-establishment"
     },
     {
+      "id": "urn:ngm:class:authentication",
+      "label": "Authentication",
+      "slug": "authentication"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -217,6 +222,16 @@
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
+    },
+    {
+      "id": "urn:ngm:class:identity-and-access-management",
+      "label": "Identity and Access Management",
+      "slug": "identity-and-access-management"
+    },
+    {
+      "id": "urn:ngm:class:information-security",
+      "label": "Information Security",
+      "slug": "information-security"
     },
     {
       "id": "urn:ngm:class:sc-governance-and-safety",
@@ -630,6 +645,10 @@
       {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       },
       {
         "id": "urn:ngm:class:system-architecture",

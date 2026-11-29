@@ -82,10 +82,6 @@
         "label": "Demographic Parity"
       },
       {
-        "id": "urn:ngm:class:group-vs-individual-fairness",
-        "label": "Individual Fairness"
-      },
-      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
@@ -108,6 +104,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:algorithmic-accountability",
+        "label": "Algorithmic Accountability"
       }
     ],
     "requires": [
@@ -270,6 +270,10 @@
         "label": "Fairness Auditing Tools"
       },
       {
+        "id": "urn:ngm:class:group-vs-individual-fairness",
+        "label": "Individual Fairness"
+      },
+      {
         "id": "urn:ngm:class:intersectional-fairness",
         "label": "Intersectional Fairness"
       },
@@ -280,10 +284,6 @@
       {
         "id": "urn:ngm:class:transparency",
         "label": "Transparency"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

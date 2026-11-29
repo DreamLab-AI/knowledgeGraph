@@ -124,8 +124,8 @@
         "label": "Instant Settlements"
       },
       {
-        "id": "urn:ngm:class:microtransactions",
-        "label": "Microtransactions"
+        "id": "urn:ngm:class:microtransaction",
+        "label": "Microtransaction"
       },
       {
         "id": "urn:ngm:class:content-monetisation",
@@ -768,8 +768,8 @@
       "label": "Instant Settlements"
     },
     {
-      "slug": "microtransactions",
-      "label": "Microtransactions"
+      "slug": "microtransaction",
+      "label": "Microtransaction"
     },
     {
       "slug": "oma3",

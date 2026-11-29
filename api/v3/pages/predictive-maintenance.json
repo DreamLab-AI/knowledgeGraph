@@ -372,14 +372,34 @@
       "slug": "artificial-intelligence-core"
     },
     {
+      "id": "urn:ngm:class:condition-monitoring",
+      "label": "Condition Monitoring",
+      "slug": "condition-monitoring"
+    },
+    {
       "id": "urn:ngm:class:internet-of-things",
       "label": "Internet of Things",
       "slug": "internet-of-things"
     },
     {
+      "id": "urn:ngm:class:reliability-engineering",
+      "label": "Reliability Engineering",
+      "slug": "reliability-engineering"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -390,6 +410,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -594,12 +619,12 @@
         "label": "Traditional SCADA"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:quality-engineering",
+        "label": "Quality Engineering"
       },
       {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
+        "id": "urn:ngm:class:safety-engineering",
+        "label": "Safety Engineering"
       }
     ],
     "bridgesTo": [
@@ -742,6 +767,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:industrial-io-t",
+        "label": "Industrial IoT"
       }
     ],
     "relatedTo": [
@@ -1071,12 +1100,20 @@
       "label": "anomaly detection"
     },
     {
+      "slug": "asset-health-management",
+      "label": "Asset Health Management"
+    },
+    {
       "slug": "cold-chain-monitoring",
       "label": "Cold Chain Monitoring"
     },
     {
       "slug": "collision-detection",
       "label": "Collision Detection"
+    },
+    {
+      "slug": "condition-based-maintenance",
+      "label": "Condition-Based Maintenance"
     },
     {
       "slug": "construction-digital-twin",
@@ -1109,6 +1146,10 @@
     {
       "slug": "iot-sensor",
       "label": "IoT Sensor"
+    },
+    {
+      "slug": "maintenance-strategy",
+      "label": "Maintenance Strategy"
     },
     {
       "slug": "mechanical-component",

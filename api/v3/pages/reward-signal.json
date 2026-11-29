@@ -30,12 +30,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:reward-function",
-        "label": "Reward Function"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:agent",
@@ -96,6 +91,10 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:reward-function",
+        "label": "Reward Function"
       }
     ]
   },

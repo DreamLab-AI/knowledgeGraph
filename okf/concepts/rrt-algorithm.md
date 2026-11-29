@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:robo-navigation-and-planning
   - urn:ngm:class:path-planning
   - urn:ngm:class:path-planning
-  - urn:ngm:class:sampling-based-method
+  - urn:ngm:class:sampling-based-planning
   - urn:ngm:class:rrt-star
   - urn:ngm:class:rrt-connect
   - urn:ngm:class:informed-rrt-star

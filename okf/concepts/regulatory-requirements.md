@@ -27,7 +27,7 @@ dependsOn:
   - urn:ngm:class:legislation
 contrastsWith:
   - urn:ngm:class:self-regulation
-  - urn:ngm:class:voluntary-standards
+  - urn:ngm:class:voluntary-standard
 bridgesTo:
   - urn:ngm:class:ai-governance
   - urn:ngm:class:data-sovereignty

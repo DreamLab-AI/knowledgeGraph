@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:evaluation-harness
 hasPart:
   - urn:ngm:class:swe-bench
-  - urn:ngm:class:web-arena
+  - urn:ngm:class:webarena
   - urn:ngm:class:gaia-benchmark
   - urn:ngm:class:osworld
   - urn:ngm:class:agent-bench

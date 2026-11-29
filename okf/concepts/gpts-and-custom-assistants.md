@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:llm-application
   - urn:ngm:class:conversational-ai-system
-  - urn:ngm:class:retrieval-augmented-generation-system
   - urn:ngm:class:no-code-platform
   - urn:ngm:class:ai-productivity-tool
 hasPart:

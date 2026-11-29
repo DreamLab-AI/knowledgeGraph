@@ -17,7 +17,6 @@ hasPart:
   - urn:ngm:class:cost-sensitive-learning
   - urn:ngm:class:smote
   - urn:ngm:class:focal-loss
-  - urn:ngm:class:ensemble-methods
 requires:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:precision-recall-curve
@@ -77,6 +76,7 @@ relatedTo:
   - urn:ngm:class:data-augmentation
   - urn:ngm:class:concept-drift
   - urn:ngm:class:algorithmic-fairness
+  - urn:ngm:class:ensemble-methods
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 

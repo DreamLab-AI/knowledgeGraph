@@ -9,8 +9,6 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:data-management
-hasPart:
-  - urn:ngm:class:data-provenance
 requires:
   - urn:ngm:class:data-catalogue
   - urn:ngm:class:data-pipeline
@@ -47,6 +45,7 @@ relatedTo:
   - urn:ngm:class:data-lineage-tracking
   - urn:ngm:class:data-contracts
   - urn:ngm:class:data-mesh
+  - urn:ngm:class:data-provenance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

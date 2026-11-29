@@ -357,14 +357,14 @@
       "slug": "design-thinking"
     },
     {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
-    },
-    {
       "id": "urn:ngm:class:knowledge-representation",
       "label": "Knowledge Representation",
       "slug": "knowledge-representation"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
     }
   ],
   "inheritedRelations": {
@@ -554,8 +554,8 @@
         "label": "Fairness"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:database-schema",
+        "label": "Database Schema"
       }
     ],
     "uses": [
@@ -863,6 +863,14 @@
     {
       "slug": "computer-use-and-browser-agents",
       "label": "Computer Use and Browser Agents"
+    },
+    {
+      "slug": "semantic-representation",
+      "label": "Semantic Representation"
+    },
+    {
+      "slug": "user-interface-model",
+      "label": "User Interface Model"
     },
     {
       "slug": "webdriver-bidi",

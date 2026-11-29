@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "emerging",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:reasoning",
-        "label": "Reasoning"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -93,6 +88,10 @@
       {
         "id": "urn:ngm:class:interpretability",
         "label": "Interpretability"
+      },
+      {
+        "id": "urn:ngm:class:reasoning",
+        "label": "Reasoning"
       }
     ]
   },
@@ -289,8 +288,8 @@
         "label": "Few-Shot Exemplar"
       },
       {
-        "id": "urn:ngm:class:graph-of-thought",
-        "label": "Graph of Thought"
+        "id": "urn:ngm:class:graph-of-thoughts",
+        "label": "Graph of Thoughts"
       },
       {
         "id": "urn:ngm:class:least-to-most-prompting",

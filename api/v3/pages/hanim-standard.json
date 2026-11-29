@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:cross-platform-avatars",
-        "label": "Cross-Platform Avatars"
+        "id": "urn:ngm:class:cross-platform-avatar",
+        "label": "Cross-Platform Avatar"
       }
     ],
     "dependsOn": [],
@@ -323,8 +323,8 @@
   },
   "wikilinks": [
     {
-      "slug": "cross-platform-avatars",
-      "label": "Cross-Platform Avatars"
+      "slug": "cross-platform-avatar",
+      "label": "Cross-Platform Avatar"
     },
     {
       "slug": "animation-standard",

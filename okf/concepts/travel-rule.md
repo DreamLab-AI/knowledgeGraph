@@ -78,7 +78,7 @@ supports:
   - urn:ngm:class:law-enforcement-access
   - urn:ngm:class:ofac-compliance
   - urn:ngm:class:sanctions-enforcement
-  - urn:ngm:class:financial-intelligence-units
+  - urn:ngm:class:financial-intelligence-unit
   - urn:ngm:class:de-risking-prevention
 standardizedBy:
   - urn:ngm:class:eba

@@ -40,7 +40,7 @@ requires:
   - urn:ngm:class:transaction-pool
   - urn:ngm:class:cryptographic-primitive
   - urn:ngm:class:state-database
-  - urn:ngm:class:economic-incentives
+  - urn:ngm:class:economic-incentive
 enables:
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:double-spend-prevention

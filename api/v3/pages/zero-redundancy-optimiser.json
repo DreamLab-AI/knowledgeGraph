@@ -143,8 +143,8 @@
         "label": "Mini-Batch"
       },
       {
-        "id": "urn:ngm:class:ring-all-reduce",
-        "label": "Ring All-Reduce"
+        "id": "urn:ngm:class:ring-allreduce",
+        "label": "Ring-AllReduce"
       },
       {
         "id": "urn:ngm:class:adam-optimiser",

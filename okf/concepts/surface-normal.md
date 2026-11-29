@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:scene-geometry
 hasPart:
   - urn:ngm:class:normal-mapping
-  - urn:ngm:class:point-cloud
 requires:
   - urn:ngm:class:scene-geometry
   - urn:ngm:class:depth-estimation

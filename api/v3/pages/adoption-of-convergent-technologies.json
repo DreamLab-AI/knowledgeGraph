@@ -441,6 +441,11 @@
       "slug": "public-policy"
     },
     {
+      "id": "urn:ngm:class:technology-disruption-dynamics",
+      "label": "Technology Disruption Dynamics",
+      "slug": "technology-disruption-dynamics"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -479,6 +484,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -613,6 +623,14 @@
       {
         "id": "urn:ngm:class:latency-management-protocol",
         "label": "Latency Management"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "implements": [
@@ -647,6 +665,10 @@
         "label": "Enterprise Architecture"
       },
       {
+        "id": "urn:ngm:class:supply-chain-management",
+        "label": "Supply Chain Management"
+      },
+      {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
       },
@@ -657,6 +679,14 @@
       {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -827,16 +857,16 @@
         "label": "Industry 4.0"
       },
       {
+        "id": "urn:ngm:class:technology-adoption",
+        "label": "Technology Adoption"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
       {
         "id": "urn:ngm:class:ai-technique",
         "label": "AI Technique"
-      },
-      {
-        "id": "urn:ngm:class:responsible-ai",
-        "label": "Responsible AI"
       }
     ]
   },
@@ -1250,6 +1280,10 @@
     {
       "slug": "pretraining",
       "label": "Pretraining"
+    },
+    {
+      "slug": "socio-technical-transition",
+      "label": "Socio-Technical Transition"
     },
     {
       "slug": "suggested-reading-order",

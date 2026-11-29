@@ -192,11 +192,6 @@
       "slug": "computer-science"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"

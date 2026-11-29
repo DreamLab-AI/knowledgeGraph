@@ -339,9 +339,19 @@
       "slug": "general-intelligence"
     },
     {
+      "id": "urn:ngm:class:innovation",
+      "label": "Innovation",
+      "slug": "innovation"
+    },
+    {
       "id": "urn:ngm:class:interdisciplinary-science",
       "label": "Interdisciplinary Science",
       "slug": "interdisciplinary-science"
+    },
+    {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:foundation-model",
@@ -357,6 +367,11 @@
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:economic-systems",
+      "label": "Economic Systems",
+      "slug": "economic-systems"
     },
     {
       "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -384,9 +399,24 @@
       "slug": "model"
     },
     {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -736,6 +766,10 @@
         "label": "AI Ecosystem"
       },
       {
+        "id": "urn:ngm:class:digital-economy",
+        "label": "Digital Economy"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
@@ -1073,6 +1107,10 @@
     {
       "slug": "singularity",
       "label": "Singularity"
+    },
+    {
+      "slug": "technology-history",
+      "label": "Technology History"
     }
   ],
   "reviewBinding": {

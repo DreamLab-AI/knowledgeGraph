@@ -366,10 +366,6 @@
         "label": "rb 0067 force torque sensor"
       },
       {
-        "id": "urn:ngm:class:rb-0068-vision-system",
-        "label": "rb 0068 vision system"
-      },
-      {
         "id": "urn:ngm:class:rb-0069-lidar",
         "label": "rb 0069 lidar"
       },
@@ -388,6 +384,10 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:sensor-fusion",
+        "label": "Sensor Fusion"
       }
     ],
     "requires": [
@@ -646,6 +646,10 @@
         "label": "Force Torque Sensor"
       },
       {
+        "id": "urn:ngm:class:rb-0068-vision-system",
+        "label": "rb 0068 vision system"
+      },
+      {
         "id": "urn:ngm:class:odometry",
         "label": "Odometry"
       },
@@ -664,10 +668,6 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ]
   },

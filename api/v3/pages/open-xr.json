@@ -205,6 +205,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:api",
+      "label": "API",
+      "slug": "api"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -230,6 +235,11 @@
       "slug": "infra-legal-and-regulatory"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:specification",
       "label": "Specification",
       "slug": "specification"
@@ -248,6 +258,16 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -326,6 +346,18 @@
         "label": "Intellectual Property Policy"
       },
       {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:serialisation",
+        "label": "Data Serialisation"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -340,18 +372,6 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
-      },
-      {
-        "id": "urn:ngm:class:consensus-process",
-        "label": "Consensus Process"
-      },
-      {
-        "id": "urn:ngm:class:governance-framework",
-        "label": "Governance Framework"
-      },
-      {
-        "id": "urn:ngm:class:reference-implementation",
-        "label": "Reference Implementation"
       }
     ],
     "enables": [
@@ -398,6 +418,14 @@
         "label": "Open Source"
       },
       {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:network-protocol",
+        "label": "Network Protocol"
+      },
+      {
         "id": "urn:ngm:class:stakeholder-participation",
         "label": "Stakeholder Participation"
       },
@@ -424,24 +452,28 @@
         "label": "Royalty-Free Licensing"
       },
       {
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC"
+      },
+      {
+        "id": "urn:ngm:class:graph-ql",
+        "label": "GraphQL"
+      },
+      {
+        "id": "urn:ngm:class:interface",
+        "label": "Interface"
+      },
+      {
+        "id": "urn:ngm:class:rest",
+        "label": "REST"
+      },
+      {
         "id": "urn:ngm:class:best-practice",
         "label": "Best Practice"
       },
       {
         "id": "urn:ngm:class:specification",
         "label": "Specification"
-      },
-      {
-        "id": "urn:ngm:class:technical-requirements",
-        "label": "Technical Requirements"
-      },
-      {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:open-governance",
-        "label": "Open Governance"
       }
     ],
     "contrastsWith": [
@@ -474,8 +506,8 @@
         "label": "Vendor Lock-in"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
       }
     ],
     "bridgesTo": [
@@ -522,28 +554,28 @@
         "label": "Technical Committee"
       },
       {
+        "id": "urn:ngm:class:http",
+        "label": "HTTP"
+      },
+      {
+        "id": "urn:ngm:class:json",
+        "label": "JSON"
+      },
+      {
+        "id": "urn:ngm:class:oauth",
+        "label": "OAuth"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:eye-tracking",
         "label": "Eye Tracking"
-      },
-      {
-        "id": "urn:ngm:class:geospatial-technology",
-        "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
       }
     ],
     "supports": [
@@ -576,8 +608,8 @@
         "label": "Technology Transfer"
       },
       {
-        "id": "urn:ngm:class:certification",
-        "label": "Certification"
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "standardizedBy": [
@@ -610,14 +642,18 @@
         "label": "World Wide Web Consortium"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:interoperability-standard",
+        "label": "Interoperability Standard"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:standards",
         "label": "Standards Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:software-architecture",
+        "label": "Software Architecture"
       },
       {
         "id": "urn:ngm:class:open-standard",
@@ -650,6 +686,10 @@
         "label": "Universal Scene Description"
       },
       {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
         "id": "urn:ngm:class:3-d-file-format",
         "label": "3D File Format"
       },
@@ -664,10 +704,6 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:shader-language",
-        "label": "Shader Language"
       }
     ]
   },

@@ -420,14 +420,29 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:decentralised-finance",
+      "label": "Decentralised Finance",
+      "slug": "decentralised-finance"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
     },
     {
+      "id": "urn:ngm:class:financial-market-infrastructure",
+      "label": "Financial Market Infrastructure",
+      "slug": "financial-market-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment",
       "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:financial-system",
+      "label": "Financial System",
+      "slug": "financial-system"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -628,12 +643,12 @@
         "label": "Web3 Protocol"
       },
       {
-        "id": "urn:ngm:class:byzantine-fault-tolerance",
-        "label": "Byzantine Fault Tolerance"
+        "id": "urn:ngm:class:algorithmic-stablecoin",
+        "label": "Algorithmic Stablecoin"
       },
       {
-        "id": "urn:ngm:class:cap-theorem",
-        "label": "CAP Theorem"
+        "id": "urn:ngm:class:automated-market-maker",
+        "label": "Automated Market Maker"
       }
     ],
     "contrastsWith": [
@@ -650,24 +665,24 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:aml-kyc-compliance",
+        "label": "AML KYC Compliance"
       },
       {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
+        "id": "urn:ngm:class:cefi",
+        "label": "CeFi"
       },
       {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
+        "id": "urn:ngm:class:central-bank",
+        "label": "Central Bank"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:centralised-finance",
+        "label": "Centralised Finance"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:traditional-banking",
+        "label": "Traditional Banking"
       }
     ],
     "bridgesTo": [
@@ -748,28 +763,28 @@
         "label": "Digital Identity"
       },
       {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:asset-registry",
+        "label": "Asset Registry"
       },
       {
-        "id": "urn:ngm:class:microservices",
-        "label": "Microservices"
+        "id": "urn:ngm:class:bitcoin-proof-of-work-protocol-as-money",
+        "label": "Bitcoin As Money"
       },
       {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
+        "id": "urn:ngm:class:blockchain-as-a-service",
+        "label": "Blockchain As A Service"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:blockchain-interoperability",
+        "label": "Blockchain Interoperability"
       },
       {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:carbon-credit-tracking",
+        "label": "Carbon Credit Tracking"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       }
     ],
     "standardizedBy": [
@@ -778,20 +793,32 @@
         "label": "ISO-IEC 23257 2021"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:eip-1559",
+        "label": "EIP-1559"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:fatf-guidance-on-virtual-assets",
+        "label": "FATF Guidance on Virtual Assets"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:iosco-defi-report-2023",
+        "label": "IOSCO DeFi Report 2023"
+      },
+      {
+        "id": "urn:ngm:class:mi-ca",
+        "label": "MiCA"
+      },
+      {
+        "id": "urn:ngm:class:basel-accords",
+        "label": "Basel Accords"
+      },
+      {
+        "id": "urn:ngm:class:financial-stability-board",
+        "label": "Financial Stability Board"
       }
     ],
     "partOf": [
@@ -806,6 +833,10 @@
       {
         "id": "urn:ngm:class:web3",
         "label": "Web3"
+      },
+      {
+        "id": "urn:ngm:class:financial-system",
+        "label": "Financial System"
       }
     ],
     "relatedTo": [
@@ -826,6 +857,10 @@
         "label": "Blockchain Governance"
       },
       {
+        "id": "urn:ngm:class:blockchain-protocol",
+        "label": "Blockchain Protocol"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -836,10 +871,6 @@
       {
         "id": "urn:ngm:class:censorship-resistance",
         "label": "Censorship Resistance"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
       }
     ]
   },
@@ -1559,12 +1590,20 @@
       "label": "Cryptocurrency"
     },
     {
+      "slug": "decentralised-finance-primitive",
+      "label": "Decentralised Finance Primitive"
+    },
+    {
       "slug": "decentralised-finance",
       "label": "decentralised finance"
     },
     {
       "slug": "etsi-domain-virtual-economy",
       "label": "ETSI_Domain_Virtual_Economy"
+    },
+    {
+      "slug": "financial-protocol",
+      "label": "Financial Protocol"
     },
     {
       "slug": "liquidity-pool",
@@ -1597,6 +1636,10 @@
     {
       "slug": "telecollaboration-and-telepresence",
       "label": "Telecollaboration and Telepresence"
+    },
+    {
+      "slug": "trading-venue",
+      "label": "Trading Venue"
     },
     {
       "slug": "virtual-asset",

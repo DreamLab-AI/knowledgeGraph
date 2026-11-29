@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:gpu-architecture",
-        "label": "GPU Architecture"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:memory-bandwidth",
@@ -92,6 +87,10 @@
       {
         "id": "urn:ngm:class:gpu",
         "label": "GPU"
+      },
+      {
+        "id": "urn:ngm:class:gpu-architecture",
+        "label": "GPU Architecture"
       }
     ]
   },

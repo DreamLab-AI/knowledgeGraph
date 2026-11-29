@@ -424,6 +424,11 @@
       "slug": "mathematical-model"
     },
     {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
@@ -587,6 +592,10 @@
       {
         "id": "urn:ngm:class:set-theory",
         "label": "Axiomatic Set Theory"
+      },
+      {
+        "id": "urn:ngm:class:sampling-theory",
+        "label": "Sampling Theory"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
@@ -1260,6 +1269,10 @@
     {
       "slug": "mathematical-model",
       "label": "Mathematical Model"
+    },
+    {
+      "slug": "mathematical-statistics",
+      "label": "Mathematical Statistics"
     },
     {
       "slug": "random-variable",

@@ -545,9 +545,19 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:corporate-governance",
+      "label": "Corporate Governance",
+      "slug": "corporate-governance"
+    },
+    {
       "id": "urn:ngm:class:data-governance",
       "label": "Data Governance",
       "slug": "data-governance"
+    },
+    {
+      "id": "urn:ngm:class:disclosure",
+      "label": "Disclosure",
+      "slug": "disclosure"
     },
     {
       "id": "urn:ngm:class:financial-services",
@@ -573,6 +583,11 @@
       "id": "urn:ngm:class:supervisory-technology",
       "label": "Supervisory Technology",
       "slug": "supervisory-technology"
+    },
+    {
+      "id": "urn:ngm:class:sustainability",
+      "label": "Sustainability",
+      "slug": "sustainability"
     },
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -610,9 +625,24 @@
       "slug": "financial-technology"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:transparency",
+      "label": "Transparency",
+      "slug": "transparency"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -633,6 +663,11 @@
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -779,12 +814,12 @@
         "label": "Financial Market Infrastructure"
       },
       {
-        "id": "urn:ngm:class:organisational-policy",
-        "label": "Organisational Policy"
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
       },
       {
-        "id": "urn:ngm:class:api",
-        "label": "API"
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       }
     ],
     "implements": [
@@ -813,12 +848,12 @@
         "label": "MiCA"
       },
       {
-        "id": "urn:ngm:class:mi-fid-ii",
+        "id": "urn:ngm:class:mifid-ii",
         "label": "MiFID II"
       },
       {
-        "id": "urn:ngm:class:prudential-regulation",
-        "label": "Prudential Regulation"
+        "id": "urn:ngm:class:governance-code",
+        "label": "Governance Code"
       }
     ],
     "contrastsWith": [
@@ -993,6 +1028,10 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:institutional-framework",
+        "label": "Institutional Framework"
+      },
+      {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"
       },
@@ -1015,6 +1054,10 @@
         "label": "Regulatory Technology"
       },
       {
+        "id": "urn:ngm:class:regulatory-reporting",
+        "label": "Regulatory Reporting"
+      },
+      {
         "id": "urn:ngm:class:compliance-monitoring",
         "label": "Compliance Monitoring"
       },
@@ -1029,10 +1072,6 @@
       {
         "id": "urn:ngm:class:stablecoin-regulation",
         "label": "Stablecoin Regulation"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin",
-        "label": "Bitcoin"
       }
     ]
   },
@@ -1652,8 +1691,16 @@
       "label": "Compliance Control"
     },
     {
+      "slug": "corporate-disclosure",
+      "label": "Corporate Disclosure"
+    },
+    {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
+    },
+    {
+      "slug": "non-financial-reporting",
+      "label": "Non-Financial Reporting"
     },
     {
       "slug": "proof-of-stake-sustainability",
@@ -1662,6 +1709,14 @@
     {
       "slug": "regulatory-reporting",
       "label": "Regulatory Reporting"
+    },
+    {
+      "slug": "stakeholder-reporting",
+      "label": "Stakeholder Reporting"
+    },
+    {
+      "slug": "sustainability-disclosure",
+      "label": "Sustainability Disclosure"
     }
   ],
   "reviewBinding": {

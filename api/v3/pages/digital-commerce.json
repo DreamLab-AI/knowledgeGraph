@@ -148,8 +148,8 @@
         "label": "Cryptographic Key Management"
       },
       {
-        "id": "urn:ngm:class:exchange-platforms",
-        "label": "Exchange Platforms"
+        "id": "urn:ngm:class:exchange-platform",
+        "label": "Exchange Platform"
       },
       {
         "id": "urn:ngm:class:smart-contract",

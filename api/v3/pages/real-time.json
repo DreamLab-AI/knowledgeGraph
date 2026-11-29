@@ -222,8 +222,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:general-purpose-operating-systems",
-        "label": "General Purpose Operating Systems"
+        "id": "urn:ngm:class:general-purpose-operating-system",
+        "label": "General-Purpose Operating System"
       },
       {
         "id": "urn:ngm:class:batch-processing",
@@ -404,11 +404,6 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -976,8 +971,8 @@
       "label": "Garbage Collected Runtimes"
     },
     {
-      "slug": "general-purpose-operating-systems",
-      "label": "General Purpose Operating Systems"
+      "slug": "general-purpose-operating-system",
+      "label": "General-Purpose Operating System"
     },
     {
       "slug": "hardware-abstraction-layer",

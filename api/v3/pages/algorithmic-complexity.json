@@ -182,8 +182,8 @@
         "label": "VC Dimension"
       },
       {
-        "id": "urn:ngm:class:approximation-algorithms",
-        "label": "Approximation Algorithms"
+        "id": "urn:ngm:class:approximation-algorithm",
+        "label": "Approximation Algorithm"
       },
       {
         "id": "urn:ngm:class:automata-theory",
@@ -254,8 +254,8 @@
         "label": "Supervised Learning"
       },
       {
-        "id": "urn:ngm:class:approximation-algorithms",
-        "label": "Approximation Algorithms"
+        "id": "urn:ngm:class:approximation-algorithm",
+        "label": "Approximation Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-learning-theory",

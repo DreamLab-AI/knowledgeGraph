@@ -168,8 +168,8 @@
         "label": "Bitcoin-Native DeFi"
       },
       {
-        "id": "urn:ngm:class:confidential-smart-contracts",
-        "label": "Confidential Smart Contracts"
+        "id": "urn:ngm:class:confidential-smart-contract",
+        "label": "Confidential Smart Contract"
       },
       {
         "id": "urn:ngm:class:decentralised-identity",
@@ -489,6 +489,11 @@
       "slug": "executable-code"
     },
     {
+      "id": "urn:ngm:class:layer2",
+      "label": "Layer 2",
+      "slug": "layer2"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
@@ -549,6 +554,11 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:open-standard",
       "label": "Open Standard",
       "slug": "open-standard"
@@ -557,6 +567,16 @@
       "id": "urn:ngm:class:permissionless-asset",
       "label": "Permissionless Asset",
       "slug": "permissionless-asset"
+    },
+    {
+      "id": "urn:ngm:class:smart-contract-platform",
+      "label": "Smart Contract Platform",
+      "slug": "smart-contract-platform"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -579,6 +599,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
@@ -587,6 +612,16 @@
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -614,6 +649,16 @@
       "slug": "technical-standard"
     },
     {
+      "id": "urn:ngm:class:token",
+      "label": "Token",
+      "slug": "token"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -622,16 +667,6 @@
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
-    },
-    {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -644,9 +679,9 @@
       "slug": "specification"
     },
     {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
+      "id": "urn:ngm:class:transferable-right",
+      "label": "Transferable Right",
+      "slug": "transferable-right"
     },
     {
       "id": "urn:ngm:class:concurrent-computing",
@@ -669,11 +704,6 @@
       "slug": "infra-network-and-comms"
     },
     {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
@@ -687,6 +717,16 @@
       "id": "urn:ngm:class:documentation",
       "label": "Documentation",
       "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:data",
@@ -1210,8 +1250,8 @@
       "label": "Colored Coins"
     },
     {
-      "slug": "confidential-smart-contracts",
-      "label": "Confidential Smart Contracts"
+      "slug": "confidential-smart-contract",
+      "label": "Confidential Smart Contract"
     },
     {
       "slug": "consensus",
@@ -1367,7 +1407,7 @@
     },
     {
       "slug": "lightning-channel",
-      "label": "Lightning channel"
+      "label": "Lightning Channel"
     },
     {
       "slug": "lightning-labs",
@@ -1878,6 +1918,10 @@
     {
       "slug": "multi-sig-governance",
       "label": "Multi Sig Governance"
+    },
+    {
+      "slug": "off-chain-protocol",
+      "label": "Off-Chain Protocol"
     }
   ],
   "reviewBinding": {

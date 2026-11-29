@@ -281,7 +281,7 @@
     ],
     "standardizedBy": [
       {
-        "id": "urn:ngm:class:ar-xiv",
+        "id": "urn:ngm:class:arxiv",
         "label": "arXiv"
       },
       {
@@ -836,7 +836,7 @@
       "label": "AlgorithmLayer"
     },
     {
-      "slug": "ar-xiv",
+      "slug": "arxiv",
       "label": "arXiv"
     },
     {

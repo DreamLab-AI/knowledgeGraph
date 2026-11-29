@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:fungible-token
   - urn:ngm:class:erc-20
   - urn:ngm:class:digital-asset
-  - urn:ngm:class:crypto-asset
+  - urn:ngm:class:cryptoasset
   - urn:ngm:class:coordination-primitive
   - urn:ngm:class:voting-instrument
 hasPart:
@@ -23,7 +23,6 @@ hasPart:
   - urn:ngm:class:vesting-schedule
   - urn:ngm:class:voting-power
   - urn:ngm:class:proposal-system
-  - urn:ngm:class:erc-20
   - urn:ngm:class:token-treasury
   - urn:ngm:class:checkpoint-mapping
 requires:
@@ -86,7 +85,7 @@ supports:
   - urn:ngm:class:liquidity-mining
   - urn:ngm:class:meta-governance
   - urn:ngm:class:defi-protocol
-  - urn:ngm:class:retroactive-airdrops
+  - urn:ngm:class:retroactive-airdrop
 standardizedBy:
   - urn:ngm:class:compound-governor-bravo
   - urn:ngm:class:eip-712
@@ -104,6 +103,7 @@ relatedTo:
   - urn:ngm:class:defi-summer
   - urn:ngm:class:retroactive-airdrop
   - urn:ngm:class:whale-plutocracy
+  - urn:ngm:class:erc-20
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

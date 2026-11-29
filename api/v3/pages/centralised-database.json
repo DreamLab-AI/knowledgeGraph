@@ -168,8 +168,8 @@
         "label": "Data Management"
       },
       {
-        "id": "urn:ngm:class:information-system",
-        "label": "Information System"
+        "id": "urn:ngm:class:information-systems",
+        "label": "Information Systems"
       }
     ],
     "relatedTo": [

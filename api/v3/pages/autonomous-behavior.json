@@ -355,6 +355,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:agent",
+      "label": "Agent",
+      "slug": "agent"
+    },
+    {
       "id": "urn:ngm:class:agent-based-modelling",
       "label": "Agent-Based Modelling",
       "slug": "agent-based-modelling"
@@ -390,9 +395,9 @@
       "slug": "workflow-automation"
     },
     {
-      "id": "urn:ngm:class:agent",
-      "label": "Agent",
-      "slug": "agent"
+      "id": "urn:ngm:class:agent-entity",
+      "label": "Agent Entity",
+      "slug": "agent-entity"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -440,11 +445,6 @@
       "slug": "simulation"
     },
     {
-      "id": "urn:ngm:class:agent-entity",
-      "label": "Agent Entity",
-      "slug": "agent-entity"
-    },
-    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
@@ -465,6 +465,16 @@
       "slug": "scientific-machine-learning"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -483,11 +493,6 @@
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -718,16 +723,16 @@
         "label": "Single-Turn Inference"
       },
       {
-        "id": "urn:ngm:class:discrete-event-simulation",
-        "label": "Discrete Event Simulation"
+        "id": "urn:ngm:class:chatbot",
+        "label": "Chatbot"
       },
       {
-        "id": "urn:ngm:class:equation-based-modelling",
-        "label": "Equation-Based Modelling"
+        "id": "urn:ngm:class:digital-assistant-siri-alexa",
+        "label": "Digital Assistant (Siri/Alexa)"
       },
       {
-        "id": "urn:ngm:class:system-dynamics",
-        "label": "System Dynamics"
+        "id": "urn:ngm:class:static-inference-pipeline",
+        "label": "Static Inference Pipeline"
       }
     ],
     "bridgesTo": [
@@ -816,20 +821,20 @@
         "label": "Prompt Injection"
       },
       {
-        "id": "urn:ngm:class:crowd-simulation",
-        "label": "Crowd Simulation"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:customer-service-automation",
+        "label": "Customer Service Automation"
       },
       {
-        "id": "urn:ngm:class:economic-model",
-        "label": "Economic Model"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       },
       {
-        "id": "urn:ngm:class:epidemiological-modelling",
-        "label": "Epidemiological Modelling"
+        "id": "urn:ngm:class:enterprise-workflow",
+        "label": "Enterprise Workflow"
       }
     ],
     "standardizedBy": [
@@ -854,19 +859,23 @@
         "label": "Model Context Protocol"
       },
       {
-        "id": "urn:ngm:class:agent-communication-protocol",
-        "label": "Agent Communication Protocol"
+        "id": "urn:ngm:class:agent2-agent-protocol",
+        "label": "Agent2Agent Protocol"
       },
       {
-        "id": "urn:ngm:class:agent-to-agent-protocol",
-        "label": "Agent-to-Agent Protocol"
+        "id": "urn:ngm:class:fipa-acl-2002",
+        "label": "FIPA-ACL (2002)"
       },
       {
-        "id": "urn:ngm:class:iso-iec-42010",
-        "label": "ISO/IEC 42010"
+        "id": "urn:ngm:class:owasp-llm-top-10-2025",
+        "label": "OWASP LLM Top 10 2025"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:multi-agent-system",
+        "label": "Multi-Agent System"
+      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
@@ -882,10 +891,6 @@
       {
         "id": "urn:ngm:class:computational-social-science",
         "label": "Computational Social Science"
-      },
-      {
-        "id": "urn:ngm:class:multi-agent-system",
-        "label": "Multi-Agent System"
       },
       {
         "id": "urn:ngm:class:ai-system",
@@ -1045,6 +1050,10 @@
     {
       "slug": "autonomous-operation",
       "label": "Autonomous Operation"
+    },
+    {
+      "slug": "goal-directed-behavior",
+      "label": "Goal-Directed Behaviour"
     },
     {
       "slug": "supervised-automation",

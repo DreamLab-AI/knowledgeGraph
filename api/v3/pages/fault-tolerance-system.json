@@ -177,6 +177,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -212,6 +217,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
@@ -230,6 +240,21 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -365,8 +390,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
+        "id": "urn:ngm:class:node-operator",
+        "label": "Node Operator"
       }
     ],
     "implements": [
@@ -527,8 +552,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:tokenised-deposits",
-        "label": "Tokenised Deposits"
+        "id": "urn:ngm:class:tokenised-deposit",
+        "label": "Tokenised Deposit"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -601,6 +626,10 @@
       {
         "id": "urn:ngm:class:computer-science",
         "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "relatedTo": [

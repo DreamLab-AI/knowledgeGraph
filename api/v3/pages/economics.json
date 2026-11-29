@@ -417,6 +417,16 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -686,16 +696,16 @@
         "label": "Information Theory"
       },
       {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
       }
     ],
     "supports": [
@@ -1229,6 +1239,10 @@
     {
       "slug": "prediction-markets",
       "label": "Prediction Markets"
+    },
+    {
+      "slug": "social-science",
+      "label": "Social Science"
     },
     {
       "slug": "supply-and-demand",

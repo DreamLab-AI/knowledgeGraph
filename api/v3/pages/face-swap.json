@@ -279,8 +279,8 @@
         "label": "Virtual Production"
       },
       {
-        "id": "urn:ngm:class:personalised-avatars",
-        "label": "Personalised Avatars"
+        "id": "urn:ngm:class:personalised-avatar",
+        "label": "Personalised Avatar"
       },
       {
         "id": "urn:ngm:class:privacy-anonymisation",
@@ -1062,8 +1062,8 @@
       "label": "Perov et al. 2020 DeepFaceLab"
     },
     {
-      "slug": "personalised-avatars",
-      "label": "Personalised Avatars"
+      "slug": "personalised-avatar",
+      "label": "Personalised Avatar"
     },
     {
       "slug": "privacy-anonymisation",
@@ -1272,8 +1272,16 @@
       "label": "Face Detection"
     },
     {
+      "slug": "face-manipulation",
+      "label": "Face Manipulation"
+    },
+    {
       "slug": "fine-tuning",
       "label": "Fine-Tuning"
+    },
+    {
+      "slug": "identity-transfer",
+      "label": "Identity Transfer"
     },
     {
       "slug": "knowhere-visitor-attention-system",

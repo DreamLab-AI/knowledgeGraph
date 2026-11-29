@@ -26,8 +26,8 @@
       "label": "EnvironmentalAssessment"
     },
     {
-      "id": "urn:ngm:class:sustainabilitymetric",
-      "label": "SustainabilityMetric"
+      "id": "urn:ngm:class:environmental-impact-metric",
+      "label": "Environmental Impact Metric"
     },
     {
       "id": "urn:ngm:class:blockchain-governance",
@@ -214,6 +214,11 @@
       "slug": "bc-network-component"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -269,6 +274,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -292,6 +302,21 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -331,6 +356,22 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:carbon-calculator",
+        "label": "Carbon Calculator"
+      },
+      {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection System"
+      },
+      {
+        "id": "urn:ngm:class:lifecycle-assessment-tool",
+        "label": "Lifecycle Assessment Tool"
+      },
+      {
+        "id": "urn:ngm:class:monitoring-infrastructure",
+        "label": "Monitoring Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:consensus-mechanism",
         "label": "Consensus Mechanism"
       },
@@ -345,22 +386,6 @@
       {
         "id": "urn:ngm:class:voting-mechanism",
         "label": "Voting Mechanism"
-      },
-      {
-        "id": "urn:ngm:class:carbon-accounting",
-        "label": "Carbon Accounting"
-      },
-      {
-        "id": "urn:ngm:class:inventory-data",
-        "label": "Inventory Data"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain",
-        "label": "Supply Chain"
-      },
-      {
-        "id": "urn:ngm:class:system-boundary",
-        "label": "System Boundary"
       }
     ],
     "enables": [
@@ -373,6 +398,18 @@
         "label": "Environmental Sustainability"
       },
       {
+        "id": "urn:ngm:class:carbon-neutrality-planning",
+        "label": "Carbon Neutrality Planning"
+      },
+      {
+        "id": "urn:ngm:class:environmental-optimization",
+        "label": "Environmental Optimization"
+      },
+      {
+        "id": "urn:ngm:class:green-it-compliance",
+        "label": "Green IT Compliance"
+      },
+      {
         "id": "urn:ngm:class:community-alignment",
         "label": "Community Alignment"
       },
@@ -383,21 +420,25 @@
       {
         "id": "urn:ngm:class:protocol-evolution",
         "label": "Protocol Evolution"
-      },
-      {
-        "id": "urn:ngm:class:protocol-upgrade",
-        "label": "Protocol Upgrade"
-      },
-      {
-        "id": "urn:ngm:class:carbon-footprint-assessment",
-        "label": "Carbon Footprint Assessment"
-      },
-      {
-        "id": "urn:ngm:class:circular-economy",
-        "label": "Circular Economy"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
+        "id": "urn:ngm:class:emissions-database",
+        "label": "Emissions Database"
+      },
+      {
+        "id": "urn:ngm:class:energy-metering",
+        "label": "Energy Metering"
+      },
+      {
+        "id": "urn:ngm:class:resource-tracking",
+        "label": "Resource Tracking"
+      },
       {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
@@ -413,22 +454,6 @@
       {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
-      },
-      {
-        "id": "urn:ngm:class:carbon-aware-computing",
-        "label": "Carbon-Aware Computing"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Centre Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
       }
     ],
     "implements": [
@@ -637,6 +662,18 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting System"
+      },
+      {
+        "id": "urn:ngm:class:green-computing-initiative",
+        "label": "Green Computing Initiative"
+      },
+      {
+        "id": "urn:ngm:class:sustainability-framework",
+        "label": "Sustainability Framework"
+      },
+      {
         "id": "urn:ngm:class:sustainability",
         "label": "Sustainability"
       },
@@ -655,18 +692,6 @@
       {
         "id": "urn:ngm:class:network-architecture",
         "label": "Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications-infrastructure",
-        "label": "Telecommunications Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [

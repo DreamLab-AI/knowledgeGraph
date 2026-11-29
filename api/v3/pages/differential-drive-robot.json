@@ -113,6 +113,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:mobile-robot",
+      "label": "Mobile Robot",
+      "slug": "mobile-robot"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -121,6 +126,11 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:robot",
+      "label": "Robot",
+      "slug": "robot"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -199,6 +209,18 @@
         "label": "Navigation"
       },
       {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:obstacle-avoidance",
+        "label": "Obstacle Avoidance"
+      },
+      {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
       },
@@ -213,18 +235,6 @@
       {
         "id": "urn:ngm:class:sensor",
         "label": "Sensor"
-      },
-      {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
-      },
-      {
-        "id": "urn:ngm:class:version-control",
-        "label": "Version Control"
-      },
-      {
-        "id": "urn:ngm:class:discrete-mathematics",
-        "label": "Discrete Mathematics"
       }
     ],
     "enables": [
@@ -237,6 +247,18 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:last-mile-delivery",
+        "label": "Last-Mile Delivery"
+      },
+      {
+        "id": "urn:ngm:class:search-and-rescue-robotics",
+        "label": "Search and Rescue Robotics"
+      },
+      {
+        "id": "urn:ngm:class:warehouse-automation",
+        "label": "Warehouse Automation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-manufacturing",
         "label": "Autonomous Manufacturing"
       },
@@ -247,21 +269,17 @@
       {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
-      },
-      {
-        "id": "urn:ngm:class:precision-manufacturing",
-        "label": "Precision Engineering"
-      },
-      {
-        "id": "urn:ngm:class:smart-manufacturing",
-        "label": "Smart Manufacturing"
-      },
-      {
-        "id": "urn:ngm:class:warehouse-automation",
-        "label": "Warehouse Automation"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:localisation",
+        "label": "Localisation"
+      },
       {
         "id": "urn:ngm:class:feedback-loop",
         "label": "Feedback Loops"
@@ -269,12 +287,32 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
+      },
+      {
+        "id": "urn:ngm:class:power-systems",
+        "label": "Power System"
       }
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:fixed-base-robot",
+        "label": "Fixed-Base Robot"
+      },
+      {
+        "id": "urn:ngm:class:manipulator",
+        "label": "Industrial Manipulator"
+      },
+      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
+      },
+      {
+        "id": "urn:ngm:class:automated-machine",
+        "label": "Automated Machine"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
@@ -287,16 +325,24 @@
     ],
     "bridgesTo": [
       {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:iot-sensor",
@@ -309,14 +355,6 @@
       {
         "id": "urn:ngm:class:machine-learning-engineering",
         "label": "Machine Learning Engineering"
-      },
-      {
-        "id": "urn:ngm:class:security-engineering",
-        "label": "Security Engineering"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       }
     ],
     "uses": [
@@ -337,20 +375,20 @@
         "label": "Computer Vision"
       },
       {
+        "id": "urn:ngm:class:inertial-measurement-unit",
+        "label": "Inertial Measurement Unit"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:natural-language-processing",
         "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "supports": [
@@ -381,6 +419,18 @@
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:ansi-ria-r15-08",
+        "label": "ANSI/RIA R15.08"
+      },
+      {
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373"
+      },
+      {
+        "id": "urn:ngm:class:iec-62061",
+        "label": "IEC 62061"
+      },
+      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
@@ -399,14 +449,6 @@
       {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -417,6 +459,18 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:multi-robot-systems",
+        "label": "Multi-Robot System"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber-Physical System"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       }
     ],
     "relatedTo": [
@@ -449,8 +503,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:autonomous-underwater-vehicle",
+        "label": "Autonomous Underwater Vehicle"
       }
     ]
   },
@@ -584,7 +638,12 @@
       "label": "Wheeled Robot"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "nonholonomic-robot",
+      "label": "Nonholonomic Robot"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

@@ -30,14 +30,6 @@
       "label": "Chaumian Ecash"
     },
     {
-      "id": "urn:ngm:class:bitcoinprivacytools",
-      "label": "BitcoinPrivacyTools"
-    },
-    {
-      "id": "urn:ngm:class:lightningapplications",
-      "label": "LightningApplications"
-    },
-    {
       "id": "urn:ngm:class:bearer-instrument",
       "label": "Bearer Instrument"
     },
@@ -124,8 +116,8 @@
         "label": "Micropayment"
       },
       {
-        "id": "urn:ngm:class:anonymous-payments",
-        "label": "Anonymous Payments"
+        "id": "urn:ngm:class:anonymous-payment",
+        "label": "Anonymous Payment"
       },
       {
         "id": "urn:ngm:class:offline-transactions",
@@ -238,8 +230,8 @@
         "label": "WebSocket"
       },
       {
-        "id": "urn:ngm:class:lightning-invoices",
-        "label": "Lightning Invoices"
+        "id": "urn:ngm:class:lightning-invoice",
+        "label": "Lightning Invoice"
       },
       {
         "id": "urn:ngm:class:nfc-payments",
@@ -467,9 +459,24 @@
       "slug": "cryptographic-protocol"
     },
     {
+      "id": "urn:ngm:class:digital-asset",
+      "label": "Digital Asset",
+      "slug": "digital-asset"
+    },
+    {
+      "id": "urn:ngm:class:digital-currency",
+      "label": "Digital Currency",
+      "slug": "digital-currency"
+    },
+    {
       "id": "urn:ngm:class:cryptography",
       "label": "Cryptography",
       "slug": "cryptography"
+    },
+    {
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
     },
     {
       "id": "urn:ngm:class:cryptographic-security",
@@ -477,9 +484,19 @@
       "slug": "cryptographic-security"
     },
     {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
+    },
+    {
       "id": "urn:ngm:class:security",
       "label": "Security",
       "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:economic-systems",
+      "label": "Economic Systems",
+      "slug": "economic-systems"
     },
     {
       "id": "urn:ngm:class:governance",
@@ -507,6 +524,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -515,6 +537,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -626,32 +658,32 @@
         "label": "Computational Hardness Assumption"
       },
       {
+        "id": "urn:ngm:class:consensus-mechanism",
+        "label": "Consensus Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:distributed-ledger",
+        "label": "Distributed Ledger"
+      },
+      {
+        "id": "urn:ngm:class:oracle",
+        "label": "Oracle"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
       {
         "id": "urn:ngm:class:number-theory",
         "label": "Number Theory"
-      },
-      {
-        "id": "urn:ngm:class:hardware-security-module",
-        "label": "Hardware Security Module"
-      },
-      {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:secure-boot",
-        "label": "Secure Boot"
-      },
-      {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
-      },
-      {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
       }
     ],
     "implements": [
@@ -670,6 +702,10 @@
       {
         "id": "urn:ngm:class:zero-knowledge-proof",
         "label": "Zero-Knowledge Proofs"
+      },
+      {
+        "id": "urn:ngm:class:monetary-policy",
+        "label": "Monetary Policy"
       },
       {
         "id": "urn:ngm:class:blockchain",
@@ -698,20 +734,20 @@
         "label": "Post-Quantum Cryptography"
       },
       {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
+      },
+      {
+        "id": "urn:ngm:class:fiat-currency",
+        "label": "Fiat Currency"
+      },
+      {
+        "id": "urn:ngm:class:physical-asset",
+        "label": "Physical Asset"
+      },
+      {
         "id": "urn:ngm:class:steganography",
         "label": "Steganography"
-      },
-      {
-        "id": "urn:ngm:class:adversarial-machine-learning",
-        "label": "Adversarial Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:attack-vector",
-        "label": "Attack Vector"
-      },
-      {
-        "id": "urn:ngm:class:threat-actor",
-        "label": "Threat Actor"
       }
     ],
     "bridgesTo": [
@@ -838,16 +874,16 @@
         "label": "Post-Quantum Cryptography Standards"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:erc-20",
+        "label": "ERC-20"
       },
       {
-        "id": "urn:ngm:class:iso-27001",
-        "label": "ISO 27001"
+        "id": "urn:ngm:class:erc-721",
+        "label": "ERC-721"
       },
       {
-        "id": "urn:ngm:class:nist-cybersecurity-framework",
-        "label": "NIST Cybersecurity Framework"
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       }
     ],
     "partOf": [
@@ -856,12 +892,20 @@
         "label": "Cryptography"
       },
       {
+        "id": "urn:ngm:class:monetary-system",
+        "label": "Monetary System"
+      },
+      {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
       },
       {
         "id": "urn:ngm:class:security",
         "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
       }
     ],
     "relatedTo": [
@@ -882,6 +926,10 @@
         "label": "ERC-721"
       },
       {
+        "id": "urn:ngm:class:privacy-enhancing-technologies",
+        "label": "Privacy Enhancing Technologies"
+      },
+      {
         "id": "urn:ngm:class:bc-defi-and-economics",
         "label": "DeFi and Economics"
       },
@@ -892,10 +940,6 @@
       {
         "id": "urn:ngm:class:blockchain-scalability",
         "label": "Blockchain Scalability"
-      },
-      {
-        "id": "urn:ngm:class:bitcoin",
-        "label": "Bitcoin"
       }
     ]
   },
@@ -905,8 +949,8 @@
       "label": "AI Agent Payments"
     },
     {
-      "slug": "anonymous-payments",
-      "label": "Anonymous Payments"
+      "slug": "anonymous-payment",
+      "label": "Anonymous Payment"
     },
     {
       "slug": "ark-protocol",
@@ -1201,10 +1245,6 @@
       "label": "Lightning Invoice"
     },
     {
-      "slug": "lightning-invoices",
-      "label": "Lightning Invoices"
-    },
-    {
       "slug": "lightning-network-privacy",
       "label": "Lightning Network Privacy"
     },
@@ -1309,7 +1349,7 @@
       "label": "Open Rights Group"
     },
     {
-      "slug": "open-sats",
+      "slug": "opensats",
       "label": "OpenSats"
     },
     {
@@ -1491,6 +1531,10 @@
   ],
   "backlinks": [
     {
+      "slug": "bearer-instrument",
+      "label": "Bearer Instrument"
+    },
+    {
       "slug": "bitcoin-as-money",
       "label": "Bitcoin As Money"
     },
@@ -1505,6 +1549,10 @@
     {
       "slug": "dialogue-system",
       "label": "Dialogue System"
+    },
+    {
+      "slug": "digital-cash",
+      "label": "Digital Cash"
     },
     {
       "slug": "economics",
@@ -1533,6 +1581,10 @@
     {
       "slug": "multi-sig-governance",
       "label": "Multi Sig Governance"
+    },
+    {
+      "slug": "privacy-protocol",
+      "label": "Privacy Protocol"
     },
     {
       "slug": "stablecoin-regulation",

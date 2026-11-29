@@ -78,10 +78,10 @@ uses:
   - urn:ngm:class:adam-optimiser
   - urn:ngm:class:blip-2-captioner
   - urn:ngm:class:flash-attention
-  - urn:ngm:class:lla-va
+  - urn:ngm:class:llava
   - urn:ngm:class:safetensors
   - urn:ngm:class:wd14-tagger
-  - urn:ngm:class:x-formers
+  - urn:ngm:class:xformers
   - urn:ngm:class:adafactor-optimiser
   - urn:ngm:class:prodigy-optimiser
   - urn:ngm:class:kohya-ss

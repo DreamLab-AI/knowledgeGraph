@@ -32,10 +32,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:ip-addressing",
-        "label": "IP Addressing"
-      },
-      {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
       }
@@ -105,6 +101,10 @@
       {
         "id": "urn:ngm:class:thread-protocol",
         "label": "Thread Protocol"
+      },
+      {
+        "id": "urn:ngm:class:ip-addressing",
+        "label": "IP Addressing"
       }
     ]
   },

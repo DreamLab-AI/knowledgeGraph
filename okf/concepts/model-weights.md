@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:ai-technique
 hasPart:
   - urn:ngm:class:weight-matrix
-  - urn:ngm:class:bias
 requires:
   - urn:ngm:class:model-training
   - urn:ngm:class:backpropagation
@@ -43,6 +42,7 @@ relatedTo:
   - urn:ngm:class:ai-safety
   - urn:ngm:class:interpretability
   - urn:ngm:class:model-serialisation
+  - urn:ngm:class:bias
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

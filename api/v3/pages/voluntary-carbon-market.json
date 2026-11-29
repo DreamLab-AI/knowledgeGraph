@@ -94,8 +94,8 @@
         "label": "Blockchain Carbon Tokens"
       },
       {
-        "id": "urn:ngm:class:digital-mrvs",
-        "label": "Digital MRVs"
+        "id": "urn:ngm:class:digital-mrv",
+        "label": "Digital MRV"
       }
     ],
     "uses": [

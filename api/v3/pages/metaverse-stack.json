@@ -52,8 +52,8 @@
         "label": "Physical Layer"
       },
       {
-        "id": "urn:ngm:class:interface-specifications",
-        "label": "Interface Specifications"
+        "id": "urn:ngm:class:interface-specification",
+        "label": "Interface Specification"
       },
       {
         "id": "urn:ngm:class:component-definitions",
@@ -431,8 +431,8 @@
       "label": "IEEE P2048-1 (Architecture Overview)"
     },
     {
-      "slug": "interface-specifications",
-      "label": "Interface Specifications"
+      "slug": "interface-specification",
+      "label": "Interface Specification"
     },
     {
       "slug": "interoperability-protocols",

@@ -87,7 +87,7 @@ standardizedBy:
   - urn:ngm:class:imf-crypto-asset-classification-framework
   - urn:ngm:class:bolt-specifications
   - urn:ngm:class:nakamoto-2008-bitcoin-whitepaper
-  - urn:ngm:class:bip32-hd-wallets
+  - urn:ngm:class:bip-32-hd-wallet
 relatedTo:
   - urn:ngm:class:digital-gold
   - urn:ngm:class:el-salvador

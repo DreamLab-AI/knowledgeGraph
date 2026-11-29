@@ -479,6 +479,16 @@
       "slug": "privacy"
     },
     {
+      "id": "urn:ngm:class:technology-disruption-dynamics",
+      "label": "Technology Disruption Dynamics",
+      "slug": "technology-disruption-dynamics"
+    },
+    {
+      "id": "urn:ngm:class:digital-ethics",
+      "label": "Digital Ethics",
+      "slug": "digital-ethics"
+    },
+    {
       "id": "urn:ngm:class:digital-platform",
       "label": "Digital Platform",
       "slug": "digital-platform"
@@ -514,6 +524,11 @@
       "slug": "sc-governance-and-safety"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -524,14 +539,29 @@
       "slug": "complexity-science"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:data-provenance",
       "label": "Data Provenance",
       "slug": "data-provenance"
     },
     {
+      "id": "urn:ngm:class:ethics",
+      "label": "Ethics",
+      "slug": "ethics"
+    },
+    {
       "id": "urn:ngm:class:information-theory",
       "label": "Information Theory",
       "slug": "information-theory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -559,6 +589,11 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:ai-safety",
+      "label": "AI Safety",
+      "slug": "ai-safety"
+    },
+    {
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
@@ -572,6 +607,16 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -966,8 +1011,12 @@
         "label": "Trust Framework"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       }
     ],
     "relatedTo": [
@@ -1443,6 +1492,10 @@
     {
       "slug": "model-inversion",
       "label": "Model Inversion"
+    },
+    {
+      "slug": "platform-decay",
+      "label": "Platform Decay"
     },
     {
       "slug": "privacy",

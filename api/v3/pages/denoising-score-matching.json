@@ -30,12 +30,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:sampling",
-        "label": "Sampling"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:probability-distribution",
@@ -111,6 +106,10 @@
       {
         "id": "urn:ngm:class:diffusion-model",
         "label": "Diffusion Model"
+      },
+      {
+        "id": "urn:ngm:class:sampling",
+        "label": "Sampling"
       }
     ]
   },

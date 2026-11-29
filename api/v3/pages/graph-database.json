@@ -244,10 +244,6 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
-      },
-      {
-        "id": "urn:ngm:class:columnar-databases",
-        "label": "Columnar Databases"
       }
     ],
     "bridgesTo": [
@@ -408,6 +404,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:data-storage",
+      "label": "Data Storage",
+      "slug": "data-storage"
+    },
+    {
       "id": "urn:ngm:class:database-management-system",
       "label": "Database Management System",
       "slug": "database-management-system"
@@ -428,6 +429,16 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:technology-infrastructure-domain-component",
+      "label": "Infrastructure Component",
+      "slug": "technology-infrastructure-domain-component"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -436,6 +447,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     }
   ],
   "inheritedRelations": {
@@ -557,6 +578,18 @@
       {
         "id": "urn:ngm:class:cap-theorem",
         "label": "CAP Theorem"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre"
+      },
+      {
+        "id": "urn:ngm:class:open-source-software",
+        "label": "Open Source Software"
       }
     ],
     "implements": [
@@ -575,6 +608,22 @@
       {
         "id": "urn:ngm:class:structured-query-language",
         "label": "Structured Query Language"
+      },
+      {
+        "id": "urn:ngm:class:data-encryption-at-rest",
+        "label": "Data Encryption at Rest"
+      },
+      {
+        "id": "urn:ngm:class:data-redundancy",
+        "label": "Data Redundancy"
+      },
+      {
+        "id": "urn:ngm:class:storage-architecture",
+        "label": "Storage Architecture"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
       }
     ],
     "contrastsWith": [
@@ -599,8 +648,16 @@
         "label": "In-Memory Data Stores"
       },
       {
+        "id": "urn:ngm:class:in-memory-computing",
+        "label": "In-Memory Computing"
+      },
+      {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:general-purpose-computing",
+        "label": "General-Purpose Computing"
       }
     ],
     "bridgesTo": [
@@ -667,8 +724,8 @@
         "label": "Eventual Consistency"
       },
       {
-        "id": "urn:ngm:class:sql",
-        "label": "SQL"
+        "id": "urn:ngm:class:data-compression",
+        "label": "Data Compression"
       }
     ],
     "supports": [
@@ -725,12 +782,32 @@
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native-computing-foundation",
+        "label": "Cloud Native Computing Foundation"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:ietf",
+        "label": "IETF"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:database-management-system",
         "label": "Database Management System"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       }
     ],
     "relatedTo": [
@@ -1334,6 +1411,10 @@
     {
       "slug": "neo-4-j",
       "label": "Neo4j"
+    },
+    {
+      "slug": "persistent-data-store",
+      "label": "Persistent Data Store"
     },
     {
       "slug": "retrieval-augmented-generation",

@@ -186,8 +186,8 @@
         "label": "Behavioural Analytics"
       },
       {
-        "id": "urn:ngm:class:micro-segmentation",
-        "label": "Micro-Segmentation"
+        "id": "urn:ngm:class:microsegmentation",
+        "label": "Microsegmentation"
       }
     ],
     "supports": [

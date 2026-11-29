@@ -373,6 +373,11 @@
       "slug": "social-choice-theory"
     },
     {
+      "id": "urn:ngm:class:voting-mechanism",
+      "label": "Voting Mechanism",
+      "slug": "voting-mechanism"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -466,6 +471,16 @@
       "id": "urn:ngm:class:resource-management",
       "label": "Resource Management",
       "slug": "resource-management"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -892,6 +907,10 @@
         "label": "Regulatory Technology"
       },
       {
+        "id": "urn:ngm:class:liquid-democracy",
+        "label": "Liquid Democracy"
+      },
+      {
         "id": "urn:ngm:class:arrow-impossibility-theorem",
         "label": "Arrow Impossibility Theorem"
       },
@@ -906,10 +925,6 @@
       {
         "id": "urn:ngm:class:deliberative-democracy",
         "label": "Deliberative Democracy"
-      },
-      {
-        "id": "urn:ngm:class:governance-token",
-        "label": "Governance Token"
       }
     ]
   },
@@ -1465,12 +1480,20 @@
       "label": "DAO Analytics"
     },
     {
+      "slug": "hybrid-democracy",
+      "label": "Hybrid Democracy"
+    },
+    {
       "slug": "multi-sig-governance",
       "label": "Multi Sig Governance"
     },
     {
       "slug": "on-chain-voting",
       "label": "On Chain Voting"
+    },
+    {
+      "slug": "social-choice-mechanism",
+      "label": "Social Choice Mechanism"
     }
   ],
   "reviewBinding": {

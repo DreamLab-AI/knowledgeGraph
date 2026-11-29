@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:transaction
 hasPart:
   - urn:ngm:class:data-integrity
-  - urn:ngm:class:fault-tolerance
   - urn:ngm:class:two-phase-commit
 requires:
   - urn:ngm:class:write-ahead-logging
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:database-management-system
   - urn:ngm:class:centralised-database
   - urn:ngm:class:data
+  - urn:ngm:class:fault-tolerance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

@@ -94,10 +94,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:content-delivery-network",
-        "label": "Content Delivery Network"
-      },
-      {
         "id": "urn:ngm:class:caching",
         "label": "Caching"
       },
@@ -124,6 +120,10 @@
       {
         "id": "urn:ngm:class:distributed-computing",
         "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [
@@ -322,6 +322,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
       },
@@ -348,10 +352,6 @@
       {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
-      },
-      {
-        "id": "urn:ngm:class:infra-network-and-comms",
-        "label": "Network and Communication"
       }
     ]
   },

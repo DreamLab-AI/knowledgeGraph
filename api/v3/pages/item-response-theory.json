@@ -150,6 +150,31 @@
       "id": "urn:ngm:class:learning-system",
       "label": "Learning System",
       "slug": "learning-system"
+    },
+    {
+      "id": "urn:ngm:class:digital-technology",
+      "label": "Digital Technology",
+      "slug": "digital-technology"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {

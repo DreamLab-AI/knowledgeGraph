@@ -138,8 +138,8 @@
         "label": "Probabilistic Graphical Models"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       }
     ],
     "standardizedBy": [],

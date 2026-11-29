@@ -160,8 +160,8 @@
         "label": "Facial Action Coding System"
       },
       {
-        "id": "urn:ngm:class:dimensional-emotion-models",
-        "label": "Dimensional Emotion Models"
+        "id": "urn:ngm:class:dimensional-emotion-model",
+        "label": "Dimensional Emotion Model"
       },
       {
         "id": "urn:ngm:class:categorical-emotion-classification",
@@ -337,6 +337,11 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:interdisciplinary-science",
       "label": "Interdisciplinary Science",
       "slug": "interdisciplinary-science"
@@ -350,11 +355,6 @@
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -972,8 +972,8 @@
       "label": "DialogueLayer"
     },
     {
-      "slug": "dimensional-emotion-models",
-      "label": "Dimensional Emotion Models"
+      "slug": "dimensional-emotion-model",
+      "label": "Dimensional Emotion Model"
     },
     {
       "slug": "ekman-and-friesen-1978-facial-action-coding-system",

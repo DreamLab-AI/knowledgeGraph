@@ -196,8 +196,8 @@
         "label": "Power Purchase Agreement"
       },
       {
-        "id": "urn:ngm:class:capacity-markets",
-        "label": "Capacity Markets"
+        "id": "urn:ngm:class:capacity-market",
+        "label": "Capacity Market"
       },
       {
         "id": "urn:ngm:class:behind-the-meter-generation",
@@ -393,6 +393,11 @@
       "id": "urn:ngm:class:governance",
       "label": "Governance",
       "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -773,10 +778,6 @@
       "label": "Capacity Market"
     },
     {
-      "slug": "capacity-markets",
-      "label": "Capacity Markets"
-    },
-    {
       "slug": "carbon-intensity",
       "label": "Carbon Intensity"
     },
@@ -1041,6 +1042,10 @@
     {
       "slug": "co-training",
       "label": "Co Training"
+    },
+    {
+      "slug": "critical-infrastructure",
+      "label": "Critical Infrastructure"
     }
   ],
   "reviewBinding": {

@@ -40,10 +40,6 @@
         "label": "Data Lineage"
       },
       {
-        "id": "urn:ngm:class:metadata-management",
-        "label": "Metadata Management"
-      },
-      {
         "id": "urn:ngm:class:schema-registry",
         "label": "Schema Registry"
       }

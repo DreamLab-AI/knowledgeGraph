@@ -208,7 +208,7 @@
         "label": "SMPL"
       },
       {
-        "id": "urn:ngm:class:vi-tpose",
+        "id": "urn:ngm:class:vitpose",
         "label": "ViTPose"
       },
       {
@@ -1224,7 +1224,7 @@
       "label": "ViT Backbone"
     },
     {
-      "slug": "vi-tpose",
+      "slug": "vitpose",
       "label": "ViTPose"
     },
     {

@@ -391,6 +391,11 @@
       "slug": "calibration"
     },
     {
+      "id": "urn:ngm:class:camera-model",
+      "label": "Camera Model",
+      "slug": "camera-model"
+    },
+    {
       "id": "urn:ngm:class:computational-imaging",
       "label": "Computational Imaging",
       "slug": "computational-imaging"
@@ -748,16 +753,16 @@
         "label": "Manipulation"
       },
       {
+        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
+        "label": "Simultaneous Localisation and Mapping"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
         "id": "urn:ngm:class:motion-capture",
         "label": "Motion Capture"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
       }
     ],
     "standardizedBy": [
@@ -795,10 +800,6 @@
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction Pipeline"
-      },
       {
         "id": "urn:ngm:class:reality-capture-workflow",
         "label": "Reality Capture Workflow"
@@ -838,6 +839,10 @@
         "label": "3D Gaussian Splatting"
       },
       {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction Pipeline"
+      },
+      {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
       },
@@ -852,10 +857,6 @@
       {
         "id": "urn:ngm:class:scene-understanding",
         "label": "Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ]
   },
@@ -1278,6 +1279,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "geometric-camera-models",
+      "label": "Geometric Camera Models"
+    },
     {
       "slug": "light-field",
       "label": "Light field"

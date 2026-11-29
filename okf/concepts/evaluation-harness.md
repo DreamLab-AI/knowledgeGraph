@@ -24,7 +24,7 @@ requires:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:large-language-model
   - urn:ngm:class:ground-truth-labels
-  - urn:ngm:class:held-out-test-sets
+  - urn:ngm:class:held-out-test-set
 enables:
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:model-evaluation-results

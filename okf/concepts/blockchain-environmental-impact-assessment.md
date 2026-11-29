@@ -10,7 +10,7 @@ quality: 0.5
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
   - urn:ngm:class:environmental-assessment
-  - urn:ngm:class:sustainabilitymetric
+  - urn:ngm:class:environmental-impact-metric
   - urn:ngm:class:blockchain-governance
   - urn:ngm:class:life-cycle-assessment
 hasPart:

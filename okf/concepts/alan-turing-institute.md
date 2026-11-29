@@ -10,7 +10,7 @@ quality: 0.88
 is-a:
   - urn:ngm:class:ai-research-area
   - urn:ngm:class:entity
-  - urn:ngm:class:research-institute
+  - urn:ngm:class:research-institution
 hasPart:
   - urn:ngm:class:ai-safety-research
   - urn:ngm:class:algorithmic-fairness

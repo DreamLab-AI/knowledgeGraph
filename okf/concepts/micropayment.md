@@ -35,7 +35,7 @@ requires:
   - urn:ngm:class:cryptographic-hash-function
 enables:
   - urn:ngm:class:instant-settlement
-  - urn:ngm:class:microtransactions
+  - urn:ngm:class:microtransaction
   - urn:ngm:class:content-monetisation
   - urn:ngm:class:pay-per-use-models
   - urn:ngm:class:financial-inclusion

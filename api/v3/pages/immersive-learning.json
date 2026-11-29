@@ -128,6 +128,36 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:digital-technology",
+      "label": "Digital Technology",
+      "slug": "digital-technology"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -289,6 +319,14 @@
       {
         "id": "urn:ngm:class:traditional-classroom-instruction",
         "label": "Traditional Classroom Instruction"
+      },
+      {
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
@@ -379,6 +417,14 @@
       {
         "id": "urn:ngm:class:vocational-training",
         "label": "Vocational Training"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       }
     ],
     "standardizedBy": [
@@ -401,6 +447,14 @@
       {
         "id": "urn:ngm:class:xapi",
         "label": "xAPI"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
+      },
+      {
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
       }
     ],
     "relatedTo": [
@@ -433,8 +487,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:learning-science",
-        "label": "Learning Science"
+        "id": "urn:ngm:class:learning-sciences",
+        "label": "Learning Sciences"
       }
     ]
   },

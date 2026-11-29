@@ -1094,12 +1094,20 @@
   ],
   "backlinks": [
     {
+      "slug": "geometric-model",
+      "label": "Geometric Model"
+    },
+    {
       "slug": "mathematical-model",
       "label": "Mathematical Model"
     },
     {
       "slug": "robot-hardware",
       "label": "Robot Hardware"
+    },
+    {
+      "slug": "robot-model",
+      "label": "Robot Model"
     }
   ],
   "reviewBinding": {

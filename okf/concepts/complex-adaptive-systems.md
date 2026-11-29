@@ -17,14 +17,14 @@ hasPart:
   - urn:ngm:class:self-organisation
   - urn:ngm:class:adaptation
   - urn:ngm:class:autonomous-agent
-  - urn:ngm:class:non-linear-dynamics
+  - urn:ngm:class:nonlinear-dynamics
   - urn:ngm:class:co-evolution
   - urn:ngm:class:resilience
 requires:
   - urn:ngm:class:systems-theory
   - urn:ngm:class:feedback-loop
   - urn:ngm:class:information-theory
-  - urn:ngm:class:non-linear-dynamics
+  - urn:ngm:class:nonlinear-dynamics
 enables:
   - urn:ngm:class:emergence
   - urn:ngm:class:resilience

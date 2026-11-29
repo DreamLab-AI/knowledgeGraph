@@ -51,7 +51,7 @@ dependsOn:
   - urn:ngm:class:cryptography
   - urn:ngm:class:public-key-infrastructure
 implements:
-  - urn:ngm:class:6-lo-wpan
+  - urn:ngm:class:6lowpan
   - urn:ngm:class:ble-mesh
   - urn:ngm:class:lo-ra-wan
   - urn:ngm:class:matter-protocol

@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:equalized-odds",
         "label": "Equalized Odds"
-      },
-      {
-        "id": "urn:ngm:class:group-vs-individual-fairness",
-        "label": "Individual Fairness"
       }
     ],
     "requires": [
@@ -165,6 +161,10 @@
       {
         "id": "urn:ngm:class:fairness-accuracy-tradeoffs",
         "label": "Fairness Accuracy Tradeoffs"
+      },
+      {
+        "id": "urn:ngm:class:group-vs-individual-fairness",
+        "label": "Individual Fairness"
       }
     ]
   },

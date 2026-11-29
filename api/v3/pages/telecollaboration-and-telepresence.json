@@ -707,8 +707,8 @@
       "label": "Automatic Withholding"
     },
     {
-      "slug": "autonomous-economic-agents",
-      "label": "Autonomous Economic Agents"
+      "slug": "autonomous-economic-agent",
+      "label": "Autonomous Economic Agent"
     },
     {
       "slug": "av1",
@@ -2243,7 +2243,7 @@
       "label": "LL-HLS"
     },
     {
-      "slug": "lla-va",
+      "slug": "llava",
       "label": "LLaVA"
     },
     {
@@ -3185,10 +3185,6 @@
     {
       "slug": "ricardian-contract",
       "label": "Ricardian Contract"
-    },
-    {
-      "slug": "ricardian-contracts",
-      "label": "Ricardian Contracts"
     },
     {
       "slug": "right-to-erasure",

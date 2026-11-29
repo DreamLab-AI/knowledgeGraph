@@ -46,7 +46,7 @@ enables:
   - urn:ngm:class:ai-agent-asset-ownership
   - urn:ngm:class:atomic-swap
   - urn:ngm:class:bitcoin-proof-of-work-protocol-native-de-fi
-  - urn:ngm:class:confidential-smart-contracts
+  - urn:ngm:class:confidential-smart-contract
   - urn:ngm:class:decentralised-identity
   - urn:ngm:class:fungible-token-issuance
   - urn:ngm:class:layer-3-scalability

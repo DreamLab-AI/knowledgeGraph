@@ -30,8 +30,8 @@
       "label": "Machine Learning"
     },
     {
-      "id": "urn:ngm:class:recommender-systems",
-      "label": "Recommender Systems"
+      "id": "urn:ngm:class:recommendation-system",
+      "label": "Recommendation System"
     },
     {
       "id": "urn:ngm:class:predictive-personalization",
@@ -192,8 +192,8 @@
         "label": "Transformer Sequential Recommendation"
       },
       {
-        "id": "urn:ngm:class:contextual-bandits",
-        "label": "Contextual Bandits"
+        "id": "urn:ngm:class:contextual-bandit",
+        "label": "Contextual Bandit"
       }
     ],
     "contrastsWith": [
@@ -379,6 +379,11 @@
       "slug": "goal-directed-system"
     },
     {
+      "id": "urn:ngm:class:machine-learning-discipline-technique",
+      "label": "Machine Learning Technique",
+      "slug": "machine-learning-discipline-technique"
+    },
+    {
       "id": "urn:ngm:class:user-experience",
       "label": "User Experience",
       "slug": "user-experience"
@@ -402,6 +407,11 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
     },
     {
       "id": "urn:ngm:class:agent-entity",
@@ -563,12 +573,12 @@
         "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       },
       {
-        "id": "urn:ngm:class:inference-engine",
-        "label": "Inference Engine"
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection"
       }
     ],
     "implements": [
@@ -635,8 +645,8 @@
         "label": "Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:crm",
-        "label": "CRM"
+        "id": "urn:ngm:class:information-retrieval",
+        "label": "Information Retrieval"
       }
     ],
     "bridgesTo": [
@@ -870,8 +880,8 @@
       "label": "Content-Based Filtering"
     },
     {
-      "slug": "contextual-bandits",
-      "label": "Contextual Bandits"
+      "slug": "contextual-bandit",
+      "label": "Contextual Bandit"
     },
     {
       "slug": "customer-data-platform",
@@ -1146,6 +1156,10 @@
     {
       "slug": "audience-engagement",
       "label": "Audience Engagement"
+    },
+    {
+      "slug": "behavioural-ai",
+      "label": "Behavioural AI"
     },
     {
       "slug": "collaborative-filtering",

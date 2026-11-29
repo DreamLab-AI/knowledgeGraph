@@ -154,6 +154,11 @@
       "slug": "process"
     },
     {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -174,6 +179,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:probability-theory",
+      "label": "Probability Theory",
+      "slug": "probability-theory"
+    },
+    {
       "id": "urn:ngm:class:temporal-entity",
       "label": "Temporal Entity",
       "slug": "temporal-entity"
@@ -187,6 +197,11 @@
       "id": "urn:ngm:class:entity",
       "label": "Entity",
       "slug": "entity"
+    },
+    {
+      "id": "urn:ngm:class:measure-theory",
+      "label": "Measure Theory",
+      "slug": "measure-theory"
     },
     {
       "id": "urn:ngm:class:security",
@@ -566,6 +581,10 @@
       {
         "id": "urn:ngm:class:security",
         "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:measure-theory",
+        "label": "Measure Theory"
       },
       {
         "id": "urn:ngm:class:ontology",

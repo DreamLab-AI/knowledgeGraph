@@ -347,6 +347,11 @@
       "slug": "robo-safety-and-standards"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:accountability",
       "label": "Accountability",
       "slug": "accountability"
@@ -385,6 +390,11 @@
       "id": "urn:ngm:class:organisational-framework",
       "label": "Organisational Framework",
       "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     }
   ],
   "inheritedRelations": {
@@ -496,8 +506,8 @@
         "label": "Threat Modeling"
       },
       {
-        "id": "urn:ngm:class:internal-controls",
-        "label": "Internal Controls"
+        "id": "urn:ngm:class:internal-control",
+        "label": "Internal Control"
       },
       {
         "id": "urn:ngm:class:data-governance",
@@ -514,6 +524,14 @@
       {
         "id": "urn:ngm:class:logic",
         "label": "Programmable Logic Controllers"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "implements": [
@@ -552,8 +570,8 @@
         "label": "Hardware Engineering"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       },
       {
         "id": "urn:ngm:class:inspection",
@@ -572,8 +590,12 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
     "bridgesTo": [
@@ -1171,6 +1193,10 @@
     {
       "slug": "social-impact-assessment-sia",
       "label": "Social Impact Assessment (SIA)"
+    },
+    {
+      "slug": "systems-analysis",
+      "label": "Systems Analysis"
     },
     {
       "slug": "threat-surface-map",

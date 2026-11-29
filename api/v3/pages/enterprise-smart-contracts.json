@@ -30,8 +30,8 @@
       "label": "Smart Contract"
     },
     {
-      "id": "urn:ngm:class:distributed-application",
-      "label": "Distributed Application"
+      "id": "urn:ngm:class:decentralised-application",
+      "label": "Decentralised Application"
     },
     {
       "id": "urn:ngm:class:permissioned-compute-artefact",
@@ -208,8 +208,8 @@
         "label": "FINOS Common Domain Model"
       },
       {
-        "id": "urn:ngm:class:ricardian-contracts",
-        "label": "Ricardian Contracts"
+        "id": "urn:ngm:class:ricardian-contract",
+        "label": "Ricardian Contract"
       }
     ],
     "contrastsWith": [
@@ -440,9 +440,19 @@
       "slug": "executable-code"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:permissioned-blockchain",
+      "label": "Permissioned Blockchain",
+      "slug": "permissioned-blockchain"
     },
     {
       "id": "urn:ngm:class:protocol",
@@ -450,9 +460,19 @@
       "slug": "protocol"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -460,9 +480,24 @@
       "slug": "distributed-collaboration"
     },
     {
+      "id": "urn:ngm:class:distributed-ledger",
+      "label": "Distributed Ledger",
+      "slug": "distributed-ledger"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:open-standard",
@@ -475,6 +510,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:append-only-log",
+      "label": "Append-Only Log",
+      "slug": "append-only-log"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -485,9 +525,19 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:multi-party-database",
+      "label": "Multi-Party Database",
+      "slug": "multi-party-database"
     },
     {
       "id": "urn:ngm:class:sc-standards-and-interop",
@@ -495,14 +545,24 @@
       "slug": "sc-standards-and-interop"
     },
     {
+      "id": "urn:ngm:class:state-machine-replication",
+      "label": "State Machine Replication",
+      "slug": "state-machine-replication"
+    },
+    {
       "id": "urn:ngm:class:technical-standard",
       "label": "Technical Standard",
       "slug": "technical-standard"
     },
     {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -515,9 +575,34 @@
       "slug": "specification"
     },
     {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:technical-documentation",
@@ -530,19 +615,24 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:data",
-      "label": "Data",
-      "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
     }
   ],
   "inheritedRelations": {
@@ -742,12 +832,12 @@
         "label": "Trusted Third Party"
       },
       {
-        "id": "urn:ngm:class:centralised-computing",
-        "label": "Centralised Computing"
+        "id": "urn:ngm:class:centralized-application",
+        "label": "Centralized Application"
       },
       {
-        "id": "urn:ngm:class:centralised-system",
-        "label": "Centralised System"
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       }
     ],
     "bridgesTo": [
@@ -878,12 +968,12 @@
         "label": "W3C DID Spec"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "partOf": [
@@ -912,12 +1002,12 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
+        "id": "urn:ngm:class:web3",
+        "label": "Web3"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -1341,8 +1431,8 @@
       "label": "Ricardian Contract Template"
     },
     {
-      "slug": "ricardian-contracts",
-      "label": "Ricardian Contracts"
+      "slug": "ricardian-contract",
+      "label": "Ricardian Contract"
     },
     {
       "slug": "solana-programs",
@@ -1509,6 +1599,18 @@
     {
       "slug": "asset-registry",
       "label": "Asset Registry"
+    },
+    {
+      "slug": "business-logic-code",
+      "label": "Business Logic Code"
+    },
+    {
+      "slug": "multi-party-agreement",
+      "label": "Multi-Party Agreement"
+    },
+    {
+      "slug": "permissioned-compute-artefact",
+      "label": "Permissioned Compute Artefact"
     }
   ],
   "reviewBinding": {

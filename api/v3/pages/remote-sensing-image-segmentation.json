@@ -113,6 +113,11 @@
       "slug": "perception-system"
     },
     {
+      "id": "urn:ngm:class:supervised-learning",
+      "label": "Supervised Learning",
+      "slug": "supervised-learning"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
@@ -141,8 +146,8 @@
         "label": "Pixel Classifier"
       },
       {
-        "id": "urn:ngm:class:skip-connections",
-        "label": "Skip Connections"
+        "id": "urn:ngm:class:residual-connection",
+        "label": "Skip Connection"
       },
       {
         "id": "urn:ngm:class:task-specific-head",
@@ -483,6 +488,10 @@
       {
         "id": "urn:ngm:class:robotics-systems",
         "label": "Robotics Systems"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "relatedTo": [

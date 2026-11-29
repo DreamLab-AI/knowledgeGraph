@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:sc-interaction
 hasPart:
   - urn:ngm:class:force-feedback-actuators
-  - urn:ngm:class:tactile-actuators
+  - urn:ngm:class:tactile-actuator
   - urn:ngm:class:vibration-motors
   - urn:ngm:class:piezoelectric-sensors
 requires:

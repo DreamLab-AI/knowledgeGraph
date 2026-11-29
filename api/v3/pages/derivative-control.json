@@ -110,6 +110,11 @@
       "slug": "control-theory"
     },
     {
+      "id": "urn:ngm:class:pid-control",
+      "label": "PID Control",
+      "slug": "pid-control"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -158,11 +163,6 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:mathematical-model",
@@ -432,12 +432,12 @@
         "label": "Open-Loop Scheduling"
       },
       {
-        "id": "urn:ngm:class:mathematical-hard-problems",
-        "label": "Mathematical Hard Problems"
+        "id": "urn:ngm:class:impedance-control",
+        "label": "Impedance Control"
       },
       {
-        "id": "urn:ngm:class:mathematical-logic",
-        "label": "Mathematical Logic"
+        "id": "urn:ngm:class:model-predictive-control",
+        "label": "Model Predictive Control"
       }
     ],
     "bridgesTo": [
@@ -454,6 +454,10 @@
         "label": "Reinforcement Learning"
       },
       {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -468,10 +472,6 @@
       {
         "id": "urn:ngm:class:functional-analysis",
         "label": "Functional Analysis"
-      },
-      {
-        "id": "urn:ngm:class:agent",
-        "label": "Intelligent Agents"
       }
     ],
     "uses": [
@@ -723,7 +723,16 @@
       "label": "Robotics"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "control-actions",
+      "label": "Control Actions"
+    },
+    {
+      "slug": "pid-control-component",
+      "label": "PID Control Component"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

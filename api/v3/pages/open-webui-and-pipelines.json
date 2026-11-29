@@ -375,6 +375,11 @@
       "slug": "robo-robot-type"
     },
     {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
       "id": "urn:ngm:class:agent",
       "label": "Agent",
       "slug": "agent"
@@ -403,6 +408,11 @@
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment",
       "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
     },
     {
       "id": "urn:ngm:class:agent-entity",
@@ -640,8 +650,8 @@
         "label": "Knowledge Management"
       },
       {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",

@@ -45,7 +45,7 @@ dependsOn:
   - urn:ngm:class:affective-computing
 implements:
   - urn:ngm:class:facial-action-coding-system
-  - urn:ngm:class:dimensional-emotion-models
+  - urn:ngm:class:dimensional-emotion-model
   - urn:ngm:class:categorical-emotion-classification
   - urn:ngm:class:valence-arousal-dominance-space
   - urn:ngm:class:empathic-response-strategies

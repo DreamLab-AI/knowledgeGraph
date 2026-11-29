@@ -36,10 +36,6 @@
         "label": "State Machine"
       },
       {
-        "id": "urn:ngm:class:state-synchronisation",
-        "label": "State Synchronization"
-      },
-      {
         "id": "urn:ngm:class:state-machine-replication",
         "label": "State Machine Replication"
       }
@@ -87,6 +83,10 @@
       {
         "id": "urn:ngm:class:state-estimation",
         "label": "State Estimation"
+      },
+      {
+        "id": "urn:ngm:class:state-synchronisation",
+        "label": "State Synchronization"
       }
     ]
   },

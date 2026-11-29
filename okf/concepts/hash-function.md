@@ -50,7 +50,7 @@ implements:
   - urn:ngm:class:preimage-resistance
   - urn:ngm:class:random-oracle-model
   - urn:ngm:class:collision-resistance
-  - urn:ngm:class:second-pre-image-resistance
+  - urn:ngm:class:second-preimage-resistance
   - urn:ngm:class:indistinguishability
 contrastsWith:
   - urn:ngm:class:encryption

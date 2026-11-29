@@ -172,10 +172,6 @@
         "label": "Error Budget"
       },
       {
-        "id": "urn:ngm:class:postmortem",
-        "label": "Postmortem"
-      },
-      {
         "id": "urn:ngm:class:service-level-objective",
         "label": "Service Level Objective"
       },
@@ -186,6 +182,10 @@
       {
         "id": "urn:ngm:class:accelerated-life-testing",
         "label": "Accelerated Life Testing"
+      },
+      {
+        "id": "urn:ngm:class:failure-mode-and-effects-analysis",
+        "label": "Failure Mode And Effects Analysis"
       }
     ],
     "requires": [

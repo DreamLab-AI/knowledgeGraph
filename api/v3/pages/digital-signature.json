@@ -1672,6 +1672,10 @@
       "label": "On Chain Voting"
     },
     {
+      "slug": "public-key-cryptosystem",
+      "label": "Public-Key Cryptosystem"
+    },
+    {
       "slug": "r3-corda",
       "label": "R3 Corda"
     },

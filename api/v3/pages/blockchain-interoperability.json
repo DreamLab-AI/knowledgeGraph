@@ -514,6 +514,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:coordination-protocol",
+      "label": "Coordination Protocol",
+      "slug": "coordination-protocol"
+    },
+    {
       "id": "urn:ngm:class:cryptography",
       "label": "Cryptography",
       "slug": "cryptography"
@@ -557,6 +562,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:communication-protocol",
+      "label": "Communication Protocol",
+      "slug": "communication-protocol"
     },
     {
       "id": "urn:ngm:class:cryptographic-security",
@@ -609,6 +619,16 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:communication-infrastructure",
+      "label": "Communication Infrastructure",
+      "slug": "communication-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -619,6 +639,16 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
+      "id": "urn:ngm:class:information-architecture",
+      "label": "Information Architecture",
+      "slug": "information-architecture"
+    },
+    {
       "id": "urn:ngm:class:infra-security-and-identity",
       "label": "Security and Identity",
       "slug": "infra-security-and-identity"
@@ -627,6 +657,11 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -644,6 +679,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
@@ -654,9 +694,44 @@
       "slug": "infra-software-engineering"
     },
     {
+      "id": "urn:ngm:class:knowledge-organization-system",
+      "label": "Knowledge Organization System",
+      "slug": "knowledge-organization-system"
+    },
+    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -776,6 +851,14 @@
         "label": "Network Protocol"
       },
       {
+        "id": "urn:ngm:class:distributed-computing",
+        "label": "Distributed Computing"
+      },
+      {
+        "id": "urn:ngm:class:formal-specification",
+        "label": "Formal Specification"
+      },
+      {
         "id": "urn:ngm:class:computational-complexity-theory",
         "label": "Computational Complexity"
       },
@@ -786,14 +869,6 @@
       {
         "id": "urn:ngm:class:cryptography",
         "label": "Cryptography"
-      },
-      {
-        "id": "urn:ngm:class:data-replication",
-        "label": "Data Replication"
-      },
-      {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
       }
     ],
     "implements": [
@@ -822,12 +897,12 @@
         "label": "Proof Of Work"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:coordination-mechanisms",
+        "label": "Coordination Mechanisms"
       },
       {
-        "id": "urn:ngm:class:public-key-infrastructure",
-        "label": "Public Key Infrastructure"
+        "id": "urn:ngm:class:finite-state-machine",
+        "label": "Finite State Machine"
       }
     ],
     "contrastsWith": [
@@ -852,16 +927,16 @@
         "label": "Traditional Financial System"
       },
       {
+        "id": "urn:ngm:class:consensus-protocol",
+        "label": "Consensus Protocol"
+      },
+      {
+        "id": "urn:ngm:class:serialisation-format",
+        "label": "Data Serialisation Format"
+      },
+      {
         "id": "urn:ngm:class:steganography",
         "label": "Steganography"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:centralised-ledger",
-        "label": "Centralised Ledger"
       }
     ],
     "bridgesTo": [
@@ -958,12 +1033,12 @@
         "label": "NFT"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:data-privacy",
-        "label": "Data Privacy"
+        "id": "urn:ngm:class:interoperability",
+        "label": "Interoperability"
       }
     ],
     "standardizedBy": [
@@ -988,16 +1063,16 @@
         "label": "ISO-IEC 23257 2021"
       },
       {
+        "id": "urn:ngm:class:fipa",
+        "label": "FIPA"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
       {
         "id": "urn:ngm:class:eu-dlt-pilot-regime",
         "label": "EU DLT Pilot Regime"
-      },
-      {
-        "id": "urn:ngm:class:fatf-travel-rule",
-        "label": "FATF Travel Rule"
       }
     ],
     "partOf": [
@@ -1595,6 +1670,10 @@
     {
       "slug": "decentralised-finance",
       "label": "decentralised finance"
+    },
+    {
+      "slug": "distributed-systems-protocol",
+      "label": "Distributed Systems Protocol"
     },
     {
       "slug": "enterprise-smart-contracts",

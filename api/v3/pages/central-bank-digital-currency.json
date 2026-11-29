@@ -266,10 +266,6 @@
         "label": "Stablecoins"
       },
       {
-        "id": "urn:ngm:class:commercial-bank-deposits",
-        "label": "Commercial Bank Deposits"
-      },
-      {
         "id": "urn:ngm:class:physical-cash",
         "label": "Physical Cash"
       },
@@ -445,6 +441,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:monetary-system",
+      "label": "Monetary System",
+      "slug": "monetary-system"
+    },
+    {
+      "id": "urn:ngm:class:payment-system",
+      "label": "Payment System",
+      "slug": "payment-system"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -458,6 +464,26 @@
       "id": "urn:ngm:class:digital-economy",
       "label": "Digital Economy",
       "slug": "digital-economy"
+    },
+    {
+      "id": "urn:ngm:class:financial-infrastructure",
+      "label": "Financial Infrastructure",
+      "slug": "financial-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:financial-system",
+      "label": "Financial System",
+      "slug": "financial-system"
+    },
+    {
+      "id": "urn:ngm:class:bc-defi-and-economics",
+      "label": "DeFi and Economics",
+      "slug": "bc-defi-and-economics"
+    },
+    {
+      "id": "urn:ngm:class:economic-layer",
+      "label": "Economic Layer",
+      "slug": "economic-layer"
     },
     {
       "id": "urn:ngm:class:economic-systems",
@@ -607,6 +633,14 @@
       {
         "id": "urn:ngm:class:data-governance",
         "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-infrastructure",
+        "label": "Blockchain Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
       }
     ],
     "implements": [
@@ -637,12 +671,16 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:pervasive-computing",
-        "label": "Pervasive Computing"
+        "id": "urn:ngm:class:barter-system",
+        "label": "Barter System"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:decentralised-finance",
+        "label": "Decentralised Finance"
+      },
+      {
+        "id": "urn:ngm:class:shadow-banking",
+        "label": "Shadow Banking"
       }
     ],
     "bridgesTo": [
@@ -727,6 +765,14 @@
         "label": "Scalability"
       },
       {
+        "id": "urn:ngm:class:economic-growth",
+        "label": "Economic Growth"
+      },
+      {
+        "id": "urn:ngm:class:price-stability",
+        "label": "Price Stability"
+      },
+      {
         "id": "urn:ngm:class:cross-border-payments",
         "label": "Cross-Border Payments"
       },
@@ -735,12 +781,8 @@
         "label": "Financial Inclusion"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
+        "id": "urn:ngm:class:capital-markets",
+        "label": "Capital Markets"
       }
     ],
     "standardizedBy": [
@@ -769,12 +811,12 @@
         "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:pci-dss",
+        "label": "PCI DSS"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:swift",
+        "label": "SWIFT Network"
       }
     ],
     "partOf": [
@@ -988,8 +1030,8 @@
       "label": "Chiu Davoodalhosseini Jiang Zhu 2023 Bank Market Power CBDC RES"
     },
     {
-      "slug": "commercial-bank-deposits",
-      "label": "Commercial Bank Deposits"
+      "slug": "commercial-bank-deposit",
+      "label": "Commercial Bank Deposit"
     },
     {
       "slug": "cross-border-cbdc",
@@ -1470,6 +1512,10 @@
       "label": "CBDC Frameworks"
     },
     {
+      "slug": "central-bank-money",
+      "label": "Central Bank Money"
+    },
+    {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
     },
@@ -1530,6 +1576,10 @@
       "label": "Instant value settlement"
     },
     {
+      "slug": "legal-tender",
+      "label": "Legal Tender"
+    },
+    {
       "slug": "lightning-network",
       "label": "Lightning Network"
     },
@@ -1554,6 +1604,10 @@
       "label": "Money"
     },
     {
+      "slug": "payment-instrument",
+      "label": "Payment Instrument"
+    },
+    {
       "slug": "privacy-preserving-blockchain",
       "label": "Privacy Preserving Blockchain"
     },
@@ -1572,6 +1626,10 @@
     {
       "slug": "security",
       "label": "Security"
+    },
+    {
+      "slug": "sovereign-money",
+      "label": "Sovereign Money"
     },
     {
       "slug": "stablecoin-regulation",

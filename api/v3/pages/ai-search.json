@@ -385,6 +385,11 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:question-answering",
+      "label": "Question Answering",
+      "slug": "question-answering"
     }
   ],
   "inheritedRelations": {
@@ -1131,6 +1136,10 @@
     {
       "slug": "proprietary-large-language-models",
       "label": "Proprietary Large Language Models"
+    },
+    {
+      "slug": "question-answering-system",
+      "label": "Question Answering System"
     },
     {
       "slug": "retrieval-augmented-generation",

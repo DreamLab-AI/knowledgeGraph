@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:governance-structure
   - urn:ngm:class:corporate-forms
   - urn:ngm:class:liability-shield-mechanisms
-  - urn:ngm:class:regulatory-compliance-frameworks
+  - urn:ngm:class:compliance-framework
 hasPart:
   - urn:ngm:class:wyoming-dao-llc
   - urn:ngm:class:wyoming-duna

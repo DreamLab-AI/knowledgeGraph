@@ -179,8 +179,8 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:data-elements",
-        "label": "Data Elements"
+        "id": "urn:ngm:class:data-element",
+        "label": "Data Element"
       },
       {
         "id": "urn:ngm:class:encoding-specification",

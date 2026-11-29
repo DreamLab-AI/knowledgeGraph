@@ -332,9 +332,24 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:capital-markets",
+      "label": "Capital Markets",
+      "slug": "capital-markets"
+    },
+    {
+      "id": "urn:ngm:class:commodity-money",
+      "label": "Commodity Money",
+      "slug": "commodity-money"
+    },
+    {
       "id": "urn:ngm:class:economic-mechanism",
       "label": "Economic Mechanism",
       "slug": "economic-mechanism"
+    },
+    {
+      "id": "urn:ngm:class:real-world-asset",
+      "label": "Real World Asset",
+      "slug": "real-world-asset"
     },
     {
       "id": "urn:ngm:class:stablecoin",
@@ -357,9 +372,29 @@
       "slug": "crypto-token"
     },
     {
+      "id": "urn:ngm:class:money",
+      "label": "Money",
+      "slug": "money"
+    },
+    {
+      "id": "urn:ngm:class:traditional-finance",
+      "label": "Traditional Finance",
+      "slug": "traditional-finance"
+    },
+    {
+      "id": "urn:ngm:class:cryptocurrency",
+      "label": "Cryptocurrency",
+      "slug": "cryptocurrency"
+    },
+    {
       "id": "urn:ngm:class:distributed-ledger",
       "label": "Distributed Ledger",
       "slug": "distributed-ledger"
+    },
+    {
+      "id": "urn:ngm:class:financial-infrastructure",
+      "label": "Financial Infrastructure",
+      "slug": "financial-infrastructure"
     },
     {
       "id": "urn:ngm:class:append-only-log",
@@ -367,14 +402,34 @@
       "slug": "append-only-log"
     },
     {
+      "id": "urn:ngm:class:bearer-instrument",
+      "label": "Bearer Instrument",
+      "slug": "bearer-instrument"
+    },
+    {
+      "id": "urn:ngm:class:cryptoasset",
+      "label": "Cryptoasset",
+      "slug": "cryptoasset"
+    },
+    {
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
     },
     {
+      "id": "urn:ngm:class:distributed-ledger-native-token",
+      "label": "Distributed Ledger Native Token",
+      "slug": "distributed-ledger-native-token"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:economic-layer",
+      "label": "Economic Layer",
+      "slug": "economic-layer"
     },
     {
       "id": "urn:ngm:class:multi-party-database",
@@ -387,6 +442,11 @@
       "slug": "network-component"
     },
     {
+      "id": "urn:ngm:class:permissionless-asset",
+      "label": "Permissionless Asset",
+      "slug": "permissionless-asset"
+    },
+    {
       "id": "urn:ngm:class:state-machine-replication",
       "label": "State Machine Replication",
       "slug": "state-machine-replication"
@@ -395,6 +455,11 @@
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
       "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -422,6 +487,11 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:token",
+      "label": "Token",
+      "slug": "token"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
@@ -445,6 +515,11 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -472,6 +547,11 @@
       "slug": "networked-systems"
     },
     {
+      "id": "urn:ngm:class:transferable-right",
+      "label": "Transferable Right",
+      "slug": "transferable-right"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -480,6 +560,21 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -599,8 +694,16 @@
         "label": "Oracle"
       },
       {
+        "id": "urn:ngm:class:financial-infrastructure",
+        "label": "Financial Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:smart-contract",
         "label": "Smart Contract"
+      },
+      {
+        "id": "urn:ngm:class:settlement",
+        "label": "Settlement"
       },
       {
         "id": "urn:ngm:class:blockchain-network",
@@ -609,17 +712,13 @@
       {
         "id": "urn:ngm:class:central-bank-policy",
         "label": "Central Bank Policy"
-      },
-      {
-        "id": "urn:ngm:class:custodian",
-        "label": "Custodian"
-      },
-      {
-        "id": "urn:ngm:class:interest-rate-environment",
-        "label": "Interest Rate Environment"
       }
     ],
     "implements": [
+      {
+        "id": "urn:ngm:class:hard-money",
+        "label": "Hard Money"
+      },
       {
         "id": "urn:ngm:class:game-theory",
         "label": "Game Theory"
@@ -627,6 +726,14 @@
       {
         "id": "urn:ngm:class:mechanism-design",
         "label": "Mechanism Design"
+      },
+      {
+        "id": "urn:ngm:class:asset-tokenisation",
+        "label": "Asset Tokenization"
+      },
+      {
+        "id": "urn:ngm:class:real-world-asset-tokenisation",
+        "label": "Real World Asset Tokenization"
       },
       {
         "id": "urn:ngm:class:algorithmic-stabilisation",
@@ -639,18 +746,6 @@
       {
         "id": "urn:ngm:class:fiat-backed-token",
         "label": "Fiat-Backed Token"
-      },
-      {
-        "id": "urn:ngm:class:fractional-reserve-model",
-        "label": "Fractional Reserve Model"
-      },
-      {
-        "id": "urn:ngm:class:over-collateralisation",
-        "label": "Overcollateralisation"
-      },
-      {
-        "id": "urn:ngm:class:real-world-asset-tokenisation",
-        "label": "Real-World Asset Tokenisation"
       }
     ],
     "contrastsWith": [
@@ -757,12 +852,24 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:institutional-adoption",
+        "label": "Institutional Adoption"
+      },
+      {
+        "id": "urn:ngm:class:gold-standard",
+        "label": "Gold Standard"
+      },
+      {
         "id": "urn:ngm:class:decentralised-governance",
         "label": "Decentralised Governance"
       },
       {
         "id": "urn:ngm:class:network-security",
         "label": "Network Security"
+      },
+      {
+        "id": "urn:ngm:class:securitization",
+        "label": "Securitization"
       },
       {
         "id": "urn:ngm:class:decentralised-exchange",
@@ -775,18 +882,6 @@
       {
         "id": "urn:ngm:class:liquidity-provision",
         "label": "Liquidity Provision"
-      },
-      {
-        "id": "urn:ngm:class:metaverse-payments",
-        "label": "Metaverse Payments"
-      },
-      {
-        "id": "urn:ngm:class:payment-settlement",
-        "label": "Payment Settlement"
-      },
-      {
-        "id": "urn:ngm:class:remittances",
-        "label": "Remittances"
       }
     ],
     "standardizedBy": [
@@ -825,6 +920,14 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:traditional-finance",
+        "label": "Traditional Finance"
+      },
+      {
+        "id": "urn:ngm:class:monetary-system",
+        "label": "Monetary System"
+      },
+      {
         "id": "urn:ngm:class:tokenomics",
         "label": "Tokenomics"
       },
@@ -847,14 +950,6 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenization"
-      },
-      {
-        "id": "urn:ngm:class:distributed-ledger",
-        "label": "Distributed Ledger"
-      },
-      {
-        "id": "urn:ngm:class:computer-science",
-        "label": "Computer Science"
       }
     ],
     "relatedTo": [
@@ -887,8 +982,8 @@
         "label": "Tokenomics"
       },
       {
-        "id": "urn:ngm:class:blockchain-interoperability",
-        "label": "Blockchain Interoperability"
+        "id": "urn:ngm:class:reserve-asset",
+        "label": "Reserve Asset"
       }
     ]
   },
@@ -1176,8 +1271,20 @@
       "label": "Bitcoin Value Proposition"
     },
     {
+      "slug": "commodity",
+      "label": "Commodity"
+    },
+    {
       "slug": "inflation-hedge",
       "label": "Inflation Hedge"
+    },
+    {
+      "slug": "monetary-metal",
+      "label": "Monetary Metal"
+    },
+    {
+      "slug": "tangible-asset",
+      "label": "Tangible Asset"
     }
   ],
   "reviewBinding": {

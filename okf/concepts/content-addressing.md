@@ -31,7 +31,7 @@ implements:
   - urn:ngm:class:git-object-addressing
 bridgesTo:
   - urn:ngm:class:data-layer
-  - urn:ngm:class:blockchain-hash-functions
+  - urn:ngm:class:blockchain-hash-function
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:distributed-hash-table
 relatedTo:

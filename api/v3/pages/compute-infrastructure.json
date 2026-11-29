@@ -385,6 +385,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -580,6 +585,14 @@
       {
         "id": "urn:ngm:class:virtualisation",
         "label": "Virtualisation"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-primitive",
+        "label": "Cryptographic Primitive"
+      },
+      {
+        "id": "urn:ngm:class:digital-certificate",
+        "label": "Digital Certificate"
       }
     ],
     "supports": [
@@ -1485,6 +1498,10 @@
     {
       "slug": "benchmark-evaluation",
       "label": "Benchmark Evaluation"
+    },
+    {
+      "slug": "critical-national-infrastructure",
+      "label": "Critical National Infrastructure"
     },
     {
       "slug": "death-of-the-internet",

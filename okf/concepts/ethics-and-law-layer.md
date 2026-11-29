@@ -46,7 +46,7 @@ implements:
   - urn:ngm:class:iso-iec-42001
   - urn:ngm:class:nist-ai-risk-management-framework
 contrastsWith:
-  - urn:ngm:class:voluntary-guidelines
+  - urn:ngm:class:voluntary-guideline
   - urn:ngm:class:self-regulation
   - urn:ngm:class:algorithmic-bias
 uses:

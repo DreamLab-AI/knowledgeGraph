@@ -12,7 +12,7 @@ is-a:
 hasPart:
   - urn:ngm:class:haptic-feedback-system
   - urn:ngm:class:tracking-system
-  - urn:ngm:class:input-devices
+  - urn:ngm:class:input-device
   - urn:ngm:class:output-devices
   - urn:ngm:class:interaction-models
 requires:

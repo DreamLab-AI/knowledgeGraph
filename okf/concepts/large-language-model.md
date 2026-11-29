@@ -60,7 +60,7 @@ bridgesTo:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:l402-payment-protocol
   - urn:ngm:class:lightning-network
-  - urn:ngm:class:autonomous-economic-agents
+  - urn:ngm:class:autonomous-economic-agent
   - urn:ngm:class:smart-contract
 uses:
   - urn:ngm:class:tokenization

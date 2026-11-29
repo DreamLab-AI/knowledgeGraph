@@ -230,9 +230,19 @@
       "slug": "knowledge-representation"
     },
     {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence",
@@ -494,8 +504,8 @@
         "label": "Servo Motor"
       },
       {
-        "id": "urn:ngm:class:ontology-design-patterns",
-        "label": "Ontology Design Patterns"
+        "id": "urn:ngm:class:ontology-design-pattern",
+        "label": "Ontology Design Pattern"
       },
       {
         "id": "urn:ngm:class:owl",

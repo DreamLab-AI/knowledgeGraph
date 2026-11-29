@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:propagation-delay",
-        "label": "Propagation Delay"
-      },
-      {
         "id": "urn:ngm:class:processing-delay",
         "label": "Processing Delay"
       },
@@ -176,6 +172,10 @@
       {
         "id": "urn:ngm:class:routing-protocol",
         "label": "Routing Protocol"
+      },
+      {
+        "id": "urn:ngm:class:propagation-delay",
+        "label": "Propagation Delay"
       }
     ]
   },

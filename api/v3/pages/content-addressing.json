@@ -106,8 +106,8 @@
         "label": "Data Layer"
       },
       {
-        "id": "urn:ngm:class:blockchain-hash-functions",
-        "label": "Blockchain Hash Functions"
+        "id": "urn:ngm:class:blockchain-hash-function",
+        "label": "Blockchain Hash Function"
       },
       {
         "id": "urn:ngm:class:merkle-tree",
@@ -499,8 +499,8 @@
       "label": "AgenticSystemsDomain"
     },
     {
-      "slug": "blockchain-hash-functions",
-      "label": "Blockchain Hash Functions"
+      "slug": "blockchain-hash-function",
+      "label": "Blockchain Hash Function"
     },
     {
       "slug": "canonical-json",

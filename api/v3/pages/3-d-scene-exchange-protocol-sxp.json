@@ -176,8 +176,8 @@
         "label": "AR/VR Experiences"
       },
       {
-        "id": "urn:ngm:class:collaborative-workflows",
-        "label": "Collaborative Workflows"
+        "id": "urn:ngm:class:collaborative-workflow",
+        "label": "Collaborative Workflow"
       }
     ],
     "dependsOn": [
@@ -874,8 +874,8 @@
       "label": "Camera Definition"
     },
     {
-      "slug": "collaborative-workflows",
-      "label": "Collaborative Workflows"
+      "slug": "collaborative-workflow",
+      "label": "Collaborative Workflow"
     },
     {
       "slug": "collada-specification",

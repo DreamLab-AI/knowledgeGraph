@@ -56,8 +56,8 @@
         "label": "Autonomous Agent"
       },
       {
-        "id": "urn:ngm:class:non-linear-dynamics",
-        "label": "Non-Linear Dynamics"
+        "id": "urn:ngm:class:nonlinear-dynamics",
+        "label": "Nonlinear Dynamics"
       },
       {
         "id": "urn:ngm:class:co-evolution",
@@ -82,8 +82,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:non-linear-dynamics",
-        "label": "Non-Linear Dynamics"
+        "id": "urn:ngm:class:nonlinear-dynamics",
+        "label": "Nonlinear Dynamics"
       }
     ],
     "enables": [
@@ -749,8 +749,8 @@
       "label": "Self-Organisation"
     },
     {
-      "slug": "non-linear-dynamics",
-      "label": "Non-Linear Dynamics"
+      "slug": "nonlinear-dynamics",
+      "label": "Nonlinear Dynamics"
     },
     {
       "slug": "agent-based-modelling",

@@ -327,9 +327,19 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",

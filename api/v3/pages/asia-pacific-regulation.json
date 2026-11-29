@@ -355,6 +355,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:ai-regulation",
+      "label": "AI Regulation",
+      "slug": "ai-regulation"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -375,6 +380,11 @@
       "slug": "legal-framework"
     },
     {
+      "id": "urn:ngm:class:technology-policy",
+      "label": "Technology Policy",
+      "slug": "technology-policy"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
@@ -385,9 +395,19 @@
       "slug": "organisational-framework"
     },
     {
+      "id": "urn:ngm:class:public-policy",
+      "label": "Public Policy",
+      "slug": "public-policy"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -494,8 +514,8 @@
         "label": "Market Integrity"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:public-trust-in-ai",
+        "label": "Public Trust in AI"
       }
     ],
     "dependsOn": [
@@ -526,6 +546,10 @@
       {
         "id": "urn:ngm:class:jurisdiction",
         "label": "Jurisdiction"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
       }
     ],
     "implements": [
@@ -542,8 +566,8 @@
         "label": "GENIUS Act"
       },
       {
-        "id": "urn:ngm:class:international-agreements",
-        "label": "International Agreements"
+        "id": "urn:ngm:class:international-agreement",
+        "label": "International Agreement"
       },
       {
         "id": "urn:ngm:class:mi-ca",
@@ -554,12 +578,12 @@
         "label": "Policy"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:ai-policy",
+        "label": "AI Policy"
       },
       {
-        "id": "urn:ngm:class:decision-rights",
-        "label": "Decision Rights"
+        "id": "urn:ngm:class:risk-based-regulation",
+        "label": "Risk-Based Regulation"
       }
     ],
     "contrastsWith": [
@@ -574,6 +598,22 @@
       {
         "id": "urn:ngm:class:self-regulation",
         "label": "Self-Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-self-regulation",
+        "label": "AI Self-Regulation"
+      },
+      {
+        "id": "urn:ngm:class:voluntary-ai-commitments",
+        "label": "Voluntary AI Commitments"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -606,15 +646,27 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:cybersecurity-law",
+        "label": "Cybersecurity Law"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:financial-regulation",
+        "label": "Financial Regulation"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:audit-and-certification",
+        "label": "Audit and Certification"
+      },
+      {
+        "id": "urn:ngm:class:impact-assessment",
+        "label": "Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:decision-making",
+        "label": "Decision Making"
+      },
       {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
@@ -646,12 +698,12 @@
         "label": "Trust"
       },
       {
-        "id": "urn:ngm:class:data-governance",
-        "label": "Data Governance"
+        "id": "urn:ngm:class:ai-governance-framework",
+        "label": "AI Governance Framework"
       },
       {
-        "id": "urn:ngm:class:trust-framework",
-        "label": "Trust Framework"
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
       }
     ],
     "standardizedBy": [
@@ -684,8 +736,8 @@
         "label": "OECD Guidelines"
       },
       {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "partOf": [
@@ -696,6 +748,10 @@
       {
         "id": "urn:ngm:class:policy-infrastructure",
         "label": "Policy Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       }
     ],
     "relatedTo": [
@@ -712,6 +768,10 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:regulatory-framework",
+        "label": "Regulatory Framework"
+      },
+      {
         "id": "urn:ngm:class:ai-alignment",
         "label": "AI Alignment"
       },
@@ -726,10 +786,6 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
-      },
-      {
-        "id": "urn:ngm:class:audit",
-        "label": "Audit"
       }
     ]
   },
@@ -1837,8 +1893,20 @@
   ],
   "backlinks": [
     {
+      "slug": "cross-border-ai-law",
+      "label": "Cross-Border AI Law"
+    },
+    {
+      "slug": "digital-technology-policy",
+      "label": "Digital Technology Policy"
+    },
+    {
       "slug": "proprietary-large-language-models",
       "label": "Proprietary Large Language Models"
+    },
+    {
+      "slug": "regional-ai-regulation",
+      "label": "Regional AI Regulation"
     },
     {
       "slug": "trust-and-safety",

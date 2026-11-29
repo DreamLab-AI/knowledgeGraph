@@ -28,7 +28,7 @@ enables:
   - urn:ngm:class:dynamic-control
 dependsOn:
   - urn:ngm:class:motor-shaft
-  - urn:ngm:class:bearings
+  - urn:ngm:class:bearing
   - urn:ngm:class:cooling-system
 bridgesTo:
   - urn:ngm:class:ai-agent

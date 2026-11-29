@@ -1473,6 +1473,10 @@
       "label": "Bounding Volume Hierarchy"
     },
     {
+      "slug": "geometric-algorithm",
+      "label": "Geometric Algorithm"
+    },
+    {
       "slug": "kinematics-model",
       "label": "Kinematics Model"
     },
@@ -1503,6 +1507,10 @@
     {
       "slug": "rrt-algorithm",
       "label": "RRT Algorithm"
+    },
+    {
+      "slug": "real-time-algorithm",
+      "label": "Real-Time Algorithm"
     },
     {
       "slug": "rendering-pipeline",

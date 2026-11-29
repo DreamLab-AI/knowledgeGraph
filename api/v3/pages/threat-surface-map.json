@@ -40,10 +40,6 @@
         "label": "Risk Assessment Matrix"
       },
       {
-        "id": "urn:ngm:class:threat-modelling",
-        "label": "Threat Modelling"
-      },
-      {
         "id": "urn:ngm:class:vulnerability",
         "label": "Vulnerability Surface"
       },
@@ -142,7 +138,12 @@
         "label": "Security Architecture"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modelling"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {

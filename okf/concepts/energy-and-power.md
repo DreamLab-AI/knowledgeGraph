@@ -54,7 +54,7 @@ implements:
   - urn:ngm:class:small-modular-reactors
   - urn:ngm:class:renewable-energy-certificates
   - urn:ngm:class:power-purchase-agreement
-  - urn:ngm:class:capacity-markets
+  - urn:ngm:class:capacity-market
   - urn:ngm:class:behind-the-meter-generation
 contrastsWith:
   - urn:ngm:class:carbon-footprint-measurement

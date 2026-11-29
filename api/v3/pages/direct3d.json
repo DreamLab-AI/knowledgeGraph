@@ -130,6 +130,11 @@
       "slug": "system-software"
     },
     {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
       "id": "urn:ngm:class:hardware-abstraction",
       "label": "Hardware Abstraction",
       "slug": "hardware-abstraction"
@@ -386,8 +391,8 @@
         "label": "Bare-Metal Programming"
       },
       {
-        "id": "urn:ngm:class:hardware-specific-optimisation",
-        "label": "Hardware-Specific Optimisation"
+        "id": "urn:ngm:class:software",
+        "label": "Software"
       }
     ],
     "bridgesTo": [
@@ -522,8 +527,8 @@
         "label": "OpenAPI"
       },
       {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "partOf": [

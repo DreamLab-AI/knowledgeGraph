@@ -48,7 +48,7 @@ implements:
   - urn:ngm:class:do-ra
   - urn:ngm:class:emir-refit
   - urn:ngm:class:fatf-recommendations
-  - urn:ngm:class:mi-fid-ii
+  - urn:ngm:class:mifid-ii
   - urn:ngm:class:aml-kyc-compliance
   - urn:ngm:class:mi-ca
 contrastsWith:

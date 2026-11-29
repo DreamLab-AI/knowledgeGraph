@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:rigid-body-dynamics",
-        "label": "Rigid Body Dynamics"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -95,6 +90,10 @@
       {
         "id": "urn:ngm:class:physics-simulation",
         "label": "Physics Simulation"
+      },
+      {
+        "id": "urn:ngm:class:rigid-body-dynamics",
+        "label": "Rigid Body Dynamics"
       }
     ]
   },
@@ -140,6 +139,10 @@
         "label": "Fluid Simulation"
       },
       {
+        "id": "urn:ngm:class:rigid-body-dynamics",
+        "label": "Rigid Body Dynamics"
+      },
+      {
         "id": "urn:ngm:class:soft-body-dynamics",
         "label": "Soft Body Physics"
       },
@@ -154,10 +157,6 @@
       {
         "id": "urn:ngm:class:middleware",
         "label": "Middleware"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality-platform",
-        "label": "Mixed Reality Platform"
       }
     ],
     "requires": [

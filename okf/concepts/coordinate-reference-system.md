@@ -9,8 +9,6 @@ maturity: mature
 quality: 0.62
 is-a:
   - urn:ngm:class:geospatial-data
-hasPart:
-  - urn:ngm:class:geospatial-data
 requires:
   - urn:ngm:class:gps
 enables:

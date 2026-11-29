@@ -77,7 +77,7 @@ supports:
   - urn:ngm:class:medical-image-synthesis
   - urn:ngm:class:game-asset-generation
 standardizedBy:
-  - urn:ngm:class:ar-xiv
+  - urn:ngm:class:arxiv
   - urn:ngm:class:cvpr
   - urn:ngm:class:eccv
   - urn:ngm:class:hugging-face-diffusers

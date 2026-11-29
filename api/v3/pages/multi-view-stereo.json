@@ -383,6 +383,10 @@
         "label": "3D Gaussian Splatting"
       },
       {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction Pipeline"
+      },
+      {
         "id": "urn:ngm:class:neural-radiance-field",
         "label": "Neural Radiance Field"
       },
@@ -405,10 +409,6 @@
       {
         "id": "urn:ngm:class:immersive-experience",
         "label": "Immersive Experience"
-      },
-      {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
       }
     ]
   },

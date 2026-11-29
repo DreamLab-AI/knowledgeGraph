@@ -166,8 +166,8 @@
         "label": "AI"
       },
       {
-        "id": "urn:ngm:class:erp-systems",
-        "label": "ERP Systems"
+        "id": "urn:ngm:class:erp-system",
+        "label": "ERP System"
       }
     ],
     "implements": [
@@ -382,6 +382,21 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
+    },
+    {
+      "id": "urn:ngm:class:standards",
+      "label": "Standards",
+      "slug": "standards"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -397,9 +412,49 @@
       "slug": "governance-framework"
     },
     {
+      "id": "urn:ngm:class:metaverse",
+      "label": "Metaverse",
+      "slug": "metaverse"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:multiverse",
+      "label": "Multiverse",
+      "slug": "multiverse"
+    },
+    {
       "id": "urn:ngm:class:organisational-framework",
       "label": "Organisational Framework",
       "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     }
   ],
   "inheritedRelations": {
@@ -521,6 +576,22 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modeling"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:content-distribution-network",
+        "label": "Content Distribution Network"
+      },
+      {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
       }
     ],
     "implements": [
@@ -549,12 +620,12 @@
         "label": "Governance Code"
       },
       {
-        "id": "urn:ngm:class:accountability",
-        "label": "Accountability"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO 23894"
       },
       {
-        "id": "urn:ngm:class:decision-rights",
-        "label": "Decision Rights"
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       }
     ],
     "contrastsWith": [
@@ -573,6 +644,22 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
+      },
+      {
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
       }
     ],
     "bridgesTo": [
@@ -637,6 +724,10 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:bias-detection-methods",
+        "label": "Bias Detection"
       }
     ],
     "supports": [
@@ -659,6 +750,18 @@
       {
         "id": "urn:ngm:class:scalability",
         "label": "Scalability"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-trust",
+        "label": "Stakeholder Trust"
       }
     ],
     "standardizedBy": [
@@ -707,6 +810,26 @@
       {
         "id": "urn:ngm:class:institutional-framework",
         "label": "Institutional Framework"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-risk-management",
+        "label": "Enterprise Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:multiverse",
+        "label": "Multiverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [
@@ -810,8 +933,8 @@
       "label": "Emission Inventory"
     },
     {
-      "slug": "erp-systems",
-      "label": "ERP Systems"
+      "slug": "erp-system",
+      "label": "ERP System"
     },
     {
       "slug": "esg-investing",
@@ -1012,6 +1135,14 @@
       "label": "Bitcoin Environmental Issues"
     },
     {
+      "slug": "climate-risk-management",
+      "label": "Climate Risk Management"
+    },
+    {
+      "slug": "corporate-disclosure",
+      "label": "Corporate Disclosure"
+    },
+    {
       "slug": "customs-trade-facilitation",
       "label": "Customs Trade Facilitation"
     },
@@ -1030,6 +1161,10 @@
     {
       "slug": "fashion",
       "label": "Fashion"
+    },
+    {
+      "slug": "measurement-frameworks",
+      "label": "Measurement Frameworks"
     },
     {
       "slug": "predictive-maintenance",

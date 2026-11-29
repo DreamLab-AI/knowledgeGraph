@@ -148,8 +148,8 @@
         "label": "Belief-Desire-Intention"
       },
       {
-        "id": "urn:ngm:class:reactive-agents",
-        "label": "Reactive Agents"
+        "id": "urn:ngm:class:reactive-agent",
+        "label": "Reactive Agent"
       },
       {
         "id": "urn:ngm:class:fipa-standard",

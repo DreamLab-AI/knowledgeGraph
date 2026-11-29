@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Orchestrator"
-      },
-      {
         "id": "urn:ngm:class:experience-layer",
         "label": "Experience Layer"
       },
@@ -123,7 +119,12 @@
         "label": "Metaverse Stack"
       }
     ],
-    "relatedTo": []
+    "relatedTo": [
+      {
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Orchestrator"
+      }
+    ]
   },
   "inferredSuperClasses": [
     {
@@ -306,10 +307,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:compute-infrastructure",
-        "label": "Compute Infrastructure"
-      },
-      {
         "id": "urn:ngm:class:data-management",
         "label": "Data Management"
       },
@@ -336,6 +333,10 @@
       {
         "id": "urn:ngm:class:kubernetes",
         "label": "Kubernetes"
+      },
+      {
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       }
     ]
   },

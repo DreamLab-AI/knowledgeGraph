@@ -503,6 +503,16 @@
       "slug": "applied-mathematics"
     },
     {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -1329,6 +1339,10 @@
       "label": "California AI bill"
     },
     {
+      "slug": "competition-law",
+      "label": "Competition Law"
+    },
+    {
       "slug": "cross-border-compliance",
       "label": "Cross Border Compliance"
     },
@@ -1339,6 +1353,10 @@
     {
       "slug": "investor-protection",
       "label": "Investor Protection"
+    },
+    {
+      "slug": "market-regulation",
+      "label": "Market Regulation"
     },
     {
       "slug": "product-liability",

@@ -767,6 +767,10 @@
       "label": "Graph Database"
     },
     {
+      "slug": "modal-logic",
+      "label": "Modal Logic"
+    },
+    {
       "slug": "owl-2-web-ontology-language",
       "label": "OWL 2 Web Ontology Language"
     },

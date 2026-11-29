@@ -324,6 +324,11 @@
       "slug": "distributed-system"
     },
     {
+      "id": "urn:ngm:class:feedback-loop",
+      "label": "Feedback Loop",
+      "slug": "feedback-loop"
+    },
+    {
       "id": "urn:ngm:class:governance",
       "label": "Governance",
       "slug": "governance"
@@ -349,9 +354,34 @@
       "slug": "sc-interaction"
     },
     {
+      "id": "urn:ngm:class:trust-model",
+      "label": "Trust Model",
+      "slug": "trust-model"
+    },
+    {
+      "id": "urn:ngm:class:circular-causality",
+      "label": "Circular Causality",
+      "slug": "circular-causality"
+    },
+    {
+      "id": "urn:ngm:class:closed-loop-control",
+      "label": "Closed-Loop Control",
+      "slug": "closed-loop-control"
+    },
+    {
+      "id": "urn:ngm:class:control-mechanism",
+      "label": "Control Mechanism",
+      "slug": "control-mechanism"
+    },
+    {
       "id": "urn:ngm:class:coordination-mechanisms",
       "label": "Coordination Mechanisms",
       "slug": "coordination-mechanisms"
+    },
+    {
+      "id": "urn:ngm:class:cybernetic-process",
+      "label": "Cybernetic Process",
+      "slug": "cybernetic-process"
     },
     {
       "id": "urn:ngm:class:economics",
@@ -384,9 +414,24 @@
       "slug": "resource-management"
     },
     {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:system-mechanism",
+      "label": "System Mechanism",
+      "slug": "system-mechanism"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -404,9 +449,29 @@
       "slug": "complexity-science"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:computing-infrastructure",
       "label": "Computing Infrastructure",
       "slug": "computing-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:control-system",
+      "label": "Control System",
+      "slug": "control-system"
+    },
+    {
+      "id": "urn:ngm:class:control-theory",
+      "label": "Control Theory",
+      "slug": "control-theory"
+    },
+    {
+      "id": "urn:ngm:class:cybernetics",
+      "label": "Cybernetics",
+      "slug": "cybernetics"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -419,14 +484,29 @@
       "slug": "information-theory"
     },
     {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:robo-actuation-and-control",
+      "label": "Actuation and Control",
+      "slug": "robo-actuation-and-control"
+    },
+    {
       "id": "urn:ngm:class:social-science",
       "label": "Social Science",
       "slug": "social-science"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
     },
     {
       "id": "urn:ngm:class:applied-mathematics",
@@ -439,14 +519,69 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:control-engineering",
+      "label": "Control Engineering",
+      "slug": "control-engineering"
+    },
+    {
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
+    },
+    {
+      "id": "urn:ngm:class:robotic-system",
+      "label": "Robotic System",
+      "slug": "robotic-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
     },
     {
+      "id": "urn:ngm:class:robo-robot-type",
+      "label": "Robot Type",
+      "slug": "robo-robot-type"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -584,16 +719,16 @@
         "label": "Token Standard"
       },
       {
-        "id": "urn:ngm:class:information-asymmetry",
-        "label": "Information Asymmetry"
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       },
       {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
       },
       {
-        "id": "urn:ngm:class:cryptographic-protocol",
-        "label": "Cryptographic Protocol"
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       }
     ],
     "implements": [
@@ -758,12 +893,12 @@
         "label": "Stream Processing"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "Model Alignment"
       },
       {
-        "id": "urn:ngm:class:data-protection",
-        "label": "Data Protection"
+        "id": "urn:ngm:class:climate-regulation",
+        "label": "Climate Regulation"
       }
     ],
     "standardizedBy": [
@@ -772,38 +907,46 @@
         "label": "ISO-IEC 23257 2021"
       },
       {
+        "id": "urn:ngm:class:iec-61131-3",
+        "label": "IEC 61131-3"
+      },
+      {
+        "id": "urn:ngm:class:ieee-control-systems-society",
+        "label": "IEEE Control Systems Society"
+      },
+      {
+        "id": "urn:ngm:class:ifac",
+        "label": "IFAC"
+      },
+      {
+        "id": "urn:ngm:class:isa-95",
+        "label": "ISA-95"
+      },
+      {
+        "id": "urn:ngm:class:iso-9001-pdca",
+        "label": "ISO 9001 PDCA"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-38500",
         "label": "ISO-IEC 38500"
       },
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
-      },
-      {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
-      },
-      {
-        "id": "urn:ngm:class:itil",
-        "label": "ITIL"
-      },
-      {
-        "id": "urn:ngm:class:togaf",
-        "label": "TOGAF"
-      },
-      {
-        "id": "urn:ngm:class:fido-alliance",
-        "label": "FIDO Alliance"
-      },
-      {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:decentralisation",
         "label": "Decentralisation"
+      },
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       },
       {
         "id": "urn:ngm:class:cloud-computing",
@@ -1129,6 +1272,10 @@
       "label": "Digital Citizenship"
     },
     {
+      "slug": "feedback-system",
+      "label": "Feedback System"
+    },
+    {
       "slug": "identity-graph",
       "label": "Identity Graph"
     },
@@ -1147,6 +1294,10 @@
     {
       "slug": "social-token-economy",
       "label": "Social Token Economy"
+    },
+    {
+      "slug": "trust-networks",
+      "label": "Trust Networks"
     },
     {
       "slug": "trust-and-safety",

@@ -311,6 +311,11 @@
       "slug": "network-component"
     },
     {
+      "id": "urn:ngm:class:protocol",
+      "label": "Protocol",
+      "slug": "protocol"
+    },
+    {
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
       "slug": "bc-network-component"
@@ -349,6 +354,11 @@
       "id": "urn:ngm:class:open-protocol",
       "label": "Open Protocol",
       "slug": "open-protocol"
+    },
+    {
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:sociotechnical-system",
@@ -411,14 +421,29 @@
       "slug": "multi-party-database"
     },
     {
-      "id": "urn:ngm:class:protocol",
-      "label": "Protocol",
-      "slug": "protocol"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
     },
     {
       "id": "urn:ngm:class:state-machine-replication",
       "label": "State Machine Replication",
       "slug": "state-machine-replication"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -431,14 +456,24 @@
       "slug": "distributed-computing"
     },
     {
-      "id": "urn:ngm:class:open-standard",
-      "label": "Open Standard",
-      "slug": "open-standard"
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
     },
     {
       "id": "urn:ngm:class:systems-theory",
@@ -461,6 +496,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -471,36 +511,6 @@
       "slug": "networked-systems"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
-      "id": "urn:ngm:class:technical-standard",
-      "label": "Technical Standard",
-      "slug": "technical-standard"
-    },
-    {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:specification",
-      "label": "Specification",
-      "slug": "specification"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
-    },
-    {
       "id": "urn:ngm:class:technical-documentation",
       "label": "Technical Documentation",
       "slug": "technical-documentation"
@@ -509,6 +519,16 @@
       "id": "urn:ngm:class:documentation",
       "label": "Documentation",
       "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:data",
@@ -845,7 +865,7 @@
         "label": "Internet Archive"
       },
       {
-        "id": "urn:ngm:class:open-sats",
+        "id": "urn:ngm:class:opensats",
         "label": "OpenSats"
       },
       {
@@ -883,12 +903,12 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:digital-infrastructure",
-        "label": "Digital Infrastructure"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning System"
       }
     ],
     "relatedTo": [
@@ -1292,7 +1312,12 @@
       "label": "Tokenomics"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "permissionless-protocol",
+      "label": "Permissionless Protocol"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

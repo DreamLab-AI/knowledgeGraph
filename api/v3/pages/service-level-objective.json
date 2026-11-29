@@ -149,8 +149,8 @@
         "label": "Error Budget"
       },
       {
-        "id": "urn:ngm:class:postmortem",
-        "label": "Postmortem"
+        "id": "urn:ngm:class:post-mortem",
+        "label": "Post-Mortem"
       },
       {
         "id": "urn:ngm:class:toil-reduction",

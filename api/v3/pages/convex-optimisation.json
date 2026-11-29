@@ -161,7 +161,7 @@
       },
       {
         "id": "urn:ngm:class:interior-point-method",
-        "label": "Interior-Point Method"
+        "label": "Interior Point Method"
       },
       {
         "id": "urn:ngm:class:proximal-gradient-method",

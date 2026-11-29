@@ -14,7 +14,6 @@ hasPart:
   - urn:ngm:class:hydraulic-actuator
   - urn:ngm:class:pneumatic-actuator
   - urn:ngm:class:series-elastic-actuator
-  - urn:ngm:class:electric-linear-actuator
 requires:
   - urn:ngm:class:control-system
   - urn:ngm:class:feedback-control
@@ -62,6 +61,7 @@ relatedTo:
   - urn:ngm:class:spacecraft-mechanism
   - urn:ngm:class:robot-component
   - urn:ngm:class:prosthetics
+  - urn:ngm:class:electric-linear-actuator
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

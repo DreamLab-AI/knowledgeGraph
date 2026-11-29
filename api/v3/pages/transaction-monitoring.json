@@ -203,6 +203,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:monitoring",
+      "label": "Monitoring",
+      "slug": "monitoring"
+    },
+    {
       "id": "urn:ngm:class:regulatory-compliance",
       "label": "Regulatory Compliance",
       "slug": "regulatory-compliance"
@@ -221,6 +226,26 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:reliability-engineering",
+      "label": "Reliability Engineering",
+      "slug": "reliability-engineering"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -424,8 +449,8 @@
         "label": "Manual Compliance"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       }
     ],
     "bridgesTo": [
@@ -576,6 +601,10 @@
       {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
       }
     ],
     "relatedTo": [

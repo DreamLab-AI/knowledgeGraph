@@ -392,6 +392,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction Pipeline"
+      },
+      {
         "id": "urn:ngm:class:avatar-system",
         "label": "Avatar System"
       },
@@ -418,10 +422,6 @@
       {
         "id": "urn:ngm:class:affective-computing",
         "label": "Affective Computing"
-      },
-      {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
       }
     ]
   },

@@ -254,24 +254,24 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:optimisation",
-      "label": "Optimisation",
-      "slug": "optimisation"
-    },
-    {
-      "id": "urn:ngm:class:mathematical-foundations",
-      "label": "Mathematical Foundations",
-      "slug": "mathematical-foundations"
-    },
-    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
     },
     {
+      "id": "urn:ngm:class:optimisation",
+      "label": "Optimisation",
+      "slug": "optimisation"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-foundations",
+      "label": "Mathematical Foundations",
+      "slug": "mathematical-foundations"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -374,12 +374,12 @@
         "label": "Predictive Analytics"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:hyperparameter-tuning",
-        "label": "Hyperparameter Tuning"
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "dependsOn": [
@@ -554,6 +554,14 @@
         "label": "Hyperparameter Tuning"
       },
       {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
         "id": "urn:ngm:class:neural-network-training",
         "label": "Neural Network Training"
       },
@@ -570,16 +578,8 @@
         "label": "Supply Chain Management"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
-      },
-      {
-        "id": "urn:ngm:class:algorithm",
-        "label": "Algorithm"
-      },
-      {
-        "id": "urn:ngm:class:cryptography",
-        "label": "Cryptography"
+        "id": "urn:ngm:class:decision-support",
+        "label": "Decision Support"
       }
     ],
     "standardizedBy": [
@@ -883,6 +883,10 @@
     {
       "slug": "covariance-matrix",
       "label": "Covariance Matrix"
+    },
+    {
+      "slug": "mathematical-function",
+      "label": "Mathematical Function"
     },
     {
       "slug": "model-based-control",

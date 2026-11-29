@@ -199,8 +199,8 @@
         "label": "Game Theory"
       },
       {
-        "id": "urn:ngm:class:reactive-agents",
-        "label": "Reactive Agents"
+        "id": "urn:ngm:class:reactive-agent",
+        "label": "Reactive Agent"
       }
     ],
     "contrastsWith": [

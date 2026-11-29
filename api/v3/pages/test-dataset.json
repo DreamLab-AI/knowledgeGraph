@@ -30,12 +30,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:model-evaluation",
@@ -102,6 +97,10 @@
       {
         "id": "urn:ngm:class:hyperparameter-tuning",
         "label": "Hyperparameter Tuning"
+      },
+      {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
       }
     ]
   },
@@ -206,6 +205,10 @@
         "label": "Self-Supervised Learning"
       },
       {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:transfer-learning",
         "label": "Transfer Learning"
       },
@@ -216,10 +219,6 @@
       {
         "id": "urn:ngm:class:data-record",
         "label": "Data Record"
-      },
-      {
-        "id": "urn:ngm:class:data-schema",
-        "label": "Data Schema"
       }
     ],
     "requires": [

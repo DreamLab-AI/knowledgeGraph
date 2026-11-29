@@ -331,7 +331,7 @@
       },
       {
         "id": "urn:ngm:class:ring-allreduce",
-        "label": "Ring-Allreduce"
+        "label": "Ring-AllReduce"
       }
     ],
     "contrastsWith": [

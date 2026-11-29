@@ -694,6 +694,10 @@
     {
       "slug": "empirical-risk-minimisation",
       "label": "Empirical Risk Minimisation"
+    },
+    {
+      "slug": "generalisation-theory",
+      "label": "Generalisation Theory"
     }
   ],
   "reviewBinding": {

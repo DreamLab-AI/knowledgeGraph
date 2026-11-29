@@ -13,7 +13,7 @@ is-a:
   - urn:ngm:class:distributed-systems-protocol
   - urn:ngm:class:blockchain-infrastructure
   - urn:ngm:class:energy-efficient-computing
-  - urn:ngm:class:climate-technology
+  - urn:ngm:class:climate-tech
 hasPart:
   - urn:ngm:class:pure-proof-of-stake
   - urn:ngm:class:hot-stuff
@@ -72,7 +72,7 @@ uses:
   - urn:ngm:class:verifiable-random-function
   - urn:ngm:class:elliptic-curve-cryptography
   - urn:ngm:class:merkle-tree
-  - urn:ngm:class:storage-proofs
+  - urn:ngm:class:storage-proof
 supports:
   - urn:ngm:class:crypto-climate-accord
   - urn:ngm:class:decentralised-finance

@@ -25,7 +25,7 @@ implements:
   - urn:ngm:class:pseudorandom-function
 contrastsWith:
   - urn:ngm:class:symmetric-encryption
-  - urn:ngm:class:checksums
+  - urn:ngm:class:checksum
 bridgesTo:
   - urn:ngm:class:post-quantum-cryptography
   - urn:ngm:class:verifiable-credentials

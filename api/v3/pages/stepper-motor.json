@@ -128,14 +128,34 @@
       "slug": "electromechanical-systems"
     },
     {
+      "id": "urn:ngm:class:hardware-component",
+      "label": "Hardware Component",
+      "slug": "hardware-component"
+    },
+    {
       "id": "urn:ngm:class:robot-actuator",
       "label": "Robot Actuator",
       "slug": "robot-actuator"
     },
     {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -148,14 +168,14 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -166,6 +186,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -301,8 +331,8 @@
         "label": "Programmable Logic Controllers"
       },
       {
-        "id": "urn:ngm:class:feedback-control",
-        "label": "Feedback Control"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "implements": [
@@ -321,12 +351,24 @@
         "label": "Human in the Loop"
       },
       {
+        "id": "urn:ngm:class:component",
+        "label": "Software Component"
+      },
+      {
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
+      },
+      {
         "id": "urn:ngm:class:passive-mechanism",
         "label": "Passive Mechanism"
       },
       {
         "id": "urn:ngm:class:robot-sensor",
         "label": "Robot Sensor"
+      },
+      {
+        "id": "urn:ngm:class:software",
+        "label": "Software"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
@@ -363,12 +405,12 @@
         "label": "Intelligent Agents"
       },
       {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
+        "id": "urn:ngm:class:ai-accelerator",
+        "label": "AI Accelerator"
       },
       {
-        "id": "urn:ngm:class:hardware-component",
-        "label": "Hardware Component"
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       }
     ],
     "uses": [
@@ -393,16 +435,16 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:bus-interface",
+        "label": "Bus Interface"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:pid-control",
         "label": "PID Control"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
-      },
-      {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
       }
     ],
     "supports": [
@@ -419,6 +461,14 @@
         "label": "Supply Chain Management"
       },
       {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
+      {
         "id": "urn:ngm:class:end-effector",
         "label": "Robot End-Effector"
       },
@@ -427,19 +477,19 @@
         "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-standards",
+        "label": "IEEE Standards"
+      },
+      {
+        "id": "urn:ngm:class:jedec",
+        "label": "JEDEC"
+      },
       {
         "id": "urn:ngm:class:iec-61800-adjustable-speed-electrical-power-drive-systems",
         "label": "IEC 61800 Adjustable Speed Electrical Power Drive Systems"
@@ -453,27 +503,27 @@
         "label": "ISO 9283 Manipulating Industrial Robots"
       },
       {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
       },
       {
         "id": "urn:ngm:class:iso-iec-12207",
         "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:edge-computing-node",
+        "label": "Edge Computing Node"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
+      },
       {
         "id": "urn:ngm:class:manipulator",
         "label": "Robotic Manipulator"

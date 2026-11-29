@@ -53,7 +53,7 @@ uses:
   - urn:ngm:class:transfer-learning
   - urn:ngm:class:ensemble-methods
   - urn:ngm:class:prompt-engineering
-  - urn:ngm:class:classifier-models
+  - urn:ngm:class:classifier-model
   - urn:ngm:class:multi-turn-dialogue
 supports:
   - urn:ngm:class:red-teaming

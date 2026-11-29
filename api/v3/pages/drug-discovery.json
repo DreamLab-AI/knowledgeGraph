@@ -351,11 +351,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:biology",
-      "label": "Biology",
-      "slug": "biology"
-    },
-    {
       "id": "urn:ngm:class:data-science",
       "label": "Data Science",
       "slug": "data-science"
@@ -840,6 +835,10 @@
       "label": "Bayesian Optimisation"
     },
     {
+      "slug": "biomedical-informatics",
+      "label": "Biomedical Informatics"
+    },
+    {
       "slug": "collaborative-filtering",
       "label": "Collaborative Filtering"
     },
@@ -850,6 +849,10 @@
     {
       "slug": "compute-infrastructure",
       "label": "Compute Infrastructure"
+    },
+    {
+      "slug": "computer-aided-drug-design",
+      "label": "Computer-Aided Drug Design"
     },
     {
       "slug": "conformal-prediction",

@@ -469,6 +469,11 @@
       "slug": "peer-to-peer-network"
     },
     {
+      "id": "urn:ngm:class:protocol",
+      "label": "Protocol",
+      "slug": "protocol"
+    },
+    {
       "id": "urn:ngm:class:sociotechnical-system",
       "label": "Sociotechnical System",
       "slug": "sociotechnical-system"
@@ -519,14 +524,19 @@
       "slug": "network-component"
     },
     {
-      "id": "urn:ngm:class:protocol",
-      "label": "Protocol",
-      "slug": "protocol"
+      "id": "urn:ngm:class:open-standard",
+      "label": "Open Standard",
+      "slug": "open-standard"
     },
     {
       "id": "urn:ngm:class:specification",
       "label": "Specification",
       "slug": "specification"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
     },
     {
       "id": "urn:ngm:class:bc-network-component",
@@ -554,9 +564,9 @@
       "slug": "network-architecture"
     },
     {
-      "id": "urn:ngm:class:open-standard",
-      "label": "Open Standard",
-      "slug": "open-standard"
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
     },
     {
       "id": "urn:ngm:class:systems-theory",
@@ -599,14 +609,14 @@
       "slug": "multi-party-database"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:state-machine-replication",
@@ -624,19 +634,24 @@
       "slug": "data"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
     },
     {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:concurrent-computing",
@@ -649,14 +664,19 @@
       "slug": "coordination-systems"
     },
     {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
-    },
-    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -984,7 +1004,7 @@
         "label": "Internet Archive"
       },
       {
-        "id": "urn:ngm:class:open-sats",
+        "id": "urn:ngm:class:opensats",
         "label": "OpenSats"
       },
       {
@@ -1006,6 +1026,10 @@
         "label": "Knowledge Representation"
       },
       {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
+      {
         "id": "urn:ngm:class:blockchain-network",
         "label": "Blockchain Network"
       },
@@ -1022,16 +1046,12 @@
         "label": "Telecommunications Infrastructure"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards Ecosystem"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
-      },
-      {
-        "id": "urn:ngm:class:standards",
-        "label": "Standards Ecosystem"
       }
     ],
     "relatedTo": [
@@ -1367,6 +1387,10 @@
     {
       "slug": "death-of-the-internet",
       "label": "Death of the Internet"
+    },
+    {
+      "slug": "decentralised-protocol",
+      "label": "Decentralised Protocol"
     },
     {
       "slug": "decentralised-web",

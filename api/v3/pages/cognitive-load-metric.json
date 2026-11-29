@@ -29,8 +29,8 @@
     "hasPart": [],
     "requires": [
       {
-        "id": "urn:ngm:class:measurement-framework",
-        "label": "Measurement Framework"
+        "id": "urn:ngm:class:measurement-frameworks",
+        "label": "Measurement Frameworks"
       },
       {
         "id": "urn:ngm:class:psychometric-scale",
@@ -348,8 +348,8 @@
       "label": "ISO 9241-112"
     },
     {
-      "slug": "measurement-framework",
-      "label": "Measurement Framework"
+      "slug": "measurement-frameworks",
+      "label": "Measurement Frameworks"
     },
     {
       "slug": "presentation-layer",

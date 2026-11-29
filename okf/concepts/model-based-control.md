@@ -51,7 +51,7 @@ implements:
   - urn:ngm:class:quadratic-programming
   - urn:ngm:class:receding-horizon-control
   - urn:ngm:class:sequential-quadratic-programming
-  - urn:ngm:class:interior-point-methods
+  - urn:ngm:class:interior-point-method
   - urn:ngm:class:koopman-operator-methods
 contrastsWith:
   - urn:ngm:class:model-free-reinforcement-learning

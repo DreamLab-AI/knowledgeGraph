@@ -77,8 +77,8 @@ contrastsWith:
   - urn:ngm:class:relational-database
   - urn:ngm:class:vector-database
   - urn:ngm:class:document-store
-  - urn:ngm:class:key-value-stores
-  - urn:ngm:class:columnar-databases
+  - urn:ngm:class:key-value-store
+  - urn:ngm:class:columnar-database
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:decentralised-web
 bridgesTo:

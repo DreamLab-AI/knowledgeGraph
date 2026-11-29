@@ -78,7 +78,7 @@ uses:
   - urn:ngm:class:tlv-encoding
   - urn:ngm:class:utxo-model
   - urn:ngm:class:taproot-transactions
-  - urn:ngm:class:lightning-channels
+  - urn:ngm:class:lightning-channel
   - urn:ngm:class:universe-servers
 supports:
   - urn:ngm:class:decentralised-exchange

@@ -88,8 +88,8 @@
         "label": "Red Teaming"
       },
       {
-        "id": "urn:ngm:class:dangerous-capability-evaluations",
-        "label": "Dangerous Capability Evaluations"
+        "id": "urn:ngm:class:dangerous-capability-evaluation",
+        "label": "Dangerous Capability Evaluation"
       }
     ],
     "requires": [
@@ -316,6 +316,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:ai-risk",
+      "label": "AI Risk",
+      "slug": "ai-risk"
+    },
+    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -346,9 +351,19 @@
       "slug": "organisational-framework"
     },
     {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -489,8 +504,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:compute-infrastructure",
+        "label": "Compute Infrastructure"
       }
     ],
     "implements": [
@@ -503,28 +518,28 @@
         "label": "NIST AI Risk Management Framework"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:defence-in-depth",
+        "label": "Defence in Depth"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:precautionary-principle",
+        "label": "Precautionary Principle"
       },
       {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
+        "id": "urn:ngm:class:risk-based-regulation",
+        "label": "Risk-Based Regulation"
       },
       {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
+        "id": "urn:ngm:class:sociotechnical-analysis",
+        "label": "Sociotechnical Analysis"
       },
       {
-        "id": "urn:ngm:class:data-driven-learning",
-        "label": "Data-Driven Learning"
+        "id": "urn:ngm:class:tiered-capability-thresholds",
+        "label": "Tiered Capability Thresholds"
       }
     ],
     "contrastsWith": [
@@ -681,20 +696,20 @@
         "label": "OECD AI Principles"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:council-of-europe-ai-convention",
+        "label": "Council of Europe AI Convention"
       },
       {
-        "id": "urn:ngm:class:cobit",
-        "label": "COBIT"
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       },
       {
-        "id": "urn:ngm:class:iso-iec-38500",
-        "label": "ISO-IEC 38500"
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO-IEC 23894"
       },
       {
-        "id": "urn:ngm:class:itil",
-        "label": "ITIL"
+        "id": "urn:ngm:class:mit-ai-risk-repository",
+        "label": "MIT AI Risk Repository"
       }
     ],
     "partOf": [
@@ -705,6 +720,14 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-risk-management",
+        "label": "Enterprise Risk Management"
       }
     ],
     "relatedTo": [
@@ -784,8 +807,8 @@
       "label": "Chain of Thought"
     },
     {
-      "slug": "dangerous-capability-evaluations",
-      "label": "Dangerous Capability Evaluations"
+      "slug": "dangerous-capability-evaluation",
+      "label": "Dangerous Capability Evaluation"
     },
     {
       "slug": "debate",
@@ -1000,6 +1023,10 @@
     {
       "slug": "conspiratorial-thinking-in-technology-communities",
       "label": "Conspiratorial Thinking in Technology Communities"
+    },
+    {
+      "slug": "existential-risk-research",
+      "label": "Existential Risk Research"
     },
     {
       "slug": "music-and-audio",

@@ -41,8 +41,8 @@
         "label": "Data Labelling"
       },
       {
-        "id": "urn:ngm:class:real-time-data-pipelines",
-        "label": "Real-Time Data Pipelines"
+        "id": "urn:ngm:class:real-time-data-pipeline",
+        "label": "Real-Time Data Pipeline"
       }
     ],
     "enables": [

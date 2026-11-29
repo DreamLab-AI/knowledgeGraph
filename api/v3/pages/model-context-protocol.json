@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:agent-communication-protocol",
       "label": "Agent Communication Protocol"
-    },
-    {
-      "id": "urn:ngm:class:json-rpc-protocol",
-      "label": "JSON-RPC Protocol"
     }
   ],
   "entityType": "Class",

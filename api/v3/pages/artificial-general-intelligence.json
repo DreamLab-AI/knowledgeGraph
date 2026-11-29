@@ -1230,6 +1230,14 @@
       "label": "Empathetic AI"
     },
     {
+      "slug": "foundation-model-capability",
+      "label": "Foundation Model Capability"
+    },
+    {
+      "slug": "general-intelligence",
+      "label": "General Intelligence"
+    },
+    {
       "slug": "history-and-path-to-agi",
       "label": "History and Path to AGI"
     },

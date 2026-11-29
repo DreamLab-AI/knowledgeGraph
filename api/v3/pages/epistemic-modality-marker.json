@@ -273,6 +273,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:linguistics",
+      "label": "Linguistics",
+      "slug": "linguistics"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -286,6 +291,11 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
+    },
+    {
+      "id": "urn:ngm:class:interdisciplinary-science",
+      "label": "Interdisciplinary Science",
+      "slug": "interdisciplinary-science"
     }
   ],
   "inheritedRelations": {
@@ -657,6 +667,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "pragmatics",
+      "label": "Pragmatics"
+    },
     {
       "slug": "semantic-role-labelling",
       "label": "Semantic Role Labelling"

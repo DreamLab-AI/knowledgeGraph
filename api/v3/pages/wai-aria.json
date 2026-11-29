@@ -71,6 +71,11 @@
       "slug": "sc-governance-and-safety"
     },
     {
+      "id": "urn:ngm:class:design-thinking",
+      "label": "Design Thinking",
+      "slug": "design-thinking"
+    },
+    {
       "id": "urn:ngm:class:human-robot-interaction",
       "label": "Human Robot Interaction",
       "slug": "human-robot-interaction"
@@ -79,6 +84,16 @@
       "id": "urn:ngm:class:interaction-design",
       "label": "Interaction Design",
       "slug": "interaction-design"
+    },
+    {
+      "id": "urn:ngm:class:quality-assurance",
+      "label": "Quality Assurance",
+      "slug": "quality-assurance"
+    },
+    {
+      "id": "urn:ngm:class:requirements-engineering",
+      "label": "Requirements Engineering",
+      "slug": "requirements-engineering"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -101,9 +116,19 @@
       "slug": "human-computer-interaction"
     },
     {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -134,11 +159,6 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -302,6 +322,14 @@
       {
         "id": "urn:ngm:class:wcag-2-2",
         "label": "WCAG 2.2"
+      },
+      {
+        "id": "urn:ngm:class:quality-assurance",
+        "label": "Quality Assurance"
+      },
+      {
+        "id": "urn:ngm:class:closed-world-assumption",
+        "label": "Closed World Assumption"
       }
     ],
     "contrastsWith": [
@@ -322,6 +350,10 @@
         "label": "Autonomous Robot"
       },
       {
+        "id": "urn:ngm:class:quality-control",
+        "label": "Quality Control"
+      },
+      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
@@ -332,10 +364,6 @@
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
@@ -462,16 +490,16 @@
         "label": "W3C WAI"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:ieee-829",
+        "label": "IEEE 829"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:iso-iec-25010",
+        "label": "ISO-IEC 25010"
       },
       {
-        "id": "urn:ngm:class:iso-iec-ieee-15288",
-        "label": "ISO/IEC/IEEE 15288"
+        "id": "urn:ngm:class:iso-iec-42001",
+        "label": "ISO IEC 42001"
       }
     ],
     "partOf": [
@@ -486,6 +514,14 @@
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:systems-engineering",
+        "label": "Systems Engineering"
       }
     ],
     "relatedTo": [

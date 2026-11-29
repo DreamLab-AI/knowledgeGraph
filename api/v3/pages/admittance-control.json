@@ -332,9 +332,19 @@
       "slug": "dynamical-systems"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
+    },
+    {
+      "id": "urn:ngm:class:information-security",
+      "label": "Information Security",
+      "slug": "information-security"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -370,11 +380,6 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:mathematical-model",
@@ -808,8 +813,8 @@
         "label": "Enterprise Risk Management"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
       }
     ],
     "relatedTo": [

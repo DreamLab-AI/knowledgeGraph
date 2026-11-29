@@ -55,11 +55,6 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:biology",
-      "label": "Biology",
-      "slug": "biology"
-    },
-    {
       "id": "urn:ngm:class:data-science",
       "label": "Data Science",
       "slug": "data-science"

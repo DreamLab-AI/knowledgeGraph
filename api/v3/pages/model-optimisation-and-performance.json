@@ -1084,6 +1084,10 @@
       "label": "Automatic Prompt Optimisation"
     },
     {
+      "slug": "computational-efficiency",
+      "label": "Computational Efficiency"
+    },
+    {
       "slug": "continuous-batching",
       "label": "Continuous Batching"
     },

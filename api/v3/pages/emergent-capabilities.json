@@ -405,6 +405,11 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
@@ -647,8 +652,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",

@@ -345,6 +345,16 @@
       "slug": "governance-framework"
     },
     {
+      "id": "urn:ngm:class:legal-system",
+      "label": "Legal System",
+      "slug": "legal-system"
+    },
+    {
+      "id": "urn:ngm:class:liability",
+      "label": "Liability",
+      "slug": "liability"
+    },
+    {
       "id": "urn:ngm:class:regulatory-compliance",
       "label": "Regulatory Compliance",
       "slug": "regulatory-compliance"
@@ -363,6 +373,11 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
     },
     {
       "id": "urn:ngm:class:market-regulation",
@@ -478,6 +493,16 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -889,6 +914,10 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:product-liability",
+        "label": "Product Liability"
+      },
+      {
         "id": "urn:ngm:class:insurance",
         "label": "Insurance"
       },
@@ -903,10 +932,6 @@
       {
         "id": "urn:ngm:class:bias-mitigation-techniques",
         "label": "Bias Mitigation"
-      },
-      {
-        "id": "urn:ngm:class:gdpr",
-        "label": "GDPR"
       }
     ]
   },
@@ -1354,6 +1379,10 @@
   ],
   "backlinks": [
     {
+      "slug": "civil-liability",
+      "label": "Civil Liability"
+    },
+    {
       "slug": "consumer-protection",
       "label": "Consumer Protection"
     },
@@ -1408,6 +1437,10 @@
     {
       "slug": "safety-and-alignment",
       "label": "Safety and alignment"
+    },
+    {
+      "slug": "tort-law",
+      "label": "Tort Law"
     },
     {
       "slug": "training-data",

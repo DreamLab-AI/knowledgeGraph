@@ -438,9 +438,9 @@
       "slug": "coordination-primitive"
     },
     {
-      "id": "urn:ngm:class:crypto-asset",
-      "label": "Crypto-Asset",
-      "slug": "crypto-asset"
+      "id": "urn:ngm:class:cryptoasset",
+      "label": "Cryptoasset",
+      "slug": "cryptoasset"
     },
     {
       "id": "urn:ngm:class:data-structure",
@@ -578,6 +578,11 @@
       "slug": "complex-systems"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -591,6 +596,11 @@
       "id": "urn:ngm:class:enterprise-token-standards",
       "label": "Enterprise Token Standards",
       "slug": "enterprise-token-standards"
+    },
+    {
+      "id": "urn:ngm:class:hardware-security",
+      "label": "Hardware Security",
+      "slug": "hardware-security"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -608,9 +618,19 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:mechanism-design",
+      "label": "Mechanism Design",
+      "slug": "mechanism-design"
     },
     {
       "id": "urn:ngm:class:network-architecture",
@@ -643,6 +663,16 @@
       "slug": "token-standard"
     },
     {
+      "id": "urn:ngm:class:voting-mechanism",
+      "label": "Voting Mechanism",
+      "slug": "voting-mechanism"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
@@ -651,6 +681,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:computer-hardware",
+      "label": "Computer Hardware",
+      "slug": "computer-hardware"
     },
     {
       "id": "urn:ngm:class:concurrent-computing",
@@ -668,6 +703,11 @@
       "slug": "data-governance"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:digital-asset-standards",
       "label": "Digital Asset Standards",
       "slug": "digital-asset-standards"
@@ -681,6 +721,16 @@
       "id": "urn:ngm:class:financial-instruments",
       "label": "Financial Instruments",
       "slug": "financial-instruments"
+    },
+    {
+      "id": "urn:ngm:class:game-theory",
+      "label": "Game Theory",
+      "slug": "game-theory"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -723,6 +773,11 @@
       "slug": "transferable-right"
     },
     {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -733,19 +788,19 @@
       "slug": "artificial-intelligence-core"
     },
     {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
       "id": "urn:ngm:class:financial-services",
       "label": "Financial Services",
       "slug": "financial-services"
     },
     {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -758,6 +813,16 @@
       "slug": "specification"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:economic-systems",
       "label": "Economic Systems",
       "slug": "economic-systems"
@@ -766,11 +831,6 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
-    },
-    {
-      "id": "urn:ngm:class:infra-data-management",
-      "label": "Data Management (Infrastructure)",
-      "slug": "infra-data-management"
     },
     {
       "id": "urn:ngm:class:technical-documentation",
@@ -1088,8 +1148,8 @@
         "label": "Meta-Governance"
       },
       {
-        "id": "urn:ngm:class:retroactive-airdrops",
-        "label": "Retroactive Airdrops"
+        "id": "urn:ngm:class:retroactive-airdrop",
+        "label": "Retroactive Airdrop"
       },
       {
         "id": "urn:ngm:class:blockchain-interoperability",

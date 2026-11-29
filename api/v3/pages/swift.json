@@ -125,8 +125,8 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:nostro-vostro-accounts",
-        "label": "Nostro Vostro Accounts"
+        "id": "urn:ngm:class:nostro-vostro-account",
+        "label": "Nostro/Vostro Account"
       },
       {
         "id": "urn:ngm:class:real-time-gross-settlement",

@@ -86,7 +86,7 @@ uses:
   - urn:ngm:class:merkle-dag
   - urn:ngm:class:causal-history
   - urn:ngm:class:unique-identifiers-per-replica
-  - urn:ngm:class:version-vectors
+  - urn:ngm:class:version-vector
   - urn:ngm:class:logical-clock
   - urn:ngm:class:replication
 supports:

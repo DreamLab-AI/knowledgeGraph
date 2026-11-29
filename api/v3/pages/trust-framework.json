@@ -22,10 +22,6 @@
       "label": "Governance and Regulation"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework"
     },
@@ -370,6 +366,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -488,6 +489,16 @@
         "label": "Blockchain Provenance"
       }
     ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:accountability",
@@ -540,8 +551,16 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -1015,6 +1034,10 @@
     {
       "slug": "agent2-agent-protocol",
       "label": "Agent2Agent Protocol"
+    },
+    {
+      "slug": "certification-scheme",
+      "label": "Certification Scheme"
     },
     {
       "slug": "data-provenance",

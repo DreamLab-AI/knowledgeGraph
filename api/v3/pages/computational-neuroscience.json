@@ -138,6 +138,11 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:symbolic-reasoning",
       "label": "Symbolic Reasoning",
       "slug": "symbolic-reasoning"
@@ -146,11 +151,6 @@
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:complexity-science",

@@ -245,6 +245,11 @@
       "slug": "symbolic-reasoning"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
       "id": "urn:ngm:class:reasoning",
       "label": "Reasoning",
       "slug": "reasoning"

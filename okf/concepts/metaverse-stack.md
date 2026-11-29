@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:data-layer
   - urn:ngm:class:network-layer
   - urn:ngm:class:physical-layer
-  - urn:ngm:class:interface-specifications
+  - urn:ngm:class:interface-specification
   - urn:ngm:class:component-definitions
 requires:
   - urn:ngm:class:interoperability-protocol

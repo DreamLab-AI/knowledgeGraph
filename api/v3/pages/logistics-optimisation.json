@@ -36,10 +36,6 @@
         "label": "Demand Forecasting"
       },
       {
-        "id": "urn:ngm:class:fleet-management",
-        "label": "Fleet Management"
-      },
-      {
         "id": "urn:ngm:class:last-mile-delivery",
         "label": "Last-Mile Delivery"
       },
@@ -463,6 +459,10 @@
       {
         "id": "urn:ngm:class:hybrid-genetic-search",
         "label": "Hybrid Genetic Search"
+      },
+      {
+        "id": "urn:ngm:class:fleet-management",
+        "label": "Fleet Management"
       }
     ]
   },

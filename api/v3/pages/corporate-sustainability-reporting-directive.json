@@ -161,9 +161,19 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:corporate-governance",
+      "label": "Corporate Governance",
+      "slug": "corporate-governance"
+    },
+    {
       "id": "urn:ngm:class:data-governance",
       "label": "Data Governance",
       "slug": "data-governance"
+    },
+    {
+      "id": "urn:ngm:class:disclosure",
+      "label": "Disclosure",
+      "slug": "disclosure"
     },
     {
       "id": "urn:ngm:class:financial-services",
@@ -189,6 +199,11 @@
       "id": "urn:ngm:class:supervisory-technology",
       "label": "Supervisory Technology",
       "slug": "supervisory-technology"
+    },
+    {
+      "id": "urn:ngm:class:sustainability",
+      "label": "Sustainability",
+      "slug": "sustainability"
     },
     {
       "id": "urn:ngm:class:ai-governance-and-ethics",
@@ -226,9 +241,24 @@
       "slug": "financial-technology"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:transparency",
+      "label": "Transparency",
+      "slug": "transparency"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -249,6 +279,11 @@
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -608,6 +643,10 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:institutional-framework",
+        "label": "Institutional Framework"
+      },
       {
         "id": "urn:ngm:class:regulatory-compliance",
         "label": "Regulatory Compliance"

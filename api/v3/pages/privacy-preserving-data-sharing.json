@@ -68,8 +68,8 @@
         "label": "Collaborative Analytics"
       },
       {
-        "id": "urn:ngm:class:data-clean-rooms",
-        "label": "Data Clean Rooms"
+        "id": "urn:ngm:class:data-clean-room",
+        "label": "Data Clean Room"
       }
     ],
     "dependsOn": [

@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:machine-learning
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:personalized-interaction
-  - urn:ngm:class:recommender-system
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:bayesian-optimisation
 hasPart:
   - urn:ngm:class:contextual-bandit

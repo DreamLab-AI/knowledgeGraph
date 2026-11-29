@@ -9,8 +9,6 @@ maturity: established
 quality: 0.62
 is-a:
   - urn:ngm:class:market-microstructure
-hasPart:
-  - urn:ngm:class:price-discovery
 requires:
   - urn:ngm:class:liquidity
   - urn:ngm:class:order-book

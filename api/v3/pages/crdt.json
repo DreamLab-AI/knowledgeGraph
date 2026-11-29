@@ -318,8 +318,8 @@
         "label": "Unique Identifiers per Replica"
       },
       {
-        "id": "urn:ngm:class:version-vectors",
-        "label": "Version Vectors"
+        "id": "urn:ngm:class:version-vector",
+        "label": "Version Vector"
       },
       {
         "id": "urn:ngm:class:logical-clock",
@@ -453,9 +453,84 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:data-replication",
+      "label": "Data Replication",
+      "slug": "data-replication"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
+    },
+    {
+      "id": "urn:ngm:class:data-synchronization",
+      "label": "Data Synchronization",
+      "slug": "data-synchronization"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:eventual-consistency",
+      "label": "Eventual Consistency",
+      "slug": "eventual-consistency"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
     }
   ],
   "inheritedRelations": {
@@ -477,23 +552,47 @@
         "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:asynchronous-collaboration",
-        "label": "Asynchronous Collaboration"
+        "id": "urn:ngm:class:change-data-capture",
+        "label": "Change Data Capture"
       },
       {
-        "id": "urn:ngm:class:presence-mechanism",
-        "label": "Presence Mechanism"
+        "id": "urn:ngm:class:leader-election",
+        "label": "Leader Election"
       },
       {
-        "id": "urn:ngm:class:shared-workspace",
-        "label": "Shared Workspace"
+        "id": "urn:ngm:class:log-replication",
+        "label": "Log Replication"
       },
       {
-        "id": "urn:ngm:class:synchronous-collaboration",
-        "label": "Synchronous Collaboration"
+        "id": "urn:ngm:class:tensor",
+        "label": "Tensor"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:bandwidth",
+        "label": "Bandwidth"
+      },
+      {
+        "id": "urn:ngm:class:consensus-algorithm",
+        "label": "Consensus Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:network-infrastructure",
+        "label": "Network Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage Systems"
+      },
+      {
+        "id": "urn:ngm:class:algorithm",
+        "label": "Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:memory-management",
+        "label": "Memory Management"
+      },
       {
         "id": "urn:ngm:class:communication-protocol",
         "label": "Communication Protocol"
@@ -501,31 +600,51 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
       }
     ],
     "enables": [
       {
-        "id": "urn:ngm:class:open-source-development",
-        "label": "Open Source Development"
+        "id": "urn:ngm:class:consistency-guarantees",
+        "label": "Consistency Guarantees"
       },
       {
-        "id": "urn:ngm:class:remote-work",
-        "label": "Remote Work"
+        "id": "urn:ngm:class:data-availability",
+        "label": "Data Availability"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:disaster-recovery",
+        "label": "Disaster Recovery"
       },
       {
-        "id": "urn:ngm:class:virtual-team",
-        "label": "Virtual Team"
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:high-availability",
+        "label": "High Availability"
+      },
+      {
+        "id": "urn:ngm:class:graph-neural-network",
+        "label": "Graph Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:memory-allocation",
+        "label": "Memory Allocation"
+      },
+      {
+        "id": "urn:ngm:class:type-system",
+        "label": "Type System"
+      },
       {
         "id": "urn:ngm:class:consensus-algorithm",
         "label": "Consensus Algorithm"
@@ -535,7 +654,25 @@
         "label": "Latency Management"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
+      }
+    ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:data-partitioning",
+        "label": "Data Partitioning"
+      },
+      {
+        "id": "urn:ngm:class:sharding",
+        "label": "Data Sharding"
+      },
       {
         "id": "urn:ngm:class:centralised-workflow",
         "label": "Centralised Workflow"
@@ -543,9 +680,37 @@
       {
         "id": "urn:ngm:class:co-located-collaboration",
         "label": "Co-Located Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:acid-properties",
+        "label": "ACID Properties"
+      },
+      {
+        "id": "urn:ngm:class:linearizability",
+        "label": "Linearizability"
+      },
+      {
+        "id": "urn:ngm:class:serializability",
+        "label": "Serializability"
+      },
+      {
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
+        "id": "urn:ngm:class:distributed-storage",
+        "label": "Distributed Storage"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
+      },
       {
         "id": "urn:ngm:class:ai-assisted-collaboration",
         "label": "AI-Assisted Collaboration"
@@ -557,6 +722,14 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:blockchain-consensus",
+        "label": "Blockchain Consensus"
+      },
+      {
+        "id": "urn:ngm:class:federated-learning",
+        "label": "Federated Learning"
       }
     ],
     "uses": [
@@ -565,23 +738,51 @@
         "label": "Decentralised Identifier"
       },
       {
+        "id": "urn:ngm:class:paxos",
+        "label": "Paxos Protocol"
+      },
+      {
+        "id": "urn:ngm:class:raft",
+        "label": "Raft Protocol"
+      },
+      {
+        "id": "urn:ngm:class:write-ahead-logging",
+        "label": "Write-Ahead Logging"
+      },
+      {
+        "id": "urn:ngm:class:cache-coherence",
+        "label": "Cache Coherence"
+      },
+      {
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
+      },
+      {
         "id": "urn:ngm:class:end-to-end-encryption",
         "label": "End-to-End Encryption"
       },
       {
         "id": "urn:ngm:class:operational-transformation",
         "label": "Operational Transformation"
-      },
-      {
-        "id": "urn:ngm:class:real-time-messaging",
-        "label": "Real-Time Messaging"
-      },
-      {
-        "id": "urn:ngm:class:version-control",
-        "label": "Version Control"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:cloud-storage",
+        "label": "Cloud Storage"
+      },
+      {
+        "id": "urn:ngm:class:computational-complexity-theory",
+        "label": "Computational Complexity"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:sparse-matrix",
+        "label": "Sparse Matrix"
+      },
       {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
@@ -589,6 +790,62 @@
       {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
+      },
+      {
+        "id": "urn:ngm:class:ai-infrastructure",
+        "label": "AI Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:business-intelligence",
+        "label": "Business Intelligence"
+      }
+    ],
+    "standardizedBy": [
+      {
+        "id": "urn:ngm:class:dama-dmbok",
+        "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
+      },
+      {
+        "id": "urn:ngm:class:acm",
+        "label": "ACM"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:base-properties",
+        "label": "BASE Properties"
+      },
+      {
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       }
     ],
     "relatedTo": [
@@ -609,16 +866,20 @@
         "label": "Decentralised Storage"
       },
       {
-        "id": "urn:ngm:class:computer-supported-cooperative-work",
-        "label": "Computer-Supported Cooperative Work"
+        "id": "urn:ngm:class:algorithmic-complexity",
+        "label": "Algorithmic Complexity"
       },
       {
-        "id": "urn:ngm:class:groupware",
-        "label": "Groupware"
+        "id": "urn:ngm:class:graph-theory",
+        "label": "Graph Theory"
       },
       {
-        "id": "urn:ngm:class:social-software",
-        "label": "Social Software"
+        "id": "urn:ngm:class:collective-intelligence-system",
+        "label": "Collective Intelligence System"
+      },
+      {
+        "id": "urn:ngm:class:etsi-domain-data-management",
+        "label": "ETSI Domain: Data Management"
       }
     ]
   },
@@ -928,10 +1189,6 @@
       "label": "Version Vector"
     },
     {
-      "slug": "version-vectors",
-      "label": "Version Vectors"
-    },
-    {
       "slug": "yjs",
       "label": "Yjs"
     },
@@ -986,6 +1243,10 @@
       "label": "Collaborative Whiteboard"
     },
     {
+      "slug": "commutative-data-structure",
+      "label": "Commutative Data Structure"
+    },
+    {
       "slug": "consensus-mechanism",
       "label": "Consensus Mechanism"
     },
@@ -998,6 +1259,22 @@
       "label": "Distributed Computing"
     },
     {
+      "slug": "distributed-data-synchronisation",
+      "label": "Distributed Data Synchronisation"
+    },
+    {
+      "slug": "eventually-consistent-data-structure",
+      "label": "Eventually Consistent Data Structure"
+    },
+    {
+      "slug": "mergeable-data-type",
+      "label": "Mergeable Data Type"
+    },
+    {
+      "slug": "monotone-data-structure",
+      "label": "Monotone Data Structure"
+    },
+    {
       "slug": "offline-operation",
       "label": "Offline Operation"
     },
@@ -1008,6 +1285,10 @@
     {
       "slug": "remote-pair-programming",
       "label": "Remote Pair Programming"
+    },
+    {
+      "slug": "replicated-data-structure",
+      "label": "Replicated Data Structure"
     }
   ],
   "reviewBinding": {

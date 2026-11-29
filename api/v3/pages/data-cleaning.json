@@ -90,6 +90,11 @@
       "slug": "data-management"
     },
     {
+      "id": "urn:ngm:class:data-science",
+      "label": "Data Science",
+      "slug": "data-science"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -103,6 +108,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:data-analytics",
+      "label": "Data Analytics",
+      "slug": "data-analytics"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -258,8 +268,8 @@
         "label": "Data Centre"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:data-engineering",
+        "label": "Data Engineering"
       }
     ],
     "implements": [
@@ -280,6 +290,10 @@
         "label": "Continuous Integration and Delivery"
       },
       {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
@@ -290,10 +304,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
@@ -318,16 +328,16 @@
         "label": "Data Hoarding"
       },
       {
+        "id": "urn:ngm:class:data-engineering",
+        "label": "Data Engineering"
+      },
+      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       },
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
       }
     ],
     "bridgesTo": [
@@ -467,6 +477,10 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"

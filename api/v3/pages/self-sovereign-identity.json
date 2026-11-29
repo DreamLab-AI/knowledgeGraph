@@ -334,8 +334,8 @@
         "label": "XChacha20Poly1305"
       },
       {
-        "id": "urn:ngm:class:camenisch-lysyanskaya-signatures",
-        "label": "Camenisch-Lysyanskaya Signatures"
+        "id": "urn:ngm:class:camenisch-lysyanskaya-signature",
+        "label": "Camenisch-Lysyanskaya Signature"
       },
       {
         "id": "urn:ngm:class:ecdh-1pu",
@@ -520,11 +520,6 @@
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
-    },
-    {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
     },
     {
       "id": "urn:ngm:class:governance-framework",
@@ -1050,8 +1045,8 @@
       "label": "Blockchain"
     },
     {
-      "slug": "camenisch-lysyanskaya-signatures",
-      "label": "Camenisch-Lysyanskaya Signatures"
+      "slug": "camenisch-lysyanskaya-signature",
+      "label": "Camenisch-Lysyanskaya Signature"
     },
     {
       "slug": "cbor",
@@ -1538,6 +1533,10 @@
     {
       "slug": "trust-and-safety",
       "label": "Trust and Safety"
+    },
+    {
+      "slug": "user-centric-identity",
+      "label": "User-Centric Identity"
     },
     {
       "slug": "variational-autoencoder",

@@ -90,7 +90,7 @@ uses:
   - urn:ngm:class:json-data-interchange-format-ld
   - urn:ngm:class:sidetree-protocol
   - urn:ngm:class:cha-cha20-poly1305
-  - urn:ngm:class:camenisch-lysyanskaya-signatures
+  - urn:ngm:class:camenisch-lysyanskaya-signature
   - urn:ngm:class:ecdh-1pu
   - urn:ngm:class:decentralised-identifier
   - urn:ngm:class:verifiable-credentials

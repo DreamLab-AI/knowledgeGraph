@@ -445,6 +445,16 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:diffusion-model",
+      "label": "Diffusion Model",
+      "slug": "diffusion-model"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai",
+      "label": "Generative AI",
+      "slug": "generative-ai"
+    },
+    {
       "id": "urn:ngm:class:inference-layer",
       "label": "Inference Layer",
       "slug": "inference-layer"
@@ -470,6 +480,11 @@
       "slug": "orchestration"
     },
     {
+      "id": "urn:ngm:class:workflow-engine",
+      "label": "Workflow Engine",
+      "slug": "workflow-engine"
+    },
+    {
       "id": "urn:ngm:class:ai-infrastructure",
       "label": "AI Infrastructure",
       "slug": "ai-infrastructure"
@@ -488,6 +503,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:deep-learning",
+      "label": "Deep Learning",
+      "slug": "deep-learning"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",

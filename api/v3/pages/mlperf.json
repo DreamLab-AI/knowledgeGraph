@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
-      },
-      {
         "id": "urn:ngm:class:inference",
         "label": "Inference"
       }
@@ -108,6 +104,10 @@
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:model-training",
+        "label": "Model Training"
       }
     ]
   },

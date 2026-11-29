@@ -639,7 +639,7 @@
       "label": "VGG19"
     },
     {
-      "slug": "x-formers",
+      "slug": "xformers",
       "label": "xFormers"
     },
     {

@@ -784,6 +784,10 @@
       "label": "Perception System"
     },
     {
+      "slug": "probabilistic-machine-learning",
+      "label": "Probabilistic Machine Learning"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
     }

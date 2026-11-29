@@ -211,8 +211,8 @@
         "label": "Fractal Algorithms"
       },
       {
-        "id": "urn:ngm:class:l-systems",
-        "label": "L-Systems"
+        "id": "urn:ngm:class:l-system",
+        "label": "L-System"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",

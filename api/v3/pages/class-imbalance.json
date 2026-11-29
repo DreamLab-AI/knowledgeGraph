@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:focal-loss",
         "label": "Focal Loss"
-      },
-      {
-        "id": "urn:ngm:class:ensemble-methods",
-        "label": "Ensemble Methods"
       }
     ],
     "requires": [
@@ -275,6 +271,10 @@
       {
         "id": "urn:ngm:class:algorithmic-fairness",
         "label": "Algorithmic Fairness"
+      },
+      {
+        "id": "urn:ngm:class:ensemble-methods",
+        "label": "Ensemble Methods"
       }
     ]
   },
@@ -653,10 +653,6 @@
         "label": "Continual Learning"
       },
       {
-        "id": "urn:ngm:class:ensemble-methods",
-        "label": "Ensemble Method"
-      },
-      {
         "id": "urn:ngm:class:few-shot-learning",
         "label": "Few-Shot Learning"
       },
@@ -667,6 +663,10 @@
       {
         "id": "urn:ngm:class:probabilistic-inference",
         "label": "Probabilistic Inference"
+      },
+      {
+        "id": "urn:ngm:class:representation-learning",
+        "label": "Representation Learning"
       }
     ]
   },

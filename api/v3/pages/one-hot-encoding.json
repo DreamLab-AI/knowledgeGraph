@@ -133,6 +133,11 @@
       "slug": "data-management"
     },
     {
+      "id": "urn:ngm:class:data-science",
+      "label": "Data Science",
+      "slug": "data-science"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -156,6 +161,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:data-analytics",
+      "label": "Data Analytics",
+      "slug": "data-analytics"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -333,6 +343,10 @@
         "label": "Continuous Integration and Delivery"
       },
       {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:active-learning",
         "label": "Active Learning"
       },
@@ -343,10 +357,6 @@
       {
         "id": "urn:ngm:class:backpropagation",
         "label": "Backpropagation"
-      },
-      {
-        "id": "urn:ngm:class:bayesian-inference",
-        "label": "Bayesian Inference"
       }
     ],
     "contrastsWith": [
@@ -379,8 +389,8 @@
         "label": "Data Hoarding"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:data-engineering",
+        "label": "Data Engineering"
       }
     ],
     "bridgesTo": [
@@ -527,6 +537,10 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",

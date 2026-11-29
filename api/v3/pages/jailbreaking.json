@@ -186,8 +186,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:classifier-models",
-        "label": "Classifier Models"
+        "id": "urn:ngm:class:classifier-model",
+        "label": "Classifier Model"
       },
       {
         "id": "urn:ngm:class:multi-turn-dialogue",
@@ -843,8 +843,8 @@
       "label": "Chain of Thought"
     },
     {
-      "slug": "classifier-models",
-      "label": "Classifier Models"
+      "slug": "classifier-model",
+      "label": "Classifier Model"
     },
     {
       "slug": "constitutional-classifiers",

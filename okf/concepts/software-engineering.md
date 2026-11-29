@@ -16,7 +16,7 @@ hasPart:
   - urn:ngm:class:requirements-engineering
   - urn:ngm:class:devops
   - urn:ngm:class:continuous-integration
-  - urn:ngm:class:software-design-patterns
+  - urn:ngm:class:software-design-pattern
   - urn:ngm:class:software-development
   - urn:ngm:class:version-control
   - urn:ngm:class:testing-process

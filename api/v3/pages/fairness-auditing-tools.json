@@ -32,10 +32,6 @@
         "label": "Fairness Metrics"
       },
       {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection Methods"
-      },
-      {
         "id": "urn:ngm:class:bias-mitigation-techniques",
         "label": "Bias Mitigation Techniques"
       }
@@ -97,6 +93,10 @@
       {
         "id": "urn:ngm:class:ai-governance-framework",
         "label": "AI Governance Framework"
+      },
+      {
+        "id": "urn:ngm:class:bias-detection-methods",
+        "label": "Bias Detection Methods"
       }
     ]
   },

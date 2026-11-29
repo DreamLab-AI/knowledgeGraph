@@ -240,6 +240,11 @@
       "slug": "ai-technique"
     },
     {
+      "id": "urn:ngm:class:algorithm",
+      "label": "Algorithm",
+      "slug": "algorithm"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -265,6 +270,11 @@
       "slug": "artificial-intelligence-core"
     },
     {
+      "id": "urn:ngm:class:computational-modelling",
+      "label": "Computational Modelling",
+      "slug": "computational-modelling"
+    },
+    {
       "id": "urn:ngm:class:probability-theory",
       "label": "Probability Theory",
       "slug": "probability-theory"
@@ -273,6 +283,16 @@
       "id": "urn:ngm:class:measure-theory",
       "label": "Measure Theory",
       "slug": "measure-theory"
+    },
+    {
+      "id": "urn:ngm:class:scientific-machine-learning",
+      "label": "Scientific Machine Learning",
+      "slug": "scientific-machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:scientific-discovery",
+      "label": "Scientific Discovery",
+      "slug": "scientific-discovery"
     }
   ],
   "inheritedRelations": {
@@ -316,6 +336,14 @@
         "label": "Sampling"
       },
       {
+        "id": "urn:ngm:class:formal-language",
+        "label": "Formal Language"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
+      },
+      {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
       },
@@ -334,14 +362,6 @@
       {
         "id": "urn:ngm:class:calculus",
         "label": "Calculus"
-      },
-      {
-        "id": "urn:ngm:class:linear-algebra",
-        "label": "Linear Algebra"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -362,23 +382,31 @@
         "label": "System Identification"
       },
       {
-        "id": "urn:ngm:class:adaptive-npcs",
-        "label": "Adaptive NPCs"
+        "id": "urn:ngm:class:automation",
+        "label": "Automation"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous Systems"
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:content-generation",
-        "label": "Content Generation"
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:formal-language",
+        "label": "Formal Language"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-logic",
+        "label": "Mathematical Logic"
+      },
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
@@ -402,20 +430,16 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:probability-theory",
-        "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
       }
     ],
     "implements": [
       {
         "id": "urn:ngm:class:regression",
         "label": "Regression"
+      },
+      {
+        "id": "urn:ngm:class:turing-machine",
+        "label": "Turing Machine"
       },
       {
         "id": "urn:ngm:class:frequentist-inference",
@@ -440,13 +464,13 @@
       {
         "id": "urn:ngm:class:bayesian-inference",
         "label": "Bayesian Inference"
-      },
-      {
-        "id": "urn:ngm:class:continual-learning",
-        "label": "Continual Learning"
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic"
+      },
       {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
@@ -460,6 +484,14 @@
         "label": "Symbolic AI"
       },
       {
+        "id": "urn:ngm:class:agent-based-modelling",
+        "label": "Agent-Based Modelling"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:deterministic-computation",
         "label": "Deterministic Computation"
       },
@@ -469,6 +501,14 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:robotic-process-automation",
+        "label": "Robotic Process Automation"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
       {
         "id": "urn:ngm:class:association-rule-learning",
         "label": "Association Rule Learning"
@@ -492,20 +532,24 @@
       {
         "id": "urn:ngm:class:smart-grid",
         "label": "Smart Grid"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-optimisation",
-        "label": "Supply Chain Optimisation"
-      },
-      {
-        "id": "urn:ngm:class:financial-modelling",
-        "label": "Financial Modelling"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:optimisation",
         "label": "Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:data-structure",
+        "label": "Data Structure"
+      },
+      {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Inference"
       },
       {
         "id": "urn:ngm:class:bayesian-inference",
@@ -522,18 +566,6 @@
       {
         "id": "urn:ngm:class:probabilistic-model",
         "label": "Probabilistic Model"
-      },
-      {
-        "id": "urn:ngm:class:statistical-model",
-        "label": "Statistical Model"
-      },
-      {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
-      },
-      {
-        "id": "urn:ngm:class:hypothesis-testing",
-        "label": "Hypothesis Testing"
       }
     ],
     "supports": [
@@ -546,31 +578,39 @@
         "label": "Uncertainty Quantification"
       },
       {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
+      },
+      {
+        "id": "urn:ngm:class:neural-network",
+        "label": "Neural Network"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
       },
       {
         "id": "urn:ngm:class:intelligent-automation",
         "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:causal-inference",
-        "label": "Causal Inference"
-      },
-      {
-        "id": "urn:ngm:class:statistical-process-control",
-        "label": "Statistical Process Control"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:nist",
+        "label": "NIST"
+      },
       {
         "id": "urn:ngm:class:iso-iec-23053",
         "label": "ISO-IEC 23053"
@@ -582,6 +622,10 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
+      },
+      {
+        "id": "urn:ngm:class:siam",
+        "label": "SIAM"
       }
     ],
     "partOf": [
@@ -590,12 +634,32 @@
         "label": "Statistics"
       },
       {
+        "id": "urn:ngm:class:algorithmic-framework",
+        "label": "Algorithmic Framework"
+      },
+      {
+        "id": "urn:ngm:class:computational-modelling",
+        "label": "Computational Modelling"
+      },
+      {
+        "id": "urn:ngm:class:software-system",
+        "label": "Software System"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
       }
     ],
     "relatedTo": [
@@ -658,6 +722,10 @@
     {
       "slug": "covariance-matrix",
       "label": "Covariance Matrix"
+    },
+    {
+      "slug": "iterative-algorithm",
+      "label": "Iterative Algorithm"
     },
     {
       "slug": "probabilistic-model",

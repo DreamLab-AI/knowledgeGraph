@@ -115,11 +115,6 @@
       "slug": "certification-scheme"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -165,6 +160,11 @@
       "slug": "economics"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -183,6 +183,16 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -390,8 +400,8 @@
         "label": "Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       },
       {
         "id": "urn:ngm:class:ad-hoc-identity",

@@ -28,7 +28,7 @@ dependsOn:
 implements:
   - urn:ngm:class:bip44
   - urn:ngm:class:open-source-firmware
-  - urn:ngm:class:bip32
+  - urn:ngm:class:bip-32
 contrastsWith:
   - urn:ngm:class:ledger
   - urn:ngm:class:hot-wallet

@@ -9,8 +9,6 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:cryptographic-primitive
-hasPart:
-  - urn:ngm:class:block-header
 requires:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:cryptographic-hash-function

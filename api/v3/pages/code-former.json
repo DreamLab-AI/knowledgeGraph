@@ -409,6 +409,11 @@
       "slug": "biometric-authentication"
     },
     {
+      "id": "urn:ngm:class:image-processing",
+      "label": "Image Processing",
+      "slug": "image-processing"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -422,6 +427,11 @@
       "id": "urn:ngm:class:authentication",
       "label": "Authentication",
       "slug": "authentication"
+    },
+    {
+      "id": "urn:ngm:class:signal-processing",
+      "label": "Signal Processing",
+      "slug": "signal-processing"
     },
     {
       "id": "urn:ngm:class:identity-and-access-management",
@@ -641,12 +651,12 @@
         "label": "Token-Based Authentication"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:point-cloud-processing",
+        "label": "Point Cloud Processing"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
+        "id": "urn:ngm:class:expert-systems",
+        "label": "Expert System"
       }
     ],
     "bridgesTo": [
@@ -773,19 +783,27 @@
         "label": "NIST FRVT"
       },
       {
+        "id": "urn:ngm:class:ieee-signal-processing-society",
+        "label": "IEEE Signal Processing Society"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc1-sc29",
+        "label": "ISO/IEC JTC1 SC29"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23053",
         "label": "ISO-IEC 23053"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
+      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"

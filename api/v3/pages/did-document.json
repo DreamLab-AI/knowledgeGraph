@@ -279,11 +279,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"

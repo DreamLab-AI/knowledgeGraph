@@ -477,8 +477,8 @@
         "label": "Ground Truth Labels"
       },
       {
-        "id": "urn:ngm:class:held-out-test-sets",
-        "label": "Held-Out Test Sets"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
       },
       {
         "id": "urn:ngm:class:leaderboard",
@@ -503,8 +503,8 @@
         "label": "Ground Truth Labels"
       },
       {
-        "id": "urn:ngm:class:held-out-test-sets",
-        "label": "Held-Out Test Sets"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
       },
       {
         "id": "urn:ngm:class:data-annotation",

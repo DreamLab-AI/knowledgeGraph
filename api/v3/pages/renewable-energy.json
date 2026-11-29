@@ -212,6 +212,11 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -375,8 +380,8 @@
         "label": "Behind-the-Meter Generation"
       },
       {
-        "id": "urn:ngm:class:capacity-markets",
-        "label": "Capacity Markets"
+        "id": "urn:ngm:class:capacity-market",
+        "label": "Capacity Market"
       },
       {
         "id": "urn:ngm:class:carbon-offsetting",

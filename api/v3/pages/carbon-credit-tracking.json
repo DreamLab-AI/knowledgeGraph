@@ -1365,12 +1365,20 @@
       "label": "decentralised finance"
     },
     {
+      "slug": "distributed-ledger-application",
+      "label": "Distributed Ledger Application"
+    },
+    {
       "slug": "economics",
       "label": "Economics"
     },
     {
       "slug": "energy-and-power",
       "label": "Energy and Power"
+    },
+    {
+      "slug": "environmental-finance",
+      "label": "Environmental Finance"
     },
     {
       "slug": "fashion",

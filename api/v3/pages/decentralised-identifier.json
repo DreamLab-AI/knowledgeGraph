@@ -564,11 +564,6 @@
       "slug": "dc-protocol-and-infra"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -978,8 +973,8 @@
         "label": "Bitstring Status List"
       },
       {
-        "id": "urn:ngm:class:camenisch-lysyanskaya-signatures",
-        "label": "Camenisch-Lysyanskaya Signatures"
+        "id": "urn:ngm:class:camenisch-lysyanskaya-signature",
+        "label": "Camenisch-Lysyanskaya Signature"
       }
     ],
     "supports": [
@@ -2011,6 +2006,10 @@
       "label": "Credential Format Standard"
     },
     {
+      "slug": "cryptographic-identifier",
+      "label": "Cryptographic Identifier"
+    },
+    {
       "slug": "decentralised-web",
       "label": "Decentralised Web"
     },
@@ -2033,6 +2032,10 @@
     {
       "slug": "security-binding",
       "label": "Security Binding"
+    },
+    {
+      "slug": "self-sovereign-identifier",
+      "label": "Self-Sovereign Identifier"
     }
   ],
   "reviewBinding": {

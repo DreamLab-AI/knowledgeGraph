@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:demographic-parity
   - urn:ngm:class:equalized-odds
-  - urn:ngm:class:group-vs-individual-fairness
 requires:
   - urn:ngm:class:confusion-matrix
   - urn:ngm:class:protected-attributes
@@ -48,6 +47,7 @@ relatedTo:
   - urn:ngm:class:fairness-assessment
   - urn:ngm:class:fairness-auditing-tools
   - urn:ngm:class:fairness-accuracy-tradeoffs
+  - urn:ngm:class:group-vs-individual-fairness
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:45:00Z"}
 ---
 

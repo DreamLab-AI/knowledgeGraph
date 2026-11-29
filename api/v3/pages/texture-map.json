@@ -68,7 +68,7 @@
     "implements": [],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:procedural-material",
+        "id": "urn:ngm:class:procedural-texture",
         "label": "Procedural Material"
       },
       {

@@ -32,7 +32,7 @@ bridgesTo:
   - urn:ngm:class:lidar
 uses:
   - urn:ngm:class:homography
-  - urn:ngm:class:non-linear-least-squares
+  - urn:ngm:class:nonlinear-least-squares
   - urn:ngm:class:chessboard-pattern
 supports:
   - urn:ngm:class:simultaneous-localisation-and-mapping

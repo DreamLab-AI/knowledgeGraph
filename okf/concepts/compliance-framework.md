@@ -24,7 +24,7 @@ implements:
   - urn:ngm:class:eu-ai-act
   - urn:ngm:class:nist-ai-risk-management-framework
 contrastsWith:
-  - urn:ngm:class:voluntary-guidelines
+  - urn:ngm:class:voluntary-guideline
 bridgesTo:
   - urn:ngm:class:blockchain
   - urn:ngm:class:smart-contract

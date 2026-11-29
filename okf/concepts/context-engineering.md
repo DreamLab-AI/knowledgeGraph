@@ -69,7 +69,7 @@ uses:
 supports:
   - urn:ngm:class:browser-agents
   - urn:ngm:class:coding-agents
-  - urn:ngm:class:customer-service-agents
+  - urn:ngm:class:customer-service-agent
   - urn:ngm:class:research-agents
   - urn:ngm:class:retrieval-augmented-generation
   - urn:ngm:class:workflow-automation

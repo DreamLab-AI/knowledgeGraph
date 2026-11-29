@@ -259,8 +259,8 @@
         "label": "Decentralised Finance"
       },
       {
-        "id": "urn:ngm:class:digital-mrvs",
-        "label": "Digital MRVs"
+        "id": "urn:ngm:class:digital-mrv",
+        "label": "Digital MRV"
       },
       {
         "id": "urn:ngm:class:carbon-credit-token",

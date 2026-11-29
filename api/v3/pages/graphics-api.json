@@ -360,6 +360,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
       "id": "urn:ngm:class:hardware-abstraction",
       "label": "Hardware Abstraction",
       "slug": "hardware-abstraction"
@@ -534,6 +539,10 @@
       {
         "id": "urn:ngm:class:system-on-chip",
         "label": "System-on-Chip"
+      },
+      {
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "implements": [
@@ -580,6 +589,14 @@
         "label": "Bare-Metal Programming"
       },
       {
+        "id": "urn:ngm:class:software",
+        "label": "Software"
+      },
+      {
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
+      },
+      {
         "id": "urn:ngm:class:hardware-specific-optimisation",
         "label": "Hardware-Specific Optimisation"
       },
@@ -594,10 +611,6 @@
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -622,16 +635,16 @@
         "label": "Robotics Middleware"
       },
       {
+        "id": "urn:ngm:class:neural-processing-unit",
+        "label": "Neural Processing Unit"
+      },
+      {
+        "id": "urn:ngm:class:trusted-execution-environment",
+        "label": "Trusted Execution Environment"
+      },
+      {
         "id": "urn:ngm:class:ai-accelerator",
         "label": "AI Accelerator"
-      },
-      {
-        "id": "urn:ngm:class:webgpu",
-        "label": "WebGPU"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
       }
     ],
     "uses": [
@@ -690,16 +703,16 @@
         "label": "Middleware"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "standardizedBy": [
@@ -710,6 +723,14 @@
       {
         "id": "urn:ngm:class:openapi",
         "label": "OpenAPI"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:jedec",
+        "label": "JEDEC"
       },
       {
         "id": "urn:ngm:class:ieee-std-730",
@@ -726,14 +747,6 @@
       {
         "id": "urn:ngm:class:open-xr",
         "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
       }
     ],
     "partOf": [
@@ -1217,6 +1230,10 @@
       "label": "Graphics Processing"
     },
     {
+      "slug": "hardware-interface",
+      "label": "Hardware Interface"
+    },
+    {
       "slug": "microsoft",
       "label": "Microsoft"
     },
@@ -1231,6 +1248,10 @@
     {
       "slug": "real-time-rendering-pipeline",
       "label": "Real-Time Rendering Pipeline"
+    },
+    {
+      "slug": "rendering-interface",
+      "label": "Rendering Interface"
     },
     {
       "slug": "rendering-pipeline",

@@ -112,8 +112,8 @@
         "label": "SHA-256"
       },
       {
-        "id": "urn:ngm:class:bip-32-hd-wallets",
-        "label": "BIP-32 HD Wallets"
+        "id": "urn:ngm:class:bip-32-hd-wallet",
+        "label": "BIP-32 HD Wallet"
       }
     ],
     "supports": [

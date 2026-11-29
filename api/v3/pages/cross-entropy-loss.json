@@ -32,10 +32,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:softmax-function",
-        "label": "Softmax Function"
-      },
-      {
         "id": "urn:ngm:class:kullback-leibler-divergence",
         "label": "Kullback-Leibler Divergence"
       },
@@ -226,6 +222,10 @@
       {
         "id": "urn:ngm:class:label-smoothing",
         "label": "Label Smoothing"
+      },
+      {
+        "id": "urn:ngm:class:softmax-function",
+        "label": "Softmax Function"
       }
     ]
   },
@@ -500,8 +500,8 @@
         "label": "Statistical Process Control"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       }
     ],
     "standardizedBy": [

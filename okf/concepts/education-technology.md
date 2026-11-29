@@ -96,7 +96,7 @@ relatedTo:
   - urn:ngm:class:gamification
   - urn:ngm:class:knowledge-graph
   - urn:ngm:class:open-educational-resources
-  - urn:ngm:class:learning-science
+  - urn:ngm:class:learning-sciences
   - urn:ngm:class:human-computer-interaction
   - urn:ngm:class:metaverse-technology
   - urn:ngm:class:extended-reality

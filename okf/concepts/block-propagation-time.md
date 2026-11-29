@@ -11,8 +11,6 @@ is-a:
   - urn:ngm:class:bc-protocol-and-consensus
   - urn:ngm:class:blockchain-entity
   - urn:ngm:class:network-component
-hasPart:
-  - urn:ngm:class:block-propagation
 requires:
   - urn:ngm:class:gossip-protocol
   - urn:ngm:class:peer-to-peer-network
@@ -30,6 +28,7 @@ relatedTo:
   - urn:ngm:class:blockchain-network
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:blockchain-infrastructure
+  - urn:ngm:class:block-propagation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

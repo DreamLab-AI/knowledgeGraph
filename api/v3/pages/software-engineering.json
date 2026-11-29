@@ -52,8 +52,8 @@
         "label": "Continuous Integration"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       },
       {
         "id": "urn:ngm:class:software-development",

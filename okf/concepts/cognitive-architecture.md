@@ -21,9 +21,9 @@ hasPart:
   - urn:ngm:class:planning-and-scheduling
   - urn:ngm:class:perception
   - urn:ngm:class:action-selection
-  - urn:ngm:class:meta-cognition
+  - urn:ngm:class:metacognition
   - urn:ngm:class:production-rules
-  - urn:ngm:class:goal-directed-behaviour
+  - urn:ngm:class:goal-directed-behavior
 requires:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:ontology

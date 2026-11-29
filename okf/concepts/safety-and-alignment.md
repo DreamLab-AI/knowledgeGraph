@@ -25,7 +25,7 @@ hasPart:
   - urn:ngm:class:weak-to-strong-generalisation
   - urn:ngm:class:constitutional-ai
   - urn:ngm:class:red-teaming
-  - urn:ngm:class:dangerous-capability-evaluations
+  - urn:ngm:class:dangerous-capability-evaluation
 requires:
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:governance-framework

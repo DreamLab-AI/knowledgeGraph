@@ -138,6 +138,11 @@
       "slug": "mathematical-model"
     },
     {
+      "id": "urn:ngm:class:policy",
+      "label": "Policy",
+      "slug": "policy"
+    },
+    {
       "id": "urn:ngm:class:systems-theory",
       "label": "Systems Theory",
       "slug": "systems-theory"
@@ -156,6 +161,11 @@
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
     },
     {
       "id": "urn:ngm:class:information-theory",
@@ -213,9 +223,24 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
+    },
+    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -581,6 +606,10 @@
       {
         "id": "urn:ngm:class:simulation",
         "label": "Simulation"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       },
       {
         "id": "urn:ngm:class:machine-learning",

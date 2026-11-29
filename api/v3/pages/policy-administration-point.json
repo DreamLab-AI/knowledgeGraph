@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
         "id": "urn:ngm:class:data-schema",
         "label": "Data Schema"
       }
@@ -101,6 +97,10 @@
       {
         "id": "urn:ngm:class:security",
         "label": "Security"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ]
   },

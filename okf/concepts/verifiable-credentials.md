@@ -42,7 +42,7 @@ enables:
   - urn:ngm:class:selective-disclosure
   - urn:ngm:class:self-sovereign-identity
   - urn:ngm:class:cross-border-identity-recognition
-  - urn:ngm:class:verifiable-presentations
+  - urn:ngm:class:verifiable-presentation
   - urn:ngm:class:trustable-attestations
   - urn:ngm:class:privacy-preserving-verification
 dependsOn:

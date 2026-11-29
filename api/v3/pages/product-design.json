@@ -212,8 +212,8 @@
         "label": "Agile Design"
       },
       {
-        "id": "urn:ngm:class:design-sprints",
-        "label": "Design Sprints"
+        "id": "urn:ngm:class:design-sprint",
+        "label": "Design Sprint"
       },
       {
         "id": "urn:ngm:class:jobs-to-be-done-framework",
@@ -423,6 +423,11 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:systems-theory",
       "label": "Systems Theory",
       "slug": "systems-theory"
@@ -433,14 +438,14 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -519,12 +524,12 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:model-based-systems-engineering",
+        "label": "Model-Based Systems Engineering"
       },
       {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
+        "id": "urn:ngm:class:computational-infrastructure",
+        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -587,6 +592,14 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:project-management",
+        "label": "Project Management"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
@@ -683,16 +696,20 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:functional-safety",
+        "label": "Functional Safety"
+      },
+      {
+        "id": "urn:ngm:class:regulatory-compliance",
+        "label": "Regulatory Compliance"
+      },
+      {
+        "id": "urn:ngm:class:robo-safety-and-standards",
+        "label": "Safety and Standards"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -705,16 +722,12 @@
         "label": "WebXR"
       },
       {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
+        "id": "urn:ngm:class:iso-iec-ieee-15288",
+        "label": "ISO/IEC/IEEE 15288"
       },
       {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       },
       {
         "id": "urn:ngm:class:acm",
@@ -725,8 +738,12 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
       }
     ],
     "relatedTo": [
@@ -846,8 +863,8 @@
       "label": "Design Research"
     },
     {
-      "slug": "design-sprints",
-      "label": "Design Sprints"
+      "slug": "design-sprint",
+      "label": "Design Sprint"
     },
     {
       "slug": "design-systems",
@@ -1118,6 +1135,14 @@
     {
       "slug": "constraint-based-design",
       "label": "Constraint Based Design"
+    },
+    {
+      "slug": "creative-practice",
+      "label": "Creative Practice"
+    },
+    {
+      "slug": "engineering-design",
+      "label": "Engineering Design"
     },
     {
       "slug": "object-detection-and-tracking",

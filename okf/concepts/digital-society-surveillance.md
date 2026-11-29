@@ -23,7 +23,7 @@ hasPart:
   - urn:ngm:class:surveillance-capitalism
   - urn:ngm:class:mass-surveillance
   - urn:ngm:class:biometric-tracking
-  - urn:ngm:class:social-credit-systems
+  - urn:ngm:class:social-credit-system
   - urn:ngm:class:bossware
   - urn:ngm:class:smart-city-sensors
   - urn:ngm:class:school-surveillance

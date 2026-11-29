@@ -203,9 +203,24 @@
       "slug": "automation"
     },
     {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:regulation",
+      "label": "Regulation",
+      "slug": "regulation"
+    },
+    {
+      "id": "urn:ngm:class:safety-engineering",
+      "label": "Safety Engineering",
+      "slug": "safety-engineering"
     },
     {
       "id": "urn:ngm:class:specification",
@@ -218,9 +233,19 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -615,6 +640,14 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:public-policy",
+        "label": "Public Policy"
+      },
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"

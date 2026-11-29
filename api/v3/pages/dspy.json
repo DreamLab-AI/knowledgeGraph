@@ -705,8 +705,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       }
     ],
     "uses": [

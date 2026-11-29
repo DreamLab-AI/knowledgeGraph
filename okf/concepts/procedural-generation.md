@@ -36,7 +36,7 @@ enables:
   - urn:ngm:class:dynamic-environments
 dependsOn:
   - urn:ngm:class:perlin-noise
-  - urn:ngm:class:l-systems
+  - urn:ngm:class:l-system
   - urn:ngm:class:machine-learning-discipline-model
   - urn:ngm:class:fractal-algorithms
 implements:

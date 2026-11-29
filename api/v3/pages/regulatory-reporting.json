@@ -172,7 +172,7 @@
         "label": "FATF Recommendations"
       },
       {
-        "id": "urn:ngm:class:mi-fid-ii",
+        "id": "urn:ngm:class:mifid-ii",
         "label": "MiFID II"
       },
       {
@@ -604,8 +604,8 @@
         "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       }
     ],
     "bridgesTo": [
@@ -919,7 +919,7 @@
       "label": "MAS"
     },
     {
-      "slug": "mi-fid-ii",
+      "slug": "mifid-ii",
       "label": "MiFID II"
     },
     {

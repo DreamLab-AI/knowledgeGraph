@@ -297,6 +297,11 @@
       "slug": "blockchain-entity"
     },
     {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
       "id": "urn:ngm:class:high-performance-computing",
       "label": "High-Performance Computing",
       "slug": "high-performance-computing"
@@ -347,6 +352,16 @@
       "slug": "computing-infrastructure"
     },
     {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -362,9 +377,24 @@
       "slug": "distributed-ledger"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -375,6 +405,11 @@
       "id": "urn:ngm:class:append-only-log",
       "label": "Append-Only Log",
       "slug": "append-only-log"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
     },
     {
       "id": "urn:ngm:class:data-structure",
@@ -392,9 +427,9 @@
       "slug": "distributed-system"
     },
     {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:multi-party-database",
@@ -402,44 +437,24 @@
       "slug": "multi-party-database"
     },
     {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
       "id": "urn:ngm:class:state-machine-replication",
       "label": "State Machine Replication",
       "slug": "state-machine-replication"
     },
     {
-      "id": "urn:ngm:class:distributed-computing",
-      "label": "Distributed Computing",
-      "slug": "distributed-computing"
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:concurrent-computing",
-      "label": "Concurrent Computing",
-      "slug": "concurrent-computing"
-    },
-    {
-      "id": "urn:ngm:class:coordination-systems",
-      "label": "Coordination Systems",
-      "slug": "coordination-systems"
-    },
-    {
-      "id": "urn:ngm:class:infra-network-and-comms",
-      "label": "Network and Communication",
-      "slug": "infra-network-and-comms"
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -447,9 +462,19 @@
       "slug": "infra-software-engineering"
     },
     {
-      "id": "urn:ngm:class:networked-systems",
-      "label": "Networked Systems",
-      "slug": "networked-systems"
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -645,16 +670,16 @@
         "label": "General-Purpose Computing"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:centralised-computing",
+        "label": "Centralised Computing"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
+        "id": "urn:ngm:class:embarrassingly-parallel-batch",
+        "label": "Embarrassingly Parallel Batch"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:mainframe-computing",
+        "label": "Mainframe Computing"
       }
     ],
     "bridgesTo": [
@@ -781,16 +806,16 @@
         "label": "NeurIPS Systems Track"
       },
       {
-        "id": "urn:ngm:class:iso-iec-23053",
-        "label": "ISO-IEC 23053"
+        "id": "urn:ngm:class:apache-software-foundation",
+        "label": "Apache Software Foundation"
       },
       {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
+        "id": "urn:ngm:class:cloud-native-computing-foundation",
+        "label": "Cloud Native Computing Foundation"
       },
       {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
+        "id": "urn:ngm:class:g-rpc",
+        "label": "gRPC Specification"
       }
     ],
     "partOf": [
@@ -896,6 +921,10 @@
     {
       "slug": "cryptocurrency",
       "label": "Cryptocurrency"
+    },
+    {
+      "slug": "decentralised-system",
+      "label": "Decentralised System"
     },
     {
       "slug": "prime-intellect",

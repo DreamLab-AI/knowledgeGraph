@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:loss-function
   - urn:ngm:class:maximum-likelihood-estimation
 hasPart:
-  - urn:ngm:class:softmax-function
   - urn:ngm:class:kullback-leibler-divergence
   - urn:ngm:class:negative-log-likelihood
   - urn:ngm:class:probability-distribution
@@ -64,6 +63,7 @@ relatedTo:
   - urn:ngm:class:direct-preference-optimisation
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:label-smoothing
+  - urn:ngm:class:softmax-function
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 

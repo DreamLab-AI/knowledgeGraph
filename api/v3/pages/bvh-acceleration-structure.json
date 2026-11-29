@@ -316,8 +316,8 @@
         "label": "Screen-Space Reflections"
       },
       {
-        "id": "urn:ngm:class:temporal-antialiasing",
-        "label": "Temporal Antialiasing"
+        "id": "urn:ngm:class:temporal-anti-aliasing",
+        "label": "Temporal Anti-Aliasing"
       },
       {
         "id": "urn:ngm:class:ai-upscaling-and-super-resolution",

@@ -30,12 +30,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:classification",
-        "label": "Classification"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -100,6 +95,10 @@
       {
         "id": "urn:ngm:class:threshold-selection",
         "label": "Threshold Selection"
+      },
+      {
+        "id": "urn:ngm:class:classification",
+        "label": "Classification"
       }
     ]
   },

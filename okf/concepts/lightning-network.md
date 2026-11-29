@@ -61,7 +61,7 @@ implements:
   - urn:ngm:class:hash-time-locked-contract
   - urn:ngm:class:onion-routing
   - urn:ngm:class:splicing
-  - urn:ngm:class:multi-path-payments
+  - urn:ngm:class:multi-path-payment
   - urn:ngm:class:lnurl-protocol
   - urn:ngm:class:source-routing
 contrastsWith:

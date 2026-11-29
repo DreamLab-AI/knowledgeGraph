@@ -233,8 +233,8 @@
         "label": "Prot\u00e9g\u00e9"
       },
       {
-        "id": "urn:ngm:class:ontology-design-patterns",
-        "label": "Ontology Design Patterns"
+        "id": "urn:ngm:class:ontology-design-pattern",
+        "label": "Ontology Design Pattern"
       }
     ],
     "supports": [
@@ -365,9 +365,24 @@
       "slug": "knowledge-representation"
     },
     {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -383,11 +398,6 @@
       "id": "urn:ngm:class:ai-infrastructure",
       "label": "AI Infrastructure",
       "slug": "ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -431,8 +441,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       }
     ],
     "requires": [
@@ -996,10 +1006,6 @@
       "label": "Ontology Design Pattern"
     },
     {
-      "slug": "ontology-design-patterns",
-      "label": "Ontology Design Patterns"
-    },
-    {
       "slug": "open-world-assumption",
       "label": "Open-World Assumption"
     },
@@ -1190,8 +1196,16 @@
   ],
   "backlinks": [
     {
+      "slug": "conceptual-model",
+      "label": "Conceptual Model"
+    },
+    {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
+    },
+    {
+      "slug": "knowledge-representation-artifact",
+      "label": "Knowledge Representation Artifact"
     },
     {
       "slug": "retrieval-augmented-generation",

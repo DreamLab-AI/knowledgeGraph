@@ -461,6 +461,11 @@
       "slug": "digital-transformation"
     },
     {
+      "id": "urn:ngm:class:enterprise-ai-deployment",
+      "label": "Enterprise AI Deployment",
+      "slug": "enterprise-ai-deployment"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -474,6 +479,11 @@
       "id": "urn:ngm:class:natural-language-processing",
       "label": "Natural Language Processing",
       "slug": "natural-language-processing"
+    },
+    {
+      "id": "urn:ngm:class:ai-adoption",
+      "label": "AI Adoption",
+      "slug": "ai-adoption"
     },
     {
       "id": "urn:ngm:class:autonomous-agent",
@@ -506,9 +516,19 @@
       "slug": "agent"
     },
     {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:innovation-diffusion",
+      "label": "Innovation Diffusion",
+      "slug": "innovation-diffusion"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -516,9 +536,24 @@
       "slug": "sc-platform-and-environment"
     },
     {
+      "id": "urn:ngm:class:socio-technical-process",
+      "label": "Socio-Technical Process",
+      "slug": "socio-technical-process"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:technology-adoption",
+      "label": "Technology Adoption",
+      "slug": "technology-adoption"
     },
     {
       "id": "urn:ngm:class:workflow-automation",
@@ -536,6 +571,11 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:dc-protocol-and-infra",
+      "label": "Protocol and Infrastructure",
+      "slug": "dc-protocol-and-infra"
+    },
+    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
@@ -551,6 +591,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:social-system",
+      "label": "Social System",
+      "slug": "social-system"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -559,6 +604,16 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:distributed-collaboration",
+      "label": "Distributed Collaboration",
+      "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:sc-interaction",
+      "label": "Interaction Technology",
+      "slug": "sc-interaction"
     }
   ],
   "inheritedRelations": {
@@ -1273,6 +1328,10 @@
     {
       "slug": "empathetic-ai",
       "label": "Empathetic AI"
+    },
+    {
+      "slug": "operational-ai",
+      "label": "Operational AI"
     },
     {
       "slug": "proprietary-ai-video",

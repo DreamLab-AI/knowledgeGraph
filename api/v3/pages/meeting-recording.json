@@ -384,6 +384,11 @@
       "slug": "semantic-web"
     },
     {
+      "id": "urn:ngm:class:virtual-meeting",
+      "label": "Virtual Meeting",
+      "slug": "virtual-meeting"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -409,6 +414,11 @@
       "slug": "cloud-infrastructure"
     },
     {
+      "id": "urn:ngm:class:collaboration-platform",
+      "label": "Collaboration Platform",
+      "slug": "collaboration-platform"
+    },
+    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
@@ -422,6 +432,11 @@
       "id": "urn:ngm:class:database",
       "label": "Database",
       "slug": "database"
+    },
+    {
+      "id": "urn:ngm:class:enterprise-software-platform",
+      "label": "Enterprise Software Platform",
+      "slug": "enterprise-software-platform"
     },
     {
       "id": "urn:ngm:class:foundation-model-capability",
@@ -459,9 +474,29 @@
       "slug": "persistent-data-store"
     },
     {
+      "id": "urn:ngm:class:telecollaboration",
+      "label": "Telecollaboration",
+      "slug": "telecollaboration"
+    },
+    {
+      "id": "urn:ngm:class:data-storage",
+      "label": "Data Storage",
+      "slug": "data-storage"
+    },
+    {
       "id": "urn:ngm:class:database-management-system",
       "label": "Database Management System",
       "slug": "database-management-system"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:distributed-work",
+      "label": "Distributed Work",
+      "slug": "distributed-work"
     },
     {
       "id": "urn:ngm:class:foundation-model",
@@ -484,9 +519,24 @@
       "slug": "infra-data-management"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -499,9 +549,24 @@
       "slug": "pre-trained-model"
     },
     {
+      "id": "urn:ngm:class:technology-infrastructure-domain-component",
+      "label": "Infrastructure Component",
+      "slug": "technology-infrastructure-domain-component"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -871,12 +936,12 @@
         "label": "Database Management System"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre Infrastructure"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       }
     ],
     "relatedTo": [
@@ -1156,6 +1221,10 @@
     {
       "slug": "asynchronous-video",
       "label": "Asynchronous Video"
+    },
+    {
+      "slug": "meeting-documentation",
+      "label": "Meeting Documentation"
     },
     {
       "slug": "onboarding",

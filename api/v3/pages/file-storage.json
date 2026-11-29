@@ -149,6 +149,11 @@
       "slug": "architectural-layer"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -174,9 +179,19 @@
       "slug": "system-tier"
     },
     {
+      "id": "urn:ngm:class:architecture",
+      "label": "Architecture",
+      "slug": "architecture"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:software-architecture",
@@ -189,6 +204,11 @@
       "slug": "ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -199,9 +219,24 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:neural-network-architecture",
+      "label": "Neural Network Architecture",
+      "slug": "neural-network-architecture"
+    },
+    {
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:model-architecture",
+      "label": "Model Architecture",
+      "slug": "model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:system-architecture",
+      "label": "System Architecture",
+      "slug": "system-architecture"
     }
   ],
   "inheritedRelations": {
@@ -553,6 +588,10 @@
       {
         "id": "urn:ngm:class:software-engineering",
         "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning-pipeline",
+        "label": "Deep Learning Pipeline"
       }
     ],
     "relatedTo": [

@@ -421,11 +421,6 @@
       "slug": "digital-infrastructure"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -456,6 +451,11 @@
       "slug": "simulation"
     },
     {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
@@ -476,6 +476,11 @@
       "slug": "robo-robot-type"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -491,19 +496,14 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -832,8 +832,8 @@
         "label": "Open Standard"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
       }
     ],
     "partOf": [
@@ -868,6 +868,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator Output"
       },
@@ -882,10 +886,6 @@
       {
         "id": "urn:ngm:class:firmware",
         "label": "Firmware"
-      },
-      {
-        "id": "urn:ngm:class:fpga",
-        "label": "FPGA"
       }
     ]
   },
@@ -1255,6 +1255,10 @@
     {
       "slug": "robot-hardware",
       "label": "Robot Hardware"
+    },
+    {
+      "slug": "software-framework",
+      "label": "Software Framework"
     }
   ],
   "reviewBinding": {

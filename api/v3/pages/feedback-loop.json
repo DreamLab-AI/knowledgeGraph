@@ -30,8 +30,8 @@
       "label": "Circular Causality"
     },
     {
-      "id": "urn:ngm:class:closed-loop-system",
-      "label": "Closed-Loop System"
+      "id": "urn:ngm:class:closed-loop-control",
+      "label": "Closed-Loop Control"
     },
     {
       "id": "urn:ngm:class:system-mechanism",
@@ -136,7 +136,7 @@
         "label": "Adaptation"
       },
       {
-        "id": "urn:ngm:class:goal-directed-behaviour",
+        "id": "urn:ngm:class:goal-directed-behavior",
         "label": "Goal-Directed Behaviour"
       }
     ],
@@ -353,9 +353,39 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:control-system",
+      "label": "Control System",
+      "slug": "control-system"
+    },
+    {
+      "id": "urn:ngm:class:control-theory",
+      "label": "Control Theory",
+      "slug": "control-theory"
+    },
+    {
+      "id": "urn:ngm:class:cybernetics",
+      "label": "Cybernetics",
+      "slug": "cybernetics"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:robo-actuation-and-control",
+      "label": "Actuation and Control",
+      "slug": "robo-actuation-and-control"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
+    },
+    {
+      "id": "urn:ngm:class:applied-mathematics",
+      "label": "Applied Mathematics",
+      "slug": "applied-mathematics"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -363,9 +393,34 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:control-engineering",
+      "label": "Control Engineering",
+      "slug": "control-engineering"
+    },
+    {
+      "id": "urn:ngm:class:dynamical-systems",
+      "label": "Dynamical Systems",
+      "slug": "dynamical-systems"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:robotic-system",
+      "label": "Robotic System",
+      "slug": "robotic-system"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -376,6 +431,46 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-model",
+      "label": "Mathematical Model",
+      "slug": "mathematical-model"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
+    },
+    {
+      "id": "urn:ngm:class:robo-robot-type",
+      "label": "Robot Type",
+      "slug": "robo-robot-type"
+    },
+    {
+      "id": "urn:ngm:class:machine-learning",
+      "label": "Machine Learning",
+      "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:model",
+      "label": "Model",
+      "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence-core",
+      "label": "Artificial Intelligence Core",
+      "slug": "artificial-intelligence-core"
     }
   ],
   "inheritedRelations": {
@@ -409,8 +504,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       }
     ],
     "requires": [
@@ -423,28 +518,28 @@
         "label": "Version Control"
       },
       {
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
+      },
+      {
+        "id": "urn:ngm:class:controller",
+        "label": "Controller"
+      },
+      {
+        "id": "urn:ngm:class:feedback-mechanism",
+        "label": "Feedback Mechanism"
+      },
+      {
+        "id": "urn:ngm:class:sensor-system",
+        "label": "Sensor System"
+      },
+      {
+        "id": "urn:ngm:class:stability",
+        "label": "Stability"
+      },
+      {
         "id": "urn:ngm:class:discrete-mathematics",
         "label": "Discrete Mathematics"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Logic"
-      },
-      {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
       }
     ],
     "enables": [
@@ -473,12 +568,80 @@
         "label": "Testing Infrastructure"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:accuracy",
+        "label": "Accuracy"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:disturbance-rejection",
+        "label": "Disturbance Rejection"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:kalman-filter",
+        "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:state-estimation",
+        "label": "State Estimation"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
+        "id": "urn:ngm:class:control-algorithm",
+        "label": "Control Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:power-supply",
+        "label": "Power Supply"
+      },
+      {
+        "id": "urn:ngm:class:convex-optimisation",
+        "label": "Convex Optimisation"
+      },
+      {
+        "id": "urn:ngm:class:hamilton-jacobi-bellman-equation",
+        "label": "Hamilton-Jacobi-Bellman Equation"
+      },
+      {
+        "id": "urn:ngm:class:laplace-transform",
+        "label": "Laplace Transform"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:optimal-control",
+        "label": "Optimal Control"
+      },
+      {
+        "id": "urn:ngm:class:robust-control",
+        "label": "Robust Control"
+      },
+      {
+        "id": "urn:ngm:class:backstepping",
+        "label": "Backstepping"
+      },
+      {
+        "id": "urn:ngm:class:h-control",
+        "label": "H\u221e Control"
+      },
+      {
+        "id": "urn:ngm:class:kalman-filter",
+        "label": "Kalman Filter"
+      },
+      {
+        "id": "urn:ngm:class:linear-quadratic-regulator",
+        "label": "Linear Quadratic Regulator"
+      },
+      {
+        "id": "urn:ngm:class:sliding-mode-control",
+        "label": "Sliding Mode Control"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       }
     ],
     "contrastsWith": [
@@ -487,8 +650,32 @@
         "label": "Hardware Engineering"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:open-loop-control",
+        "label": "Open-Loop Control"
+      },
+      {
+        "id": "urn:ngm:class:rb-1001-open-loop-control",
+        "label": "RB-1001-open-loop-control"
+      },
+      {
+        "id": "urn:ngm:class:ai-without-dynamics-models",
+        "label": "AI Without Dynamics Models"
+      },
+      {
+        "id": "urn:ngm:class:classical-optimisation-without-feedback",
+        "label": "Classical Optimisation Without Feedback"
+      },
+      {
+        "id": "urn:ngm:class:model-free-heuristic-tuning",
+        "label": "Model-Free Heuristic Tuning"
+      },
+      {
+        "id": "urn:ngm:class:open-loop-scheduling",
+        "label": "Open-Loop Scheduling"
+      },
+      {
+        "id": "urn:ngm:class:mathematical-hard-problems",
+        "label": "Mathematical Hard Problems"
       }
     ],
     "bridgesTo": [
@@ -501,6 +688,18 @@
         "label": "Security Engineering"
       },
       {
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:reinforcement-learning",
+        "label": "Reinforcement Learning"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -511,18 +710,6 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:data",
-        "label": "Data"
-      },
-      {
-        "id": "urn:ngm:class:governance",
-        "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
       }
     ],
     "uses": [
@@ -543,30 +730,54 @@
         "label": "Static Analysis"
       },
       {
-        "id": "urn:ngm:class:formal-methods",
-        "label": "Formal Methods"
+        "id": "urn:ngm:class:actuator",
+        "label": "Actuator"
       },
       {
-        "id": "urn:ngm:class:type-theory",
-        "label": "Type Theory"
+        "id": "urn:ngm:class:controller",
+        "label": "Controller"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
+        "id": "urn:ngm:class:sensor-system",
+        "label": "Sensor System"
+      },
+      {
+        "id": "urn:ngm:class:state-space-representation",
+        "label": "State Space Representation"
       }
     ],
     "supports": [
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:industrial-automation",
+        "label": "Industrial Automation"
       },
       {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:aerospace-engineering",
+        "label": "Aerospace Engineering"
+      },
+      {
+        "id": "urn:ngm:class:biomedical-engineering",
+        "label": "Biomedical Engineering"
+      },
+      {
+        "id": "urn:ngm:class:hvac-systems",
+        "label": "HVAC Systems"
+      },
+      {
+        "id": "urn:ngm:class:power-systems",
+        "label": "Power Systems"
+      },
+      {
+        "id": "urn:ngm:class:process-industries",
+        "label": "Process Industries"
       }
     ],
     "standardizedBy": [
@@ -583,6 +794,10 @@
         "label": "SWEBOK"
       },
       {
+        "id": "urn:ngm:class:iso-8373",
+        "label": "ISO 8373:2021"
+      },
+      {
         "id": "urn:ngm:class:acm",
         "label": "ACM"
       },
@@ -591,12 +806,26 @@
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:arp4754-a",
+        "label": "ARP4754A"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:do-178-c",
+        "label": "DO-178C Avionics"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:control-system",
+        "label": "Control System"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "relatedTo": [
@@ -1102,6 +1331,10 @@
       "label": "Autonomous Behavior"
     },
     {
+      "slug": "circular-causality",
+      "label": "Circular Causality"
+    },
+    {
       "slug": "competency-based-education",
       "label": "Competency Based Education"
     },
@@ -1122,12 +1355,20 @@
       "label": "Control Layer"
     },
     {
+      "slug": "control-mechanism",
+      "label": "Control Mechanism"
+    },
+    {
       "slug": "control-system",
       "label": "Control System"
     },
     {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
+    },
+    {
+      "slug": "cybernetic-process",
+      "label": "Cybernetic Process"
     },
     {
       "slug": "cybernetics",
@@ -1160,6 +1401,10 @@
     {
       "slug": "system-dynamics",
       "label": "System Dynamics"
+    },
+    {
+      "slug": "system-mechanism",
+      "label": "System Mechanism"
     },
     {
       "slug": "systems-thinking",

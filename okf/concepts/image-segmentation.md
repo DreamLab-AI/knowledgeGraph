@@ -20,7 +20,7 @@ hasPart:
   - urn:ngm:class:task-specific-head
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:encoder-decoder
-  - urn:ngm:class:skip-connections
+  - urn:ngm:class:residual-connection
   - urn:ngm:class:pixel-classifier
 requires:
   - urn:ngm:class:convolutional-neural-network

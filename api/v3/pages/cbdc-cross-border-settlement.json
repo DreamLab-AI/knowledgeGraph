@@ -116,6 +116,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:monetary-system",
+      "label": "Monetary System",
+      "slug": "monetary-system"
+    },
+    {
+      "id": "urn:ngm:class:payment-system",
+      "label": "Payment System",
+      "slug": "payment-system"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -129,6 +139,26 @@
       "id": "urn:ngm:class:digital-economy",
       "label": "Digital Economy",
       "slug": "digital-economy"
+    },
+    {
+      "id": "urn:ngm:class:financial-infrastructure",
+      "label": "Financial Infrastructure",
+      "slug": "financial-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:financial-system",
+      "label": "Financial System",
+      "slug": "financial-system"
+    },
+    {
+      "id": "urn:ngm:class:bc-defi-and-economics",
+      "label": "DeFi and Economics",
+      "slug": "bc-defi-and-economics"
+    },
+    {
+      "id": "urn:ngm:class:economic-layer",
+      "label": "Economic Layer",
+      "slug": "economic-layer"
     },
     {
       "id": "urn:ngm:class:economic-systems",
@@ -328,10 +358,6 @@
         "label": "Commercial Bank Deposit"
       },
       {
-        "id": "urn:ngm:class:commercial-bank-deposits",
-        "label": "Commercial Bank Deposits"
-      },
-      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
@@ -354,6 +380,10 @@
       {
         "id": "urn:ngm:class:fiat-currency",
         "label": "Fiat Currency"
+      },
+      {
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       }
     ],
     "bridgesTo": [
@@ -446,16 +476,16 @@
         "label": "Scalability"
       },
       {
+        "id": "urn:ngm:class:economic-growth",
+        "label": "Economic Growth"
+      },
+      {
+        "id": "urn:ngm:class:price-stability",
+        "label": "Price Stability"
+      },
+      {
         "id": "urn:ngm:class:cross-border-payments",
         "label": "Cross-Border Payments"
-      },
-      {
-        "id": "urn:ngm:class:financial-inclusion",
-        "label": "Financial Inclusion"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [

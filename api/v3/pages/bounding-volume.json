@@ -26,12 +26,7 @@
   "qualityScore": 0.8,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:bounding-volume-hierarchy",
-        "label": "Bounding Volume Hierarchy"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -72,6 +67,10 @@
       {
         "id": "urn:ngm:class:scene-graph",
         "label": "Scene Graph"
+      },
+      {
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
       }
     ]
   },
@@ -120,6 +119,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:bounding-volume-hierarchy",
+        "label": "Bounding Volume Hierarchy"
+      },
+      {
         "id": "urn:ngm:class:bsp-tree",
         "label": "BSP Tree"
       },
@@ -146,10 +149,6 @@
       {
         "id": "urn:ngm:class:tensor",
         "label": "Tensor"
-      },
-      {
-        "id": "urn:ngm:class:code-generation",
-        "label": "Code Generation"
       }
     ],
     "requires": [

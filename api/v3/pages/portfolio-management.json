@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:asset-management",
-        "label": "Asset Management"
-      },
-      {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
       }
@@ -113,6 +109,10 @@
       {
         "id": "urn:ngm:class:financial-technology",
         "label": "Financial Technology"
+      },
+      {
+        "id": "urn:ngm:class:asset-management",
+        "label": "Asset Management"
       }
     ]
   },
@@ -361,10 +361,6 @@
     ],
     "relatedTo": [
       {
-        "id": "urn:ngm:class:asset-management",
-        "label": "Asset Management"
-      },
-      {
         "id": "urn:ngm:class:digital-asset-trading",
         "label": "Digital Asset Trading"
       },
@@ -391,6 +387,10 @@
       {
         "id": "urn:ngm:class:digital-asset-management",
         "label": "Digital Asset Management"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ]
   },

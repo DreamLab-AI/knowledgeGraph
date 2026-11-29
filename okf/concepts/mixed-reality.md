@@ -27,7 +27,7 @@ hasPart:
   - urn:ngm:class:scene-understanding
   - urn:ngm:class:spatial-audio
   - urn:ngm:class:spatial-mapping
-  - urn:ngm:class:pass-through-video
+  - urn:ngm:class:passthrough-video
 requires:
   - urn:ngm:class:6-do-f-tracking
   - urn:ngm:class:display-calibration

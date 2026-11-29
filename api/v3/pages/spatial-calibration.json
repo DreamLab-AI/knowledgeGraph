@@ -93,6 +93,11 @@
       "id": "urn:ngm:class:xr-input-technologies",
       "label": "XR Input Technologies",
       "slug": "xr-input-technologies"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interface",
+      "label": "Human Computer Interface",
+      "slug": "human-computer-interface"
     }
   ],
   "inheritedRelations": {

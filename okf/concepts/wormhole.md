@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:lock-and-mint-mechanism
   - urn:ngm:class:guardian-network
 partOf:
-  - urn:ngm:class:multichain-ecosystem
+  - urn:ngm:class:multi-chain-ecosystem
 relatedTo:
   - urn:ngm:class:blockchain-interoperability
   - urn:ngm:class:decentralised-finance

@@ -98,7 +98,7 @@ relatedTo:
   - urn:ngm:class:dialogue-system
   - urn:ngm:class:domain-adaptation
   - urn:ngm:class:low-resource-nlp
-  - urn:ngm:class:multilingual-models
+  - urn:ngm:class:multilingual-model
   - urn:ngm:class:natural-language-understanding
   - urn:ngm:class:automatic-speech-recognition
   - urn:ngm:class:code-switching

@@ -91,6 +91,11 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -309,8 +314,8 @@
         "label": "Payment Services Regulation"
       },
       {
-        "id": "urn:ngm:class:property-law-frameworks",
-        "label": "Property Law Frameworks"
+        "id": "urn:ngm:class:property-law-framework",
+        "label": "Property Law Framework"
       },
       {
         "id": "urn:ngm:class:securities-law",

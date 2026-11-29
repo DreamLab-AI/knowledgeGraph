@@ -136,14 +136,34 @@
       "slug": "computational-modelling"
     },
     {
+      "id": "urn:ngm:class:digital-technology",
+      "label": "Digital Technology",
+      "slug": "digital-technology"
+    },
+    {
       "id": "urn:ngm:class:simulation",
       "label": "Simulation",
       "slug": "simulation"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:scientific-machine-learning",
@@ -156,29 +176,19 @@
       "slug": "machine-learning"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:scientific-discovery",
       "label": "Scientific Discovery",
       "slug": "scientific-discovery"
     },
     {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -583,8 +593,8 @@
         "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:learning-science",
-        "label": "Learning Science"
+        "id": "urn:ngm:class:learning-sciences",
+        "label": "Learning Sciences"
       },
       {
         "id": "urn:ngm:class:metaverse-technology",

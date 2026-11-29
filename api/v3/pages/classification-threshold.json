@@ -414,6 +414,11 @@
       "slug": "decision-theory"
     },
     {
+      "id": "urn:ngm:class:intelligent-system",
+      "label": "Intelligent System",
+      "slug": "intelligent-system"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -422,6 +427,11 @@
       "id": "urn:ngm:class:statistics",
       "label": "Statistics",
       "slug": "statistics"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:artificial-intelligence-core",
@@ -842,6 +852,10 @@
     {
       "slug": "credit-scoring",
       "label": "Credit Scoring"
+    },
+    {
+      "slug": "decision-system",
+      "label": "Decision System"
     },
     {
       "slug": "empirical-risk-minimisation",

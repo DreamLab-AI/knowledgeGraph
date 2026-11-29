@@ -84,8 +84,8 @@
         "label": "Temperature Logger"
       },
       {
-        "id": "urn:ngm:class:blockchain-records",
-        "label": "Blockchain Records"
+        "id": "urn:ngm:class:blockchain-record",
+        "label": "Blockchain Record"
       },
       {
         "id": "urn:ngm:class:alert-system",
@@ -449,6 +449,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:compliance",
+      "label": "Compliance",
+      "slug": "compliance"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
@@ -487,6 +492,11 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     },
     {
       "id": "urn:ngm:class:hardware-component",
@@ -573,24 +583,24 @@
         "label": "Network Infrastructure"
       },
       {
+        "id": "urn:ngm:class:audit",
+        "label": "Audit"
+      },
+      {
+        "id": "urn:ngm:class:audit-trail",
+        "label": "Audit Trail"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
-      },
-      {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
-      },
-      {
-        "id": "urn:ngm:class:operating-system",
-        "label": "Operating System"
-      },
-      {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
-      },
-      {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
       }
     ],
     "enables": [
@@ -633,6 +643,14 @@
         "label": "Message Broker"
       },
       {
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
+      },
+      {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
       },
@@ -641,20 +659,26 @@
         "label": "Power Management"
       },
       {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
+      },
+      {
         "id": "urn:ngm:class:semiconductor-manufacturing",
         "label": "Semiconductor Manufacturing"
+      }
+    ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       },
       {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
-      },
-      {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
-      },
-      {
-        "id": "urn:ngm:class:logic",
-        "label": "Programmable Logic Controllers"
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
       }
     ],
     "contrastsWith": [
@@ -665,6 +689,10 @@
       {
         "id": "urn:ngm:class:tracing-system",
         "label": "Tracing System"
+      },
+      {
+        "id": "urn:ngm:class:non-conformance",
+        "label": "Non-Conformance"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -683,12 +711,8 @@
         "label": "Value Chain Management"
       },
       {
-        "id": "urn:ngm:class:component",
-        "label": "Software Component"
-      },
-      {
-        "id": "urn:ngm:class:virtual-machine",
-        "label": "Virtual Machine"
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
       }
     ],
     "bridgesTo": [
@@ -709,20 +733,20 @@
         "label": "Distributed System"
       },
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:smart-contract",
+        "label": "Smart Contract"
+      },
+      {
         "id": "urn:ngm:class:data",
         "label": "Data"
       },
       {
         "id": "urn:ngm:class:governance",
         "label": "Governance"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
       }
     ],
     "uses": [
@@ -747,19 +771,27 @@
         "label": "Stream Processing"
       },
       {
+        "id": "urn:ngm:class:grc-platform",
+        "label": "GRC Platform"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Identity and Access Management"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:kalman-filter",
-        "label": "Kalman Filter"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud",
-        "label": "Point Cloud"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:risk-management",
+        "label": "Risk Management"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -783,14 +815,6 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
-      },
-      {
-        "id": "urn:ngm:class:simultaneous-localisation-and-mapping",
-        "label": "Simultaneous Localisation and Mapping"
-      },
-      {
-        "id": "urn:ngm:class:device-drivers",
-        "label": "Device Driver"
       }
     ],
     "standardizedBy": [
@@ -833,6 +857,10 @@
         "label": "Supply Chain Management"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
       },
@@ -855,10 +883,6 @@
       {
         "id": "urn:ngm:class:edge-computing-node",
         "label": "Edge Computing Node"
-      },
-      {
-        "id": "urn:ngm:class:embedded-system",
-        "label": "Embedded System"
       }
     ],
     "relatedTo": [
@@ -910,8 +934,8 @@
       "label": "Biologics Logistics"
     },
     {
-      "slug": "blockchain-records",
-      "label": "Blockchain Records"
+      "slug": "blockchain-record",
+      "label": "Blockchain Record"
     },
     {
       "slug": "centralised-data-silos",
@@ -1258,6 +1282,10 @@
     {
       "slug": "cold-chain-logistics",
       "label": "Cold Chain Logistics"
+    },
+    {
+      "slug": "compliance-infrastructure",
+      "label": "Compliance Infrastructure"
     },
     {
       "slug": "customs-trade-facilitation",

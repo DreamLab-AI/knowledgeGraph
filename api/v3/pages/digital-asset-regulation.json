@@ -92,7 +92,7 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:crypto-asset",
+        "id": "urn:ngm:class:cryptoasset",
         "label": "Crypto Asset"
       }
     ]

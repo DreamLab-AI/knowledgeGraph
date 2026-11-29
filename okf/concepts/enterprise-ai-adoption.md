@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:technology-adoption
   - urn:ngm:class:digital-transformation
-  - urn:ngm:class:organisational-change-management
+  - urn:ngm:class:change-management
 hasPart:
   - urn:ngm:class:ai-governance-law-and-privacy
   - urn:ngm:class:data-readiness

@@ -353,13 +353,11 @@
         "label": "WebXR"
       }
     ],
-    "partOf": [
+    "relatedTo": [
       {
         "id": "urn:ngm:class:point-cloud",
         "label": "Point Cloud"
-      }
-    ],
-    "relatedTo": [
+      },
       {
         "id": "urn:ngm:class:rendering",
         "label": "Rendering"
@@ -387,10 +385,6 @@
       {
         "id": "urn:ngm:class:positioning-navigation-and-timing",
         "label": "Positioning Navigation and Timing"
-      },
-      {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
       }
     ]
   },

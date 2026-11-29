@@ -87,10 +87,6 @@
       {
         "id": "urn:ngm:class:haptics",
         "label": "Wearable Haptics"
-      },
-      {
-        "id": "urn:ngm:class:tactileactuator",
-        "label": "TactileActuator"
       }
     ],
     "supports": [
@@ -443,7 +439,7 @@
     },
     {
       "slug": "tactile-actuator",
-      "label": "TactileActuator"
+      "label": "Tactile Actuator"
     },
     {
       "slug": "touch-simulation",

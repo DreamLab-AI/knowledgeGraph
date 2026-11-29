@@ -1163,6 +1163,10 @@
       "label": "Optical Sensor Array"
     },
     {
+      "slug": "perception-transducer",
+      "label": "Perception Transducer"
+    },
+    {
       "slug": "proprioceptive-sensor",
       "label": "Proprioceptive Sensor"
     },

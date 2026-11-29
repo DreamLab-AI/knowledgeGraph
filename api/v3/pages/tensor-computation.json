@@ -124,10 +124,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:computation-graph",
-        "label": "Computation Graph"
-      },
-      {
         "id": "urn:ngm:class:eigenvalue",
         "label": "Eigenvalue"
       },
@@ -154,6 +150,10 @@
       {
         "id": "urn:ngm:class:ai-safety",
         "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ],
     "requires": [
@@ -310,6 +310,10 @@
         "label": "Automatic Differentiation"
       },
       {
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -332,10 +336,6 @@
       {
         "id": "urn:ngm:class:statistics",
         "label": "Statistics"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

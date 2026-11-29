@@ -82,10 +82,6 @@
         "label": "Fourier Transform"
       },
       {
-        "id": "urn:ngm:class:computation-graph",
-        "label": "Computation Graph"
-      },
-      {
         "id": "urn:ngm:class:eigenvalue",
         "label": "Eigenvalue"
       },
@@ -104,6 +100,10 @@
       {
         "id": "urn:ngm:class:vector-space",
         "label": "Vector Space"
+      },
+      {
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       }
     ],
     "requires": [
@@ -302,6 +302,10 @@
         "label": "Automatic Differentiation"
       },
       {
+        "id": "urn:ngm:class:computation-graph",
+        "label": "Computation Graph"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
       },
@@ -316,10 +320,6 @@
       {
         "id": "urn:ngm:class:probability-theory",
         "label": "Probability Theory"
-      },
-      {
-        "id": "urn:ngm:class:spectral-unmixing",
-        "label": "Spectral Unmixing"
       }
     ]
   },

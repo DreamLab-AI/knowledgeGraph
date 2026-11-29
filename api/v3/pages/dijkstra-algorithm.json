@@ -108,6 +108,11 @@
       "slug": "robotics"
     },
     {
+      "id": "urn:ngm:class:search-algorithm",
+      "label": "Search Algorithm",
+      "slug": "search-algorithm"
+    },
+    {
       "id": "urn:ngm:class:ai-technique",
       "label": "AI Technique",
       "slug": "ai-technique"
@@ -286,8 +291,8 @@
         "label": "Sensor Fusion"
       },
       {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
+        "id": "urn:ngm:class:optimisation",
+        "label": "Optimization"
       }
     ],
     "implements": [
@@ -302,6 +307,26 @@
       {
         "id": "urn:ngm:class:rapidly-exploring-random-tree",
         "label": "Rapidly-Exploring Random Tree"
+      },
+      {
+        "id": "urn:ngm:class:a-star-algorithm",
+        "label": "A* Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:beam-search",
+        "label": "Beam Search"
+      },
+      {
+        "id": "urn:ngm:class:breadth-first-search",
+        "label": "Breadth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:depth-first-search",
+        "label": "Depth-First Search"
+      },
+      {
+        "id": "urn:ngm:class:dynamic-programming",
+        "label": "Dynamic Programming"
       }
     ],
     "contrastsWith": [
@@ -322,16 +347,20 @@
         "label": "Reactive Control"
       },
       {
+        "id": "urn:ngm:class:gradient-descent",
+        "label": "Gradient Descent"
+      },
+      {
+        "id": "urn:ngm:class:random-sampling",
+        "label": "Random Sampling"
+      },
+      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",
         "label": "Hardware Engineering"
-      },
-      {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
       }
     ],
     "bridgesTo": [
@@ -424,16 +453,16 @@
         "label": "Knowledge Graph"
       },
       {
+        "id": "urn:ngm:class:machine-learning",
+        "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:supply-chain-management",
-        "label": "Supply Chain Management"
       }
     ],
     "standardizedBy": [
@@ -609,6 +638,14 @@
     {
       "slug": "a-star-algorithm",
       "label": "A Star Algorithm"
+    },
+    {
+      "slug": "bellman-ford-algorithm",
+      "label": "Bellman-Ford Algorithm"
+    },
+    {
+      "slug": "graph-search-algorithm",
+      "label": "Graph Search Algorithm"
     }
   ],
   "reviewBinding": {

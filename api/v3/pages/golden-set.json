@@ -153,10 +153,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:supervised-learning",
-        "label": "Supervised Learning"
-      },
-      {
         "id": "urn:ngm:class:data-record",
         "label": "Data Record"
       },
@@ -183,6 +179,10 @@
       {
         "id": "urn:ngm:class:metadata",
         "label": "Metadata"
+      },
+      {
+        "id": "urn:ngm:class:schema",
+        "label": "Schema"
       }
     ],
     "requires": [
@@ -531,6 +531,10 @@
         "label": "Overfitting"
       },
       {
+        "id": "urn:ngm:class:supervised-learning",
+        "label": "Supervised Learning"
+      },
+      {
         "id": "urn:ngm:class:bias",
         "label": "Bias"
       },
@@ -549,10 +553,6 @@
       {
         "id": "urn:ngm:class:data-quality",
         "label": "Data Quality"
-      },
-      {
-        "id": "urn:ngm:class:eu-ai-act",
-        "label": "AI Act"
       }
     ]
   },

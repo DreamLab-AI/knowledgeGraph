@@ -9,8 +9,7 @@ maturity: established
 quality: 0.72
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
-  - urn:ngm:class:environmentalimpact
-  - urn:ngm:class:blockchainperformance
+  - urn:ngm:class:environmental-impact-metric
   - urn:ngm:class:sustainability
 hasPart:
   - urn:ngm:class:electricity-consumption
@@ -27,7 +26,6 @@ dependsOn:
   - urn:ngm:class:energy-source
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:networksize
-  - urn:ngm:class:energysource
 contrastsWith:
   - urn:ngm:class:proof-of-stake
   - urn:ngm:class:directed-acyclic-graph

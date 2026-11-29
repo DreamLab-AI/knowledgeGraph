@@ -67,7 +67,6 @@ contrastsWith:
   - urn:ngm:class:key-value-store
   - urn:ngm:class:columnar-database
   - urn:ngm:class:vector-database
-  - urn:ngm:class:columnar-databases
 bridgesTo:
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:graph-neural-network

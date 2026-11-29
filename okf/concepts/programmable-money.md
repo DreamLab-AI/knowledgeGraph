@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:digital-currency
 hasPart:
   - urn:ngm:class:stablecoin
-  - urn:ngm:class:central-bank-digital-currency
   - urn:ngm:class:token-standard
 requires:
   - urn:ngm:class:smart-contract
@@ -42,6 +41,7 @@ relatedTo:
   - urn:ngm:class:liquidity
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:supply-chain-finance
+  - urn:ngm:class:central-bank-digital-currency
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

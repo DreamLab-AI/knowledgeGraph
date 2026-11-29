@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:rendering-pipeline",
-        "label": "Rendering Pipeline"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:gpu",
@@ -92,6 +87,10 @@
       {
         "id": "urn:ngm:class:computer-graphics",
         "label": "Computer Graphics"
+      },
+      {
+        "id": "urn:ngm:class:rendering-pipeline",
+        "label": "Rendering Pipeline"
       }
     ]
   },
@@ -185,11 +184,6 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",

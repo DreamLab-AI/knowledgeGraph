@@ -126,8 +126,8 @@
         "label": "Perlin Noise"
       },
       {
-        "id": "urn:ngm:class:l-systems",
-        "label": "L-Systems"
+        "id": "urn:ngm:class:l-system",
+        "label": "L-System"
       },
       {
         "id": "urn:ngm:class:machine-learning-discipline-model",
@@ -526,8 +526,8 @@
       "label": "Infinite World Generation"
     },
     {
-      "slug": "l-systems",
-      "label": "L-Systems"
+      "slug": "l-system",
+      "label": "L-System"
     },
     {
       "slug": "perlin-noise",

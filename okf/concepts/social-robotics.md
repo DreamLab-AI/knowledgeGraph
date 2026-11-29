@@ -29,7 +29,7 @@ contrastsWith:
   - urn:ngm:class:industrial-robotics
 bridgesTo:
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:social-sciences
+  - urn:ngm:class:social-science
 uses:
   - urn:ngm:class:affective-computing
   - urn:ngm:class:computer-vision

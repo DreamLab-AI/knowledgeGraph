@@ -33,7 +33,7 @@ uses:
   - urn:ngm:class:metrics
 supports:
   - urn:ngm:class:cloud-computing
-  - urn:ngm:class:managed-services
+  - urn:ngm:class:managed-service
 partOf:
   - urn:ngm:class:service-management
 relatedTo:

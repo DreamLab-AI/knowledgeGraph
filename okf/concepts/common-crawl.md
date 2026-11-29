@@ -54,7 +54,7 @@ implements:
   - urn:ngm:class:cdx-protocol
 contrastsWith:
   - urn:ngm:class:synthetic-data
-  - urn:ngm:class:curated-datasets
+  - urn:ngm:class:curated-dataset
   - urn:ngm:class:proprietary-web-index
 uses:
   - urn:ngm:class:apache-nutch

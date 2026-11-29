@@ -16,7 +16,7 @@ is-a:
   - urn:ngm:class:soft-robotics
 hasPart:
   - urn:ngm:class:directional-control-valve
-  - urn:ngm:class:mc-kibben-muscle
+  - urn:ngm:class:mckibben-muscle
   - urn:ngm:class:pneumatic-network
   - urn:ngm:class:position-sensor
   - urn:ngm:class:pressure-regulator
@@ -26,7 +26,7 @@ hasPart:
   - urn:ngm:class:elastomeric-chamber
   - urn:ngm:class:fibre-reinforcement
 requires:
-  - urn:ngm:class:directional-control-valves
+  - urn:ngm:class:directional-control-valve
   - urn:ngm:class:pressure-regulation
   - urn:ngm:class:compressed-air-supply
   - urn:ngm:class:air-compressor

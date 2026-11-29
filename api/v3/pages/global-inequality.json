@@ -343,6 +343,21 @@
       "slug": "economics"
     },
     {
+      "id": "urn:ngm:class:ethics",
+      "label": "Ethics",
+      "slug": "ethics"
+    },
+    {
+      "id": "urn:ngm:class:social-system",
+      "label": "Social System",
+      "slug": "social-system"
+    },
+    {
+      "id": "urn:ngm:class:ai-safety",
+      "label": "AI Safety",
+      "slug": "ai-safety"
+    },
+    {
       "id": "urn:ngm:class:complexity-science",
       "label": "Complexity Science",
       "slug": "complexity-science"
@@ -353,6 +368,11 @@
       "slug": "information-theory"
     },
     {
+      "id": "urn:ngm:class:sc-interaction",
+      "label": "Interaction Technology",
+      "slug": "sc-interaction"
+    },
+    {
       "id": "urn:ngm:class:social-science",
       "label": "Social Science",
       "slug": "social-science"
@@ -361,6 +381,26 @@
       "id": "urn:ngm:class:applied-mathematics",
       "label": "Applied Mathematics",
       "slug": "applied-mathematics"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:mathematical-science",
@@ -512,12 +552,12 @@
         "label": "Statistics"
       },
       {
-        "id": "urn:ngm:class:mathematical-hard-problems",
-        "label": "Mathematical Hard Problems"
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
       },
       {
-        "id": "urn:ngm:class:mathematical-science",
-        "label": "Mathematical Science"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "implements": [
@@ -572,20 +612,20 @@
         "label": "Technical Standard"
       },
       {
-        "id": "urn:ngm:class:mathematical-hard-problems",
-        "label": "Mathematical Hard Problems"
+        "id": "urn:ngm:class:algorithmic-bias",
+        "label": "Algorithmic Bias"
       },
       {
-        "id": "urn:ngm:class:mathematical-logic",
-        "label": "Mathematical Logic"
+        "id": "urn:ngm:class:mesa-optimisation",
+        "label": "Mesa-Optimisation"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:reward-hacking",
+        "label": "Reward Hacking"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
+        "id": "urn:ngm:class:ai-capabilities-research",
+        "label": "AI Capabilities Research"
       }
     ],
     "bridgesTo": [
@@ -610,16 +650,16 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       },
       {
-        "id": "urn:ngm:class:network-coding",
-        "label": "Network Coding"
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
       },
       {
-        "id": "urn:ngm:class:quantum-information",
-        "label": "Quantum Information"
+        "id": "urn:ngm:class:ethics-and-law-layer",
+        "label": "Ethics & Law Layer"
       }
     ],
     "uses": [
@@ -652,8 +692,8 @@
         "label": "Network Analysis"
       },
       {
-        "id": "urn:ngm:class:random-variable",
-        "label": "Random Variable"
+        "id": "urn:ngm:class:ai-impact-assessment",
+        "label": "AI Impact Assessment"
       }
     ],
     "supports": [
@@ -726,6 +766,18 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:ai-governance",
+        "label": "AI Governance"
+      },
+      {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       }
@@ -744,6 +796,10 @@
         "label": "Transparency"
       },
       {
+        "id": "urn:ngm:class:political-economy",
+        "label": "Political Economy"
+      },
+      {
         "id": "urn:ngm:class:ai-governance",
         "label": "AI Governance"
       },
@@ -758,10 +814,6 @@
       {
         "id": "urn:ngm:class:agent",
         "label": "Agent"
-      },
-      {
-        "id": "urn:ngm:class:ai-liability",
-        "label": "AI Liability"
       }
     ]
   },
@@ -1069,6 +1121,18 @@
       "label": "Death of the Internet"
     },
     {
+      "slug": "development-economics",
+      "label": "Development Economics"
+    },
+    {
+      "slug": "distributive-justice",
+      "label": "Distributive Justice"
+    },
+    {
+      "slug": "economic-inequality",
+      "label": "Economic Inequality"
+    },
+    {
       "slug": "image-generation",
       "label": "Image Generation"
     },
@@ -1083,6 +1147,10 @@
     {
       "slug": "privacy",
       "label": "Privacy"
+    },
+    {
+      "slug": "social-stratification",
+      "label": "Social Stratification"
     },
     {
       "slug": "trust-and-safety",

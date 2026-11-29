@@ -532,6 +532,21 @@
       "slug": "network-infrastructure"
     },
     {
+      "id": "urn:ngm:class:network-protocol",
+      "label": "Network Protocol",
+      "slug": "network-protocol"
+    },
+    {
+      "id": "urn:ngm:class:network-standards",
+      "label": "Network Standards",
+      "slug": "network-standards"
+    },
+    {
+      "id": "urn:ngm:class:video-codec",
+      "label": "Video Codec",
+      "slug": "video-codec"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -542,9 +557,34 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:encoder-decoder",
+      "label": "Encoder-Decoder",
+      "slug": "encoder-decoder"
+    },
+    {
       "id": "urn:ngm:class:sc-governance-and-safety",
       "label": "Governance and Safety",
       "slug": "sc-governance-and-safety"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
+    },
+    {
+      "id": "urn:ngm:class:ai-model-architecture",
+      "label": "AI Model Architecture",
+      "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:neural-network",
+      "label": "Neural Network",
+      "slug": "neural-network"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -552,9 +592,39 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:specification",
+      "label": "Specification",
+      "slug": "specification"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:technical-documentation",
+      "label": "Technical Documentation",
+      "slug": "technical-documentation"
+    },
+    {
+      "id": "urn:ngm:class:documentation",
+      "label": "Documentation",
+      "slug": "documentation"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -698,6 +768,34 @@
       {
         "id": "urn:ngm:class:trusted-execution-environment",
         "label": "Trusted Execution Environment"
+      },
+      {
+        "id": "urn:ngm:class:osi-model",
+        "label": "OSI Model"
+      },
+      {
+        "id": "urn:ngm:class:tcp-ip-model",
+        "label": "TCP/IP Model"
+      },
+      {
+        "id": "urn:ngm:class:large-language-model",
+        "label": "Large Language Model"
+      },
+      {
+        "id": "urn:ngm:class:transformer-architecture",
+        "label": "Transformer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:best-practice",
+        "label": "Best Practice"
+      },
+      {
+        "id": "urn:ngm:class:specification",
+        "label": "Specification"
+      },
+      {
+        "id": "urn:ngm:class:technical-requirements",
+        "label": "Technical Requirements"
       }
     ],
     "contrastsWith": [
@@ -862,12 +960,12 @@
         "label": "IETF"
       },
       {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
+        "id": "urn:ngm:class:iso",
+        "label": "ISO"
       }
     ],
     "partOf": [
@@ -882,6 +980,18 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:acoustic-model",
+        "label": "Acoustic Model"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
       }
     ],
     "relatedTo": [
@@ -1331,6 +1441,10 @@
   ],
   "backlinks": [
     {
+      "slug": "broadcast-standards",
+      "label": "Broadcast Standards"
+    },
+    {
       "slug": "image-classification",
       "label": "Image Classification"
     },
@@ -1339,8 +1453,16 @@
       "label": "Image Generation"
     },
     {
+      "slug": "streaming-protocols",
+      "label": "Streaming Protocols"
+    },
+    {
       "slug": "suggested-reading-order",
       "label": "Suggested Reading Order"
+    },
+    {
+      "slug": "video-codec-standards",
+      "label": "Video Codec Standards"
     }
   ],
   "reviewBinding": {

@@ -56,16 +56,16 @@
         "label": "Counting Complexity"
       },
       {
-        "id": "urn:ngm:class:interactive-proofs",
-        "label": "Interactive Proofs"
+        "id": "urn:ngm:class:interactive-proof",
+        "label": "Interactive Proof"
       },
       {
         "id": "urn:ngm:class:derandomisation",
         "label": "Derandomisation"
       },
       {
-        "id": "urn:ngm:class:approximation-algorithms",
-        "label": "Approximation Algorithms"
+        "id": "urn:ngm:class:approximation-algorithm",
+        "label": "Approximation Algorithm"
       },
       {
         "id": "urn:ngm:class:automata-theory",
@@ -124,8 +124,8 @@
         "label": "SAT Solving"
       },
       {
-        "id": "urn:ngm:class:approximation-algorithms",
-        "label": "Approximation Algorithms"
+        "id": "urn:ngm:class:approximation-algorithm",
+        "label": "Approximation Algorithm"
       },
       {
         "id": "urn:ngm:class:computational-learning-theory",
@@ -755,8 +755,8 @@
       "label": "Graph Algorithm"
     },
     {
-      "slug": "approximation-algorithms",
-      "label": "Approximation Algorithms"
+      "slug": "approximation-algorithm",
+      "label": "Approximation Algorithm"
     },
     {
       "slug": "randomised-algorithms",
@@ -767,8 +767,8 @@
       "label": "Quantum Information"
     },
     {
-      "slug": "interactive-proofs",
-      "label": "Interactive Proofs"
+      "slug": "interactive-proof",
+      "label": "Interactive Proof"
     },
     {
       "slug": "circuit-complexity",

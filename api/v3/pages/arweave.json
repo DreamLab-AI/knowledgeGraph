@@ -483,10 +483,6 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
         "id": "urn:ngm:class:web-3-infrastructure",
         "label": "Web3 Infrastructure"
       }
@@ -505,6 +501,10 @@
         "label": "Encryption"
       },
       {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
+      },
+      {
         "id": "urn:ngm:class:storj",
         "label": "Storj"
       },
@@ -519,10 +519,6 @@
       {
         "id": "urn:ngm:class:distributed-system",
         "label": "Distributed System"
-      },
-      {
-        "id": "urn:ngm:class:etl-pipeline",
-        "label": "ETL"
       }
     ]
   },

@@ -126,6 +126,11 @@
       "slug": "statistical-learning-theory"
     },
     {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
       "id": "urn:ngm:class:time-series-analysis",
       "label": "Time-Series Analysis",
       "slug": "time-series-analysis"
@@ -149,11 +154,6 @@
       "id": "urn:ngm:class:mathematical-model",
       "label": "Mathematical Model",
       "slug": "mathematical-model"
-    },
-    {
-      "id": "urn:ngm:class:statistics",
-      "label": "Statistics",
-      "slug": "statistics"
     },
     {
       "id": "urn:ngm:class:model",

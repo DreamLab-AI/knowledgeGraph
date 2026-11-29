@@ -34,8 +34,8 @@
     "requires": [],
     "enables": [
       {
-        "id": "urn:ngm:class:interactive-experiences",
-        "label": "Interactive Experiences"
+        "id": "urn:ngm:class:interactive-experience",
+        "label": "Interactive Experience"
       }
     ],
     "dependsOn": [],
@@ -365,8 +365,8 @@
       "label": "3D Animation"
     },
     {
-      "slug": "interactive-experiences",
-      "label": "Interactive Experiences"
+      "slug": "interactive-experience",
+      "label": "Interactive Experience"
     },
     {
       "slug": "metaverse",

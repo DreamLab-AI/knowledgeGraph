@@ -196,6 +196,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:dc-protocol-and-infra",
       "label": "Protocol and Infrastructure",
       "slug": "dc-protocol-and-infra"
@@ -246,6 +251,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -279,6 +289,21 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -286,10 +311,6 @@
       {
         "id": "urn:ngm:class:block-structure",
         "label": "Block Structure"
-      },
-      {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:consensus-mechanism",
@@ -314,6 +335,10 @@
       {
         "id": "urn:ngm:class:notary-service",
         "label": "Notary Service"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ],
     "requires": [
@@ -414,8 +439,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
+        "id": "urn:ngm:class:node-operator",
+        "label": "Node Operator"
       }
     ],
     "implements": [
@@ -576,8 +601,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:tokenised-deposits",
-        "label": "Tokenised Deposits"
+        "id": "urn:ngm:class:tokenised-deposit",
+        "label": "Tokenised Deposit"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -650,12 +675,20 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "relatedTo": [
       {
         "id": "urn:ngm:class:atomic-swap",
         "label": "Atomic Swap"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
       },
       {
         "id": "urn:ngm:class:blockchain-governance",
@@ -680,10 +713,6 @@
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
       }
     ]
   },

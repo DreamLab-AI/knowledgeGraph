@@ -167,11 +167,6 @@
       "slug": "robo-actuation-and-control"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:robotic-system",
       "label": "Robotic System",
       "slug": "robotic-system"

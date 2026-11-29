@@ -755,6 +755,10 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:predictive-modelling",
+        "label": "Predictive Modelling"
+      },
+      {
         "id": "urn:ngm:class:bayesian-deep-learning",
         "label": "Bayesian Deep Learning"
       },
@@ -765,10 +769,6 @@
       {
         "id": "urn:ngm:class:conformal-prediction",
         "label": "Conformal Prediction"
-      },
-      {
-        "id": "urn:ngm:class:gaussian-process",
-        "label": "Gaussian Process"
       }
     ]
   },
@@ -793,6 +793,10 @@
     {
       "slug": "motion-control",
       "label": "Motion Control"
+    },
+    {
+      "slug": "predictive-model",
+      "label": "Predictive Model"
     }
   ],
   "reviewBinding": {

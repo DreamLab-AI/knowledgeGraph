@@ -70,8 +70,8 @@
         "label": "SWIFT Messaging"
       },
       {
-        "id": "urn:ngm:class:nostro-vostro-accounts",
-        "label": "Nostro/Vostro Accounts"
+        "id": "urn:ngm:class:nostro-vostro-account",
+        "label": "Nostro/Vostro Account"
       }
     ],
     "implements": [

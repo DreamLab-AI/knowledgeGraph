@@ -68,8 +68,8 @@
         "label": "Programme of Thought"
       },
       {
-        "id": "urn:ngm:class:graph-of-thought",
-        "label": "Graph of Thought"
+        "id": "urn:ngm:class:graph-of-thoughts",
+        "label": "Graph of Thoughts"
       },
       {
         "id": "urn:ngm:class:zero-shot-prompting",

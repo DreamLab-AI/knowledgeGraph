@@ -32,14 +32,6 @@
         "label": "Role-Based Access Control"
       },
       {
-        "id": "urn:ngm:class:attribute-based-access-control",
-        "label": "Attribute-Based Access Control"
-      },
-      {
-        "id": "urn:ngm:class:access-control",
-        "label": "Policy-Based Access Control"
-      },
-      {
         "id": "urn:ngm:class:relationship-based-access-control",
         "label": "Relationship-Based Access Control"
       }
@@ -205,6 +197,14 @@
       {
         "id": "urn:ngm:class:digital-identity",
         "label": "Digital Identity"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Policy-Based Access Control"
+      },
+      {
+        "id": "urn:ngm:class:attribute-based-access-control",
+        "label": "Attribute-Based Access Control"
       }
     ]
   },

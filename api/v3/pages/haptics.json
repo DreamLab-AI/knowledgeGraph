@@ -31,8 +31,8 @@
         "label": "Force Feedback Actuators"
       },
       {
-        "id": "urn:ngm:class:tactile-actuators",
-        "label": "Tactile Actuators"
+        "id": "urn:ngm:class:tactile-actuator",
+        "label": "Tactile Actuator"
       },
       {
         "id": "urn:ngm:class:vibration-motors",
@@ -387,8 +387,8 @@
       "label": "Signal Processing Unit"
     },
     {
-      "slug": "tactile-actuators",
-      "label": "Tactile Actuators"
+      "slug": "tactile-actuator",
+      "label": "Tactile Actuator"
     },
     {
       "slug": "tactile-feedback",

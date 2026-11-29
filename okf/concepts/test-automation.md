@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:software-testing
 hasPart:
   - urn:ngm:class:test-driven-development
-  - urn:ngm:class:continuous-integration
 requires:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:version-control

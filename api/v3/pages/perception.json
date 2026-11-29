@@ -285,7 +285,7 @@
         "label": "Declarative Memory"
       },
       {
-        "id": "urn:ngm:class:goal-directed-behaviour",
+        "id": "urn:ngm:class:goal-directed-behavior",
         "label": "Goal-Directed Behaviour"
       },
       {
@@ -293,8 +293,8 @@
         "label": "Long-Term Memory"
       },
       {
-        "id": "urn:ngm:class:meta-cognition",
-        "label": "Meta-Cognition"
+        "id": "urn:ngm:class:metacognition",
+        "label": "Metacognition"
       },
       {
         "id": "urn:ngm:class:planning-and-scheduling",

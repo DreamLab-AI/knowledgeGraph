@@ -291,6 +291,11 @@
       "slug": "artificial-intelligence-core"
     },
     {
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
+    },
+    {
       "id": "urn:ngm:class:probability-theory",
       "label": "Probability Theory",
       "slug": "probability-theory"
@@ -672,6 +677,10 @@
     {
       "slug": "k-nearest-neighbours",
       "label": "K-Nearest Neighbours"
+    },
+    {
+      "slug": "mathematical-analysis",
+      "label": "Mathematical Analysis"
     },
     {
       "slug": "similarity-function",

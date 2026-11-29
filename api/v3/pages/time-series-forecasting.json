@@ -361,6 +361,16 @@
       "slug": "data-analysis"
     },
     {
+      "id": "urn:ngm:class:data-processing",
+      "label": "Data Processing",
+      "slug": "data-processing"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:process",
       "label": "Process",
       "slug": "process"
@@ -369,6 +379,16 @@
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infrastructure",
+      "label": "Infrastructure",
+      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:temporal-entity",
@@ -384,11 +404,6 @@
       "id": "urn:ngm:class:entity",
       "label": "Entity",
       "slug": "entity"
-    },
-    {
-      "id": "urn:ngm:class:infrastructure",
-      "label": "Infrastructure",
-      "slug": "infrastructure"
     },
     {
       "id": "urn:ngm:class:knowledge-representation",
@@ -593,12 +608,12 @@
         "label": "Prescriptive Analytics"
       },
       {
-        "id": "urn:ngm:class:property",
-        "label": "Property"
+        "id": "urn:ngm:class:raw-data",
+        "label": "Raw Data"
       },
       {
-        "id": "urn:ngm:class:relation",
-        "label": "Relation"
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
@@ -717,6 +732,18 @@
         "label": "Alan Turing Institute"
       },
       {
+        "id": "urn:ngm:class:sql-standard",
+        "label": "SQL Standard"
+      },
+      {
+        "id": "urn:ngm:class:dama-dmbok",
+        "label": "DAMA DMBOK"
+      },
+      {
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
@@ -737,6 +764,10 @@
       {
         "id": "urn:ngm:class:business-intelligence",
         "label": "Business Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
       },
       {
         "id": "urn:ngm:class:ontology",
@@ -1092,6 +1123,10 @@
     {
       "slug": "numpyro",
       "label": "NumPyro"
+    },
+    {
+      "slug": "sequential-data-processing",
+      "label": "Sequential Data Processing"
     },
     {
       "slug": "transformer-architecture",

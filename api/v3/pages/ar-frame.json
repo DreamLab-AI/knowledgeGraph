@@ -331,6 +331,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:display-hardware",
+      "label": "Display Hardware",
+      "slug": "display-hardware"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -354,6 +359,11 @@
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
     },
     {
       "id": "urn:ngm:class:software-architecture",
@@ -461,8 +471,8 @@
         "label": "Real-Time Rendering"
       },
       {
-        "id": "urn:ngm:class:cognitive-science",
-        "label": "Cognitive Science"
+        "id": "urn:ngm:class:graphics-processing",
+        "label": "Graphics Processing"
       }
     ],
     "enables": [
@@ -509,6 +519,10 @@
         "label": "Wireless Connectivity"
       },
       {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System-on-Chip"
+      },
+      {
         "id": "urn:ngm:class:network-protocol",
         "label": "Network Protocol"
       },
@@ -525,12 +539,8 @@
         "label": "System on Chip"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
       }
     ],
     "implements": [
@@ -589,12 +599,12 @@
         "label": "Point To Point Integration"
       },
       {
-        "id": "urn:ngm:class:desktop-computing",
-        "label": "Desktop Computing"
+        "id": "urn:ngm:class:software",
+        "label": "Software"
       },
       {
-        "id": "urn:ngm:class:general-purpose-computing",
-        "label": "General-Purpose Computing"
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
       }
     ],
     "bridgesTo": [
@@ -667,6 +677,14 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
       },
@@ -675,28 +693,20 @@
         "label": "Explainable AI"
       },
       {
-        "id": "urn:ngm:class:knowledge-graph",
-        "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:passthrough-video",
-        "label": "Passthrough Video"
-      },
-      {
-        "id": "urn:ngm:class:spatial-audio",
-        "label": "Spatial Audio"
-      },
-      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:virtual-reality",
+        "label": "Virtual Reality"
       }
     ],
     "standardizedBy": [
@@ -721,16 +731,16 @@
         "label": "Khronos Group"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
-      },
-      {
         "id": "urn:ngm:class:ieee",
         "label": "IEEE"
       },
       {
-        "id": "urn:ngm:class:ietf",
-        "label": "IETF"
+        "id": "urn:ngm:class:jedec",
+        "label": "JEDEC"
+      },
+      {
+        "id": "urn:ngm:class:cloud-native-computing-foundation",
+        "label": "Cloud Native Computing Foundation"
       }
     ],
     "partOf": [
@@ -745,6 +755,10 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
+      },
+      {
+        "id": "urn:ngm:class:xr-device",
+        "label": "XR Device"
       },
       {
         "id": "urn:ngm:class:metaverse",
@@ -785,8 +799,8 @@
         "label": "Positioning Navigation and Timing"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
       }
     ]
   },
@@ -1226,6 +1240,10 @@
       "label": "3D Gaussian Splatting"
     },
     {
+      "slug": "ar-hardware",
+      "label": "AR Hardware"
+    },
+    {
       "slug": "ar-technology",
       "label": "AR Technology"
     },
@@ -1240,6 +1258,10 @@
     {
       "slug": "meeting-ai-assistant",
       "label": "Meeting AI Assistant"
+    },
+    {
+      "slug": "optical-see-through-hmd",
+      "label": "Optical See-Through HMD"
     },
     {
       "slug": "optical-sensor-array",

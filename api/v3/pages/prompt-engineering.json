@@ -1212,6 +1212,10 @@
       "label": "Agentic Workflow"
     },
     {
+      "slug": "applied-artificial-intelligence",
+      "label": "Applied Artificial Intelligence"
+    },
+    {
       "slug": "automatic-prompt-optimisation",
       "label": "Automatic Prompt Optimisation"
     },

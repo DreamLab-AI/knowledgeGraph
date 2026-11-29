@@ -76,6 +76,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:social-interaction",
+      "label": "Social Interaction",
+      "slug": "social-interaction"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -133,6 +138,10 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:communication-channel",
+        "label": "Communication Channel"
+      },
+      {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
       },
@@ -159,10 +168,6 @@
       {
         "id": "urn:ngm:class:computational-infrastructure",
         "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
@@ -175,28 +180,28 @@
         "label": "Immersive Experience"
       },
       {
+        "id": "urn:ngm:class:collective-learning",
+        "label": "Collective Learning"
+      },
+      {
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
+      },
+      {
+        "id": "urn:ngm:class:emotion-aware-interaction",
+        "label": "Emotion Aware Interaction"
+      },
+      {
+        "id": "urn:ngm:class:social-network-graph",
+        "label": "Social Network Graph"
+      },
+      {
+        "id": "urn:ngm:class:trust-building",
+        "label": "Trust Formation"
+      },
+      {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:immersive-computing",
-        "label": "Immersive Computing"
-      },
-      {
-        "id": "urn:ngm:class:metaverse",
-        "label": "Metaverse"
-      },
-      {
-        "id": "urn:ngm:class:scene-understanding",
-        "label": "Scene Understanding"
-      },
-      {
-        "id": "urn:ngm:class:accessibility",
-        "label": "Accessibility"
-      },
-      {
-        "id": "urn:ngm:class:adaptive-interfaces",
-        "label": "Adaptive Interfaces"
       }
     ],
     "contrastsWith": [
@@ -210,6 +215,18 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:distributed-collaboration",
+        "label": "Distributed Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -229,21 +246,29 @@
       {
         "id": "urn:ngm:class:geodesy",
         "label": "Geodesy"
-      },
-      {
-        "id": "urn:ngm:class:gesture-recognition",
-        "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:affective-computing",
+        "label": "Affective Computing"
+      },
+      {
+        "id": "urn:ngm:class:emotional-intelligence",
+        "label": "Emotional Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:natural-interaction",
+        "label": "Natural Interaction"
+      },
+      {
+        "id": "urn:ngm:class:natural-language-processing",
+        "label": "Natural Language Processing"
+      },
+      {
+        "id": "urn:ngm:class:proxemics",
+        "label": "Proxemics"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -255,26 +280,6 @@
       {
         "id": "urn:ngm:class:geospatial-technology",
         "label": "Geospatial Technology"
-      },
-      {
-        "id": "urn:ngm:class:gpu-computing",
-        "label": "GPU Computing"
-      },
-      {
-        "id": "urn:ngm:class:hand-tracking",
-        "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
@@ -311,24 +316,24 @@
         "label": "Platform and Environment"
       },
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human Robot Interaction"
       },
       {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:joint-attention",
+        "label": "Joint Attention"
       },
       {
-        "id": "urn:ngm:class:user-experience-design",
-        "label": "User Experience Design"
+        "id": "urn:ngm:class:nonverbal-communication",
+        "label": "Nonverbal Communication"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:social-presence",
+        "label": "Social Presence"
       }
     ]
   },
@@ -367,6 +372,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "social-computing",
+      "label": "Social Computing"
+    },
     {
       "slug": "technology-adoption",
       "label": "Technology Adoption"

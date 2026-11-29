@@ -284,8 +284,8 @@
         "label": "Sanctions Enforcement"
       },
       {
-        "id": "urn:ngm:class:financial-intelligence-units",
-        "label": "Financial Intelligence Units"
+        "id": "urn:ngm:class:financial-intelligence-unit",
+        "label": "Financial Intelligence Unit"
       },
       {
         "id": "urn:ngm:class:de-risking-prevention",
@@ -413,6 +413,11 @@
       "slug": "risk-management-framework"
     },
     {
+      "id": "urn:ngm:class:standards",
+      "label": "Standards",
+      "slug": "standards"
+    },
+    {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
@@ -433,9 +438,24 @@
       "slug": "infra-legal-and-regulatory"
     },
     {
+      "id": "urn:ngm:class:metaverse",
+      "label": "Metaverse",
+      "slug": "metaverse"
+    },
+    {
+      "id": "urn:ngm:class:onboarding",
+      "label": "Onboarding",
+      "slug": "onboarding"
+    },
+    {
       "id": "urn:ngm:class:risk-management",
       "label": "Risk Management",
       "slug": "risk-management"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -458,6 +478,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:multiverse",
+      "label": "Multiverse",
+      "slug": "multiverse"
+    },
+    {
+      "id": "urn:ngm:class:process",
+      "label": "Process",
+      "slug": "process"
+    },
+    {
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment",
       "slug": "sc-platform-and-environment"
@@ -471,6 +501,31 @@
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
+    },
+    {
+      "id": "urn:ngm:class:temporal-entity",
+      "label": "Temporal Entity",
+      "slug": "temporal-entity"
+    },
+    {
+      "id": "urn:ngm:class:entity",
+      "label": "Entity",
+      "slug": "entity"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
     }
   ],
   "inheritedRelations": {
@@ -824,12 +879,28 @@
         "label": "Regulatory Compliance"
       },
       {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:multiverse",
+        "label": "Multiverse"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
       {
         "id": "urn:ngm:class:enterprise-risk-management",
         "label": "Enterprise Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
+      },
+      {
+        "id": "urn:ngm:class:ontology",
+        "label": "Ontology"
       }
     ],
     "relatedTo": [
@@ -965,8 +1036,8 @@
       "label": "Financial Intelligence"
     },
     {
-      "slug": "financial-intelligence-units",
-      "label": "Financial Intelligence Units"
+      "slug": "financial-intelligence-unit",
+      "label": "Financial Intelligence Unit"
     },
     {
       "slug": "financial-regulation",
@@ -1185,6 +1256,10 @@
     {
       "slug": "fatf-recommendations",
       "label": "FATF Recommendations"
+    },
+    {
+      "slug": "payment-transparency-standard",
+      "label": "Payment Transparency Standard"
     },
     {
       "slug": "permissionless-blockchain",

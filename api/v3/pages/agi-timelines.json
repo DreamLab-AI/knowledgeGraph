@@ -359,6 +359,11 @@
       "slug": "data-analysis"
     },
     {
+      "id": "urn:ngm:class:data-processing",
+      "label": "Data Processing",
+      "slug": "data-processing"
+    },
+    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -409,6 +414,11 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -434,14 +444,29 @@
       "slug": "robo-safety-and-standards"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:accountability",
       "label": "Accountability",
       "slug": "accountability"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     },
     {
       "id": "urn:ngm:class:robotics",
@@ -828,6 +853,10 @@
         "label": "Data Analysis"
       },
       {
+        "id": "urn:ngm:class:data-management",
+        "label": "Data Management"
+      },
+      {
         "id": "urn:ngm:class:ai-governance-and-ethics",
         "label": "AI Governance and Ethics"
       },
@@ -838,10 +867,6 @@
       {
         "id": "urn:ngm:class:accountability-framework",
         "label": "Accountability Framework"
-      },
-      {
-        "id": "urn:ngm:class:ontology",
-        "label": "Ontology"
       }
     ],
     "relatedTo": [

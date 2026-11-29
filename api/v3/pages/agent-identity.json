@@ -385,11 +385,6 @@
       "slug": "digital-identity"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -448,6 +443,11 @@
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     }
   ],
   "inheritedRelations": {

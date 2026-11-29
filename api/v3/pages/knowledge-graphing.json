@@ -286,12 +286,12 @@
         "label": "Document Store"
       },
       {
-        "id": "urn:ngm:class:key-value-stores",
-        "label": "Key-Value Stores"
+        "id": "urn:ngm:class:key-value-store",
+        "label": "Key-Value Store"
       },
       {
-        "id": "urn:ngm:class:columnar-databases",
-        "label": "Columnar Databases"
+        "id": "urn:ngm:class:columnar-database",
+        "label": "Columnar Database"
       },
       {
         "id": "urn:ngm:class:blockchain-network",
@@ -556,6 +556,11 @@
       "slug": "persistent-data-store"
     },
     {
+      "id": "urn:ngm:class:data-storage",
+      "label": "Data Storage",
+      "slug": "data-storage"
+    },
+    {
       "id": "urn:ngm:class:database-management-system",
       "label": "Database Management System",
       "slug": "database-management-system"
@@ -601,9 +606,29 @@
       "slug": "pre-trained-model"
     },
     {
+      "id": "urn:ngm:class:technology-infrastructure-domain-component",
+      "label": "Infrastructure Component",
+      "slug": "technology-infrastructure-domain-component"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     }
   ],
   "inheritedRelations": {
@@ -787,14 +812,6 @@
         "label": "Sub-Symbolic AI"
       },
       {
-        "id": "urn:ngm:class:columnar-database",
-        "label": "Columnar Database"
-      },
-      {
-        "id": "urn:ngm:class:key-value-store",
-        "label": "Key-Value Store"
-      },
-      {
         "id": "urn:ngm:class:data-mining",
         "label": "Data Mining"
       },
@@ -809,6 +826,14 @@
       {
         "id": "urn:ngm:class:rule-based-systems",
         "label": "Rule-Based System"
+      },
+      {
+        "id": "urn:ngm:class:symbolic-ai",
+        "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:data-science",
+        "label": "Data Science"
       }
     ],
     "bridgesTo": [
@@ -965,12 +990,20 @@
         "label": "Database Management System"
       },
       {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       }
     ],
     "relatedTo": [
@@ -1018,8 +1051,8 @@
       "label": "Biomedical Research"
     },
     {
-      "slug": "columnar-databases",
-      "label": "Columnar Databases"
+      "slug": "columnar-database",
+      "label": "Columnar Database"
     },
     {
       "slug": "community-detection",
@@ -1110,8 +1143,8 @@
       "label": "ISO GQL Standard"
     },
     {
-      "slug": "key-value-stores",
-      "label": "Key-Value Stores"
+      "slug": "key-value-store",
+      "label": "Key-Value Store"
     },
     {
       "slug": "knowledge-graph-completion",

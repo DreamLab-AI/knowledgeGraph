@@ -30,8 +30,8 @@
       "label": "RB-1016-path-planning"
     },
     {
-      "id": "urn:ngm:class:sampling-based-method",
-      "label": "Sampling-Based Method"
+      "id": "urn:ngm:class:sampling-based-planning",
+      "label": "Sampling Based Planning"
     },
     {
       "id": "urn:ngm:class:rrt-star",
@@ -229,6 +229,10 @@
         "label": "Trajectory Generation"
       },
       {
+        "id": "urn:ngm:class:autonomous-navigation",
+        "label": "Autonomous Navigation"
+      },
+      {
         "id": "urn:ngm:class:autonomous-robot",
         "label": "Autonomous Robot"
       },
@@ -239,10 +243,6 @@
       {
         "id": "urn:ngm:class:manipulation",
         "label": "Manipulation"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
       }
     ],
     "dependsOn": [
@@ -277,6 +277,14 @@
     ],
     "implements": [
       {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:path-planning",
+        "label": "Path Planning"
+      },
+      {
         "id": "urn:ngm:class:model-predictive-control",
         "label": "Model Predictive Control"
       },
@@ -293,6 +301,10 @@
       {
         "id": "urn:ngm:class:obstacles",
         "label": "Obstacles"
+      },
+      {
+        "id": "urn:ngm:class:path-planning",
+        "label": "Path Planning"
       },
       {
         "id": "urn:ngm:class:reactive-control",
@@ -389,6 +401,10 @@
         "label": "Mobile Robots"
       },
       {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
       },
@@ -407,10 +423,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -444,6 +456,14 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:motion-planning",
+        "label": "Motion Planning"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
       {
         "id": "urn:ngm:class:autonomous-navigation",
         "label": "Autonomous Navigation"
@@ -578,6 +598,18 @@
     {
       "slug": "a-star-algorithm",
       "label": "A Star Algorithm"
+    },
+    {
+      "slug": "informed-rrt-star",
+      "label": "Informed RRT-Star"
+    },
+    {
+      "slug": "rrt-connect",
+      "label": "RRT-Connect"
+    },
+    {
+      "slug": "rrt-star",
+      "label": "RRT-Star"
     }
   ],
   "reviewBinding": {

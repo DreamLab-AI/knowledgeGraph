@@ -40,10 +40,6 @@
     {
       "id": "urn:ngm:class:nonparametric-filter",
       "label": "Nonparametric Filter"
-    },
-    {
-      "id": "urn:ngm:class:recursive-bayesian-estimator",
-      "label": "Recursive Bayesian Estimator"
     }
   ],
   "entityType": "Class",
@@ -1072,6 +1068,10 @@
     {
       "slug": "monte-carlo-localization",
       "label": "Monte Carlo Localization"
+    },
+    {
+      "slug": "nonparametric-filter",
+      "label": "Nonparametric Filter"
     },
     {
       "slug": "probabilistic-model",

@@ -92,8 +92,8 @@
         "label": "Open-Source Firmware"
       },
       {
-        "id": "urn:ngm:class:bip32",
-        "label": "BIP32"
+        "id": "urn:ngm:class:bip-32",
+        "label": "BIP-32"
       }
     ],
     "contrastsWith": [

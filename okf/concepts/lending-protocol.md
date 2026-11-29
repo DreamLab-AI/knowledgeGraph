@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:liquidation-engine
   - urn:ngm:class:interest-rate-model
-  - urn:ngm:class:governance
 requires:
   - urn:ngm:class:collateral-management
   - urn:ngm:class:price-oracle
@@ -45,6 +44,7 @@ relatedTo:
   - urn:ngm:class:aave
   - urn:ngm:class:compound
   - urn:ngm:class:maker-dao
+  - urn:ngm:class:governance
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

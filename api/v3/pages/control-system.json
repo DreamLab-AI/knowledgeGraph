@@ -24,10 +24,6 @@
     {
       "id": "urn:ngm:class:robotic-system",
       "label": "Robotic Systems"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems"
     }
   ],
   "entityType": "Class",

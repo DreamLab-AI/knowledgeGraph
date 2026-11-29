@@ -23,7 +23,7 @@ hasPart:
 requires:
   - urn:ngm:class:thermal-management
   - urn:ngm:class:materialselection
-  - urn:ngm:class:structuralanalysis
+  - urn:ngm:class:structural-analysis
   - urn:ngm:class:dynamicbalancing
   - urn:ngm:class:vibrationdamping
 enables:

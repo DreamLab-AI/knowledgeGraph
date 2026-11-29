@@ -22,7 +22,7 @@ enables:
 dependsOn:
   - urn:ngm:class:atomic-settlement
   - urn:ngm:class:swift-messaging
-  - urn:ngm:class:nostro-vostro-accounts
+  - urn:ngm:class:nostro-vostro-account
 implements:
   - urn:ngm:class:iso-20022
 bridgesTo:

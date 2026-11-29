@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:metadata
   - urn:ngm:class:data-dictionary
   - urn:ngm:class:data-lineage
-  - urn:ngm:class:metadata-management
   - urn:ngm:class:schema-registry
 requires:
   - urn:ngm:class:metadata-management

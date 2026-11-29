@@ -73,7 +73,7 @@ contrastsWith:
   - urn:ngm:class:banking-regulation
   - urn:ngm:class:insurance-regulation
   - urn:ngm:class:utility-token-framework
-  - urn:ngm:class:property-law-frameworks
+  - urn:ngm:class:property-law-framework
   - urn:ngm:class:contract-law-frameworks
   - urn:ngm:class:securities-law
 bridgesTo:

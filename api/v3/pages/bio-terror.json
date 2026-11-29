@@ -448,6 +448,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:national-security",
+      "label": "National Security",
+      "slug": "national-security"
+    },
+    {
+      "id": "urn:ngm:class:policy",
+      "label": "Policy",
+      "slug": "policy"
+    },
+    {
       "id": "urn:ngm:class:risk-management",
       "label": "Risk Management",
       "slug": "risk-management"
@@ -473,9 +483,19 @@
       "slug": "catastrophic-risk-assessment"
     },
     {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
       "id": "urn:ngm:class:ai-safety",
       "label": "AI Safety",
       "slug": "ai-safety"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:probabilistic-risk-assessment",
@@ -533,6 +553,11 @@
       "slug": "robo-safety-and-standards"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:accountability",
       "label": "Accountability",
       "slug": "accountability"
@@ -551,16 +576,6 @@
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:governance-framework",
-      "label": "Governance Framework",
-      "slug": "governance-framework"
-    },
-    {
-      "id": "urn:ngm:class:organisational-framework",
-      "label": "Organisational Framework",
-      "slug": "organisational-framework"
     }
   ],
   "inheritedRelations": {
@@ -730,8 +745,8 @@
         "label": "Tiered Capability Thresholds"
       },
       {
-        "id": "urn:ngm:class:failure-mode-effects-analysis",
-        "label": "Failure Mode Effects Analysis"
+        "id": "urn:ngm:class:regulation",
+        "label": "Regulation"
       }
     ],
     "contrastsWith": [
@@ -916,6 +931,10 @@
       {
         "id": "urn:ngm:class:risk-analysis",
         "label": "Risk Analysis"
+      },
+      {
+        "id": "urn:ngm:class:governance-framework",
+        "label": "Governance Framework"
       },
       {
         "id": "urn:ngm:class:enterprise-risk-management",
@@ -1375,7 +1394,16 @@
       "label": "Large Language Models"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "dual-use-research",
+      "label": "Dual-Use Research"
+    },
+    {
+      "slug": "weapons-of-mass-destruction",
+      "label": "Weapons of Mass Destruction"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

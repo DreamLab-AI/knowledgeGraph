@@ -408,6 +408,11 @@
       "id": "urn:ngm:class:organisational-framework",
       "label": "Organisational Framework",
       "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     }
   ],
   "inheritedRelations": {
@@ -609,6 +614,10 @@
       {
         "id": "urn:ngm:class:symbolic-ai",
         "label": "Symbolic AI"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
       }
     ],
     "bridgesTo": [

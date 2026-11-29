@@ -88,10 +88,6 @@
         "label": "Processing Delay"
       },
       {
-        "id": "urn:ngm:class:propagation-delay",
-        "label": "Propagation Delay"
-      },
-      {
         "id": "urn:ngm:class:transmission-delay",
         "label": "Transmission Delay"
       },
@@ -114,6 +110,10 @@
       {
         "id": "urn:ngm:class:network-component",
         "label": "Network Component"
+      },
+      {
+        "id": "urn:ngm:class:network-function-virtualization",
+        "label": "Network Function Virtualisation"
       }
     ],
     "requires": [
@@ -406,12 +406,12 @@
         "label": "Monitoring System"
       },
       {
-        "id": "urn:ngm:class:round-trip-time",
-        "label": "Round-Trip Time"
+        "id": "urn:ngm:class:propagation-delay",
+        "label": "Propagation Delay"
       },
       {
-        "id": "urn:ngm:class:routing-protocol",
-        "label": "Routing Protocol"
+        "id": "urn:ngm:class:round-trip-time",
+        "label": "Round-Trip Time"
       }
     ]
   },

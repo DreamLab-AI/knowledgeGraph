@@ -150,10 +150,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:electric-linear-actuator",
-        "label": "Linear Actuator"
-      },
-      {
         "id": "urn:ngm:class:hydraulic-actuator",
         "label": "Hydraulic Actuator"
       },
@@ -180,6 +176,10 @@
       {
         "id": "urn:ngm:class:feedback-control",
         "label": "Feedback Control"
+      },
+      {
+        "id": "urn:ngm:class:motion-control",
+        "label": "Motion Control"
       }
     ],
     "requires": [
@@ -452,6 +452,10 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:electric-linear-actuator",
+        "label": "Linear Actuator"
+      },
+      {
         "id": "urn:ngm:class:impedance-control",
         "label": "Impedance Control"
       },
@@ -478,10 +482,6 @@
       {
         "id": "urn:ngm:class:torque-control",
         "label": "Torque Control"
-      },
-      {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
       }
     ]
   },

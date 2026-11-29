@@ -11,8 +11,7 @@ is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:digital-asset
   - urn:ngm:class:carbon-credits
-  - urn:ngm:class:sustainabilityinstrument
-  - urn:ngm:class:environmentalcommodity
+  - urn:ngm:class:environmental-certificate
 hasPart:
   - urn:ngm:class:ownership-record
   - urn:ngm:class:certificatemetadata

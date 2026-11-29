@@ -21,7 +21,7 @@ hasPart:
   - urn:ngm:class:code-corpus
   - urn:ngm:class:labels
   - urn:ngm:class:features
-  - urn:ngm:class:data-splits
+  - urn:ngm:class:data-split
   - urn:ngm:class:data-cards
   - urn:ngm:class:quality-signals
 requires:

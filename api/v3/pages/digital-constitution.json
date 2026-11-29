@@ -181,9 +181,19 @@
       "slug": "multiverse"
     },
     {
+      "id": "urn:ngm:class:social-interaction",
+      "label": "Social Interaction",
+      "slug": "social-interaction"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:sc-interaction",
+      "label": "Interaction Technology",
+      "slug": "sc-interaction"
     },
     {
       "id": "urn:ngm:class:spatial-web",

@@ -26,8 +26,8 @@
       "label": "Entity"
     },
     {
-      "id": "urn:ngm:class:research-institute",
-      "label": "Research Institute"
+      "id": "urn:ngm:class:research-institution",
+      "label": "Research Institution"
     }
   ],
   "entityType": "Class",
@@ -341,8 +341,8 @@
         "label": "Transfer Learning"
       },
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
+        "id": "urn:ngm:class:state",
+        "label": "State"
       }
     ],
     "requires": [
@@ -353,6 +353,10 @@
       {
         "id": "urn:ngm:class:unique-identifier",
         "label": "Unique Identifier"
+      },
+      {
+        "id": "urn:ngm:class:grant-funding",
+        "label": "Grant Funding"
       },
       {
         "id": "urn:ngm:class:computational-infrastructure",
@@ -389,20 +393,20 @@
         "label": "Situational Awareness"
       },
       {
+        "id": "urn:ngm:class:innovation",
+        "label": "Innovation"
+      },
+      {
+        "id": "urn:ngm:class:scientific-research",
+        "label": "Scientific Research"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:decision-support",
         "label": "Decision Support"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "dependsOn": [
@@ -435,6 +439,10 @@
         "label": "Relation"
       },
       {
+        "id": "urn:ngm:class:think-tank",
+        "label": "Think Tank"
+      },
+      {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
       },
@@ -461,6 +469,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:innovation",
+        "label": "Innovation"
+      },
+      {
         "id": "urn:ngm:class:blockchain",
         "label": "Blockchain"
       },
@@ -471,10 +483,6 @@
       {
         "id": "urn:ngm:class:telecollaboration",
         "label": "Telecollaboration"
-      },
-      {
-        "id": "urn:ngm:class:database-schema",
-        "label": "Database Schema"
       }
     ],
     "uses": [
@@ -491,6 +499,10 @@
         "label": "Provenance"
       },
       {
+        "id": "urn:ngm:class:scientific-method",
+        "label": "Scientific Method"
+      },
+      {
         "id": "urn:ngm:class:description-logic",
         "label": "Description Logic"
       },
@@ -505,13 +517,17 @@
       {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
-      },
-      {
-        "id": "urn:ngm:class:semantic-network",
-        "label": "Semantic Network"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:peer-review",
+        "label": "Peer Review"
+      },
+      {
+        "id": "urn:ngm:class:publication",
+        "label": "Publication"
+      },
       {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
@@ -525,6 +541,10 @@
       {
         "id": "urn:ngm:class:world-model",
         "label": "World Model"
+      },
+      {
+        "id": "urn:ngm:class:research-university",
+        "label": "Research University"
       }
     ],
     "relatedTo": [
@@ -541,6 +561,10 @@
         "label": "Autonomous Agent"
       },
       {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -549,16 +573,12 @@
         "label": "Simulation"
       },
       {
-        "id": "urn:ngm:class:controlled-vocabulary",
-        "label": "Controlled Vocabulary"
+        "id": "urn:ngm:class:academia",
+        "label": "Academia"
       },
       {
-        "id": "urn:ngm:class:information-extraction",
-        "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ]
   },

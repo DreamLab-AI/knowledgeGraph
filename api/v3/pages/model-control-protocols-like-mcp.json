@@ -72,16 +72,16 @@
         "label": "Tool Schema"
       },
       {
-        "id": "urn:ngm:class:mcp-resources",
-        "label": "MCP Resources"
+        "id": "urn:ngm:class:mcp-resource",
+        "label": "MCP Resource"
       },
       {
-        "id": "urn:ngm:class:mcp-tools",
-        "label": "MCP Tools"
+        "id": "urn:ngm:class:mcp-tool",
+        "label": "MCP Tool"
       },
       {
-        "id": "urn:ngm:class:mcp-prompts",
-        "label": "MCP Prompts"
+        "id": "urn:ngm:class:mcp-prompt",
+        "label": "MCP Prompt"
       },
       {
         "id": "urn:ngm:class:mcp-sampling",
@@ -206,8 +206,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:langchain-tools",
-        "label": "LangChain Tools"
+        "id": "urn:ngm:class:langchain-tool",
+        "label": "LangChain Tool"
       },
       {
         "id": "urn:ngm:class:openai-function-calling",
@@ -512,6 +512,21 @@
       "slug": "sc-platform-and-environment"
     },
     {
+      "id": "urn:ngm:class:software-architecture",
+      "label": "Software Architecture",
+      "slug": "software-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
+    },
+    {
       "id": "urn:ngm:class:workflow-automation",
       "label": "Workflow Automation",
       "slug": "workflow-automation"
@@ -530,6 +545,11 @@
       "id": "urn:ngm:class:cognitive-architecture",
       "label": "Cognitive Architecture",
       "slug": "cognitive-architecture"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
     },
     {
       "id": "urn:ngm:class:deep-learning",
@@ -557,6 +577,11 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
       "id": "urn:ngm:class:neural-network",
       "label": "Neural Network",
       "slug": "neural-network"
@@ -572,9 +597,24 @@
       "slug": "security"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:systems-theory",
@@ -612,6 +652,11 @@
       "slug": "human-computer-interaction"
     },
     {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
       "id": "urn:ngm:class:machine-learning-discipline-model",
       "label": "Machine Learning Model",
       "slug": "machine-learning-discipline-model"
@@ -627,16 +672,6 @@
       "slug": "simulation"
     },
     {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
       "id": "urn:ngm:class:digital-twin",
       "label": "Digital Twin",
       "slug": "digital-twin"
@@ -645,11 +680,6 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:model",
@@ -1159,12 +1189,12 @@
       "label": "MCP Client"
     },
     {
-      "slug": "mcp-prompts",
-      "label": "MCP Prompts"
+      "slug": "mcp-prompt",
+      "label": "MCP Prompt"
     },
     {
-      "slug": "mcp-resources",
-      "label": "MCP Resources"
+      "slug": "mcp-resource",
+      "label": "MCP Resource"
     },
     {
       "slug": "mcp-sampling",
@@ -1179,8 +1209,8 @@
       "label": "MCP Specification Working Group"
     },
     {
-      "slug": "mcp-tools",
-      "label": "MCP Tools"
+      "slug": "mcp-tool",
+      "label": "MCP Tool"
     },
     {
       "slug": "oauth-2-0",

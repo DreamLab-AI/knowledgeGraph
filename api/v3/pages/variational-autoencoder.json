@@ -1517,8 +1517,8 @@
       "label": "Signed Distance Function"
     },
     {
-      "slug": "skip-connections",
-      "label": "Skip Connections"
+      "slug": "skip-connection",
+      "label": "Skip Connection"
     },
     {
       "slug": "slac",

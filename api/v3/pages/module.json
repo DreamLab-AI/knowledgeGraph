@@ -147,10 +147,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:ai-system-component",
-        "label": "AI System Component"
-      },
-      {
         "id": "urn:ngm:class:attention-head",
         "label": "Attention Head"
       },
@@ -177,6 +173,10 @@
       {
         "id": "urn:ngm:class:inference-engine",
         "label": "Inference Engine"
+      },
+      {
+        "id": "urn:ngm:class:model-registry",
+        "label": "Model Registry"
       }
     ],
     "requires": [
@@ -473,6 +473,10 @@
         "label": "AI Framework"
       },
       {
+        "id": "urn:ngm:class:ai-system-component",
+        "label": "AI System Component"
+      },
+      {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmark"
       },
@@ -495,10 +499,6 @@
       {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
-      },
-      {
-        "id": "urn:ngm:class:inference-engine",
-        "label": "Inference Engine"
       }
     ]
   },

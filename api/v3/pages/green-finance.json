@@ -44,8 +44,8 @@
         "label": "Blended Finance"
       },
       {
-        "id": "urn:ngm:class:sustainability-linked-loans",
-        "label": "Sustainability-Linked Loans"
+        "id": "urn:ngm:class:sustainability-linked-loan",
+        "label": "Sustainability-Linked Loan"
       }
     ],
     "requires": [

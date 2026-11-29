@@ -271,8 +271,8 @@
         "label": "Artificial Intelligence Ethics"
       },
       {
-        "id": "urn:ngm:class:natural-language-interfaces",
-        "label": "Natural Language Interfaces"
+        "id": "urn:ngm:class:natural-language-interface",
+        "label": "Natural Language Interface"
       },
       {
         "id": "urn:ngm:class:spatial-computing",

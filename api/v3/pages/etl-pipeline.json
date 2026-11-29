@@ -44,10 +44,6 @@
         "label": "Data Pipeline"
       },
       {
-        "id": "urn:ngm:class:data-integration",
-        "label": "Data Integration"
-      },
-      {
         "id": "urn:ngm:class:feature-engineering",
         "label": "Feature Engineering"
       },
@@ -338,6 +334,10 @@
       {
         "id": "urn:ngm:class:lakehouse-architecture",
         "label": "Lakehouse Architecture"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
       }
     ]
   },

@@ -50,7 +50,7 @@ standardizedBy:
   - urn:ngm:class:ansi-sql
 partOf:
   - urn:ngm:class:data-management
-  - urn:ngm:class:information-system
+  - urn:ngm:class:information-systems
 relatedTo:
   - urn:ngm:class:data-warehouse
   - urn:ngm:class:nosql-database

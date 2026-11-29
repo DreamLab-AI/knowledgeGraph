@@ -289,7 +289,7 @@
         "label": "Flash Attention"
       },
       {
-        "id": "urn:ngm:class:lla-va",
+        "id": "urn:ngm:class:llava",
         "label": "LLaVA"
       },
       {
@@ -301,7 +301,7 @@
         "label": "WD14 Tagger"
       },
       {
-        "id": "urn:ngm:class:x-formers",
+        "id": "urn:ngm:class:xformers",
         "label": "xFormers"
       },
       {
@@ -1126,7 +1126,7 @@
       "label": "kohya_ss"
     },
     {
-      "slug": "lla-va",
+      "slug": "llava",
       "label": "LLaVA"
     },
     {
@@ -1214,7 +1214,7 @@
       "label": "WD14 Tagger"
     },
     {
-      "slug": "x-formers",
+      "slug": "xformers",
       "label": "xFormers"
     },
     {

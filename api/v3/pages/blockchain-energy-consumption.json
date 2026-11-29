@@ -22,12 +22,8 @@
       "label": "Governance and Regulation"
     },
     {
-      "id": "urn:ngm:class:environmentalimpact",
-      "label": "EnvironmentalImpact"
-    },
-    {
-      "id": "urn:ngm:class:blockchainperformance",
-      "label": "BlockchainPerformance"
+      "id": "urn:ngm:class:environmental-impact-metric",
+      "label": "Environmental Impact Metric"
     },
     {
       "id": "urn:ngm:class:sustainability",
@@ -91,10 +87,6 @@
       {
         "id": "urn:ngm:class:networksize",
         "label": "NetworkSize"
-      },
-      {
-        "id": "urn:ngm:class:energysource",
-        "label": "EnergySource"
       }
     ],
     "implements": [],
@@ -175,14 +167,29 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:sc-governance-and-safety",
+      "label": "Governance and Safety",
+      "slug": "sc-governance-and-safety"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -237,6 +244,22 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:carbon-calculator",
+        "label": "Carbon Calculator"
+      },
+      {
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection System"
+      },
+      {
+        "id": "urn:ngm:class:lifecycle-assessment-tool",
+        "label": "Lifecycle Assessment Tool"
+      },
+      {
+        "id": "urn:ngm:class:monitoring-infrastructure",
+        "label": "Monitoring Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:carbon-footprint-measurement",
         "label": "Carbon Footprint Measurement"
       },
@@ -251,25 +274,25 @@
       {
         "id": "urn:ngm:class:byzantine-fault-tolerance",
         "label": "Byzantine Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:cryptographic-hash-function",
-        "label": "Cryptographic Hash Function"
-      },
-      {
-        "id": "urn:ngm:class:distributed-consensus",
-        "label": "Distributed Consensus"
-      },
-      {
-        "id": "urn:ngm:class:network-node",
-        "label": "Network Node"
-      },
-      {
-        "id": "urn:ngm:class:node",
-        "label": "Node"
       }
     ],
     "enables": [
+      {
+        "id": "urn:ngm:class:carbon-neutrality-planning",
+        "label": "Carbon Neutrality Planning"
+      },
+      {
+        "id": "urn:ngm:class:environmental-optimization",
+        "label": "Environmental Optimization"
+      },
+      {
+        "id": "urn:ngm:class:green-it-compliance",
+        "label": "Green IT Compliance"
+      },
+      {
+        "id": "urn:ngm:class:sustainability-reporting",
+        "label": "SustainabilityReporting"
+      },
       {
         "id": "urn:ngm:class:circular-economy",
         "label": "Circular Economy"
@@ -285,25 +308,25 @@
       {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:digital-asset",
-        "label": "Digital Asset"
-      },
-      {
-        "id": "urn:ngm:class:nft",
-        "label": "NFT"
       }
     ],
     "dependsOn": [
+      {
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
+      },
+      {
+        "id": "urn:ngm:class:emissions-database",
+        "label": "Emissions Database"
+      },
+      {
+        "id": "urn:ngm:class:energy-metering",
+        "label": "Energy Metering"
+      },
+      {
+        "id": "urn:ngm:class:resource-tracking",
+        "label": "Resource Tracking"
+      },
       {
         "id": "urn:ngm:class:energy-efficiency",
         "label": "Energy Efficiency"
@@ -319,10 +342,6 @@
       {
         "id": "urn:ngm:class:information-asymmetry",
         "label": "Information Asymmetry"
-      },
-      {
-        "id": "urn:ngm:class:rule-of-law",
-        "label": "Rule of Law"
       }
     ],
     "contrastsWith": [
@@ -351,8 +370,12 @@
         "label": "Self-Organisation"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
       }
     ],
     "bridgesTo": [
@@ -415,8 +438,12 @@
         "label": "Public Key Cryptography"
       },
       {
-        "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
-        "label": "Machine Learning Infrastructure"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
       }
     ],
     "supports": [
@@ -431,6 +458,14 @@
       {
         "id": "urn:ngm:class:net-zero",
         "label": "Net Zero"
+      },
+      {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
       },
       {
         "id": "urn:ngm:class:fault-tolerance",
@@ -467,12 +502,30 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:web-xr",
+        "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting System"
+      },
+      {
+        "id": "urn:ngm:class:green-computing-initiative",
+        "label": "Green Computing Initiative"
+      },
+      {
+        "id": "urn:ngm:class:sustainability-framework",
+        "label": "Sustainability Framework"
       }
     ],
     "relatedTo": [
@@ -545,7 +598,7 @@
     },
     {
       "slug": "energy-source",
-      "label": "EnergySource"
+      "label": "Energy Source"
     },
     {
       "slug": "infra-legal-and-regulatory",

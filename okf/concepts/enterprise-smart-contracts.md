@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:network-component
   - urn:ngm:class:blockchain
   - urn:ngm:class:smart-contract
-  - urn:ngm:class:distributed-application
+  - urn:ngm:class:decentralised-application
   - urn:ngm:class:permissioned-compute-artefact
   - urn:ngm:class:business-logic-code
   - urn:ngm:class:multi-party-agreement
@@ -57,7 +57,7 @@ implements:
   - urn:ngm:class:erc-3475
   - urn:ngm:class:erc-3643
   - urn:ngm:class:isda-common-domain-model
-  - urn:ngm:class:ricardian-contracts
+  - urn:ngm:class:ricardian-contract
 contrastsWith:
   - urn:ngm:class:public-smart-contracts
   - urn:ngm:class:ethereum-mainnet-contracts

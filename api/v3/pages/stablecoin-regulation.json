@@ -521,6 +521,16 @@
       "slug": "applied-mathematics"
     },
     {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -942,12 +952,12 @@
         "label": "Systemic Risk"
       },
       {
-        "id": "urn:ngm:class:cybersecurity",
-        "label": "Cybersecurity"
+        "id": "urn:ngm:class:payment-system",
+        "label": "Payment System"
       },
       {
-        "id": "urn:ngm:class:regulation",
-        "label": "Regulation"
+        "id": "urn:ngm:class:cybersecurity",
+        "label": "Cybersecurity"
       }
     ]
   },
@@ -1215,8 +1225,20 @@
   ],
   "backlinks": [
     {
+      "slug": "electronic-money-regulation",
+      "label": "Electronic Money Regulation"
+    },
+    {
       "slug": "instant-value-settlement",
       "label": "Instant value settlement"
+    },
+    {
+      "slug": "monetary-law",
+      "label": "Monetary Law"
+    },
+    {
+      "slug": "payment-systems-regulation",
+      "label": "Payment Systems Regulation"
     },
     {
       "slug": "regulatory-reporting",

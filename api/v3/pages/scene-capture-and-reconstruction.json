@@ -643,10 +643,6 @@
         "label": "Photogrammetry"
       },
       {
-        "id": "urn:ngm:class:3-d-reconstruction",
-        "label": "3D Reconstruction Pipeline"
-      },
-      {
         "id": "urn:ngm:class:reality-capture-workflow",
         "label": "Reality Capture Workflow"
       }
@@ -681,8 +677,8 @@
         "label": "3D Gaussian Splatting"
       },
       {
-        "id": "urn:ngm:class:neural-radiance-field",
-        "label": "Neural Radiance Field"
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction Pipeline"
       }
     ]
   },

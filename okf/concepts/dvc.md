@@ -13,7 +13,6 @@ is-a:
   - urn:ngm:class:data-versioning
   - urn:ngm:class:machine-learning
 hasPart:
-  - urn:ngm:class:data-versioning
   - urn:ngm:class:data-pipeline
   - urn:ngm:class:empirical-experimental-design-tracking
   - urn:ngm:class:artifact-metadata
@@ -74,6 +73,7 @@ relatedTo:
   - urn:ngm:class:neptune-ai
   - urn:ngm:class:comet-ml
   - urn:ngm:class:kubernetes
+  - urn:ngm:class:data-versioning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:00:00Z"}
 ---
 

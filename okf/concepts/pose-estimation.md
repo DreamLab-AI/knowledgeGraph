@@ -57,7 +57,7 @@ implements:
   - urn:ngm:class:open-pose
   - urn:ngm:class:rtmpose
   - urn:ngm:class:smpl-body-model
-  - urn:ngm:class:vi-tpose
+  - urn:ngm:class:vitpose
   - urn:ngm:class:smpl-x
 contrastsWith:
   - urn:ngm:class:optical-motion-capture

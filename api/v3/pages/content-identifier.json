@@ -381,8 +381,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:blockchain-hash-functions",
-        "label": "Blockchain Hash Functions"
+        "id": "urn:ngm:class:blockchain-hash-function",
+        "label": "Blockchain Hash Function"
       },
       {
         "id": "urn:ngm:class:data-layer",

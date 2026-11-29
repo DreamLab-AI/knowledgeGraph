@@ -44,8 +44,8 @@
         "label": "Validation Constraints"
       },
       {
-        "id": "urn:ngm:class:data-elements",
-        "label": "Data Elements"
+        "id": "urn:ngm:class:data-element",
+        "label": "Data Element"
       },
       {
         "id": "urn:ngm:class:semantics-rules",
@@ -617,8 +617,8 @@
       "label": "Data Discovery"
     },
     {
-      "slug": "data-elements",
-      "label": "Data Elements"
+      "slug": "data-element",
+      "label": "Data Element"
     },
     {
       "slug": "data-management-system",

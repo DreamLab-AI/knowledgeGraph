@@ -422,6 +422,16 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:diffusion-model",
+      "label": "Diffusion Model",
+      "slug": "diffusion-model"
+    },
+    {
+      "id": "urn:ngm:class:generative-ai",
+      "label": "Generative AI",
+      "slug": "generative-ai"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -440,6 +450,11 @@
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:workflow-engine",
+      "label": "Workflow Engine",
+      "slug": "workflow-engine"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -465,6 +480,11 @@
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:deep-learning",
+      "label": "Deep Learning",
+      "slug": "deep-learning"
     },
     {
       "id": "urn:ngm:class:inference-layer",
@@ -574,16 +594,16 @@
         "label": "VAE Image Encoding"
       },
       {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
+        "id": "urn:ngm:class:backpropagation",
+        "label": "Backpropagation"
       },
       {
-        "id": "urn:ngm:class:neural-network-architecture",
-        "label": "Neural Network Architecture"
+        "id": "urn:ngm:class:differentiable-architecture",
+        "label": "Differentiable Architecture"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:latent-space",
+        "label": "Latent Space"
       }
     ],
     "enables": [
@@ -634,24 +654,24 @@
         "label": "Unsupervised Learning"
       },
       {
-        "id": "urn:ngm:class:data-pipeline",
-        "label": "Data Pipeline"
+        "id": "urn:ngm:class:gaussian-distribution",
+        "label": "Gaussian Distribution"
       },
       {
-        "id": "urn:ngm:class:feature-engineering",
-        "label": "Feature Engineering"
+        "id": "urn:ngm:class:information-theory",
+        "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:feature-store",
-        "label": "Feature Store"
+        "id": "urn:ngm:class:markov-chain",
+        "label": "Markov Chain"
       },
       {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
+        "id": "urn:ngm:class:nonequilibrium-thermodynamics",
+        "label": "Nonequilibrium Thermodynamics"
       },
       {
-        "id": "urn:ngm:class:model-versioning",
-        "label": "Model Versioning"
+        "id": "urn:ngm:class:probability-theory",
+        "label": "Probability Theory"
       }
     ],
     "implements": [
@@ -672,20 +692,20 @@
         "label": "Dataflow Execution Model"
       },
       {
-        "id": "urn:ngm:class:g-rpc",
-        "label": "gRPC"
+        "id": "urn:ngm:class:denoising-objective",
+        "label": "Denoising Objective"
       },
       {
-        "id": "urn:ngm:class:openapi",
-        "label": "OpenAPI"
+        "id": "urn:ngm:class:denoising-score-matching",
+        "label": "Denoising Score Matching"
       },
       {
-        "id": "urn:ngm:class:active-learning",
-        "label": "Active Learning"
+        "id": "urn:ngm:class:flow-matching",
+        "label": "Flow Matching"
       },
       {
-        "id": "urn:ngm:class:attention-mechanism",
-        "label": "Attention Mechanism"
+        "id": "urn:ngm:class:markov-chain-monte-carlo",
+        "label": "Markov Chain Monte Carlo"
       }
     ],
     "contrastsWith": [
@@ -702,24 +722,24 @@
         "label": "Imperative Inference Script"
       },
       {
-        "id": "urn:ngm:class:expert-systems",
-        "label": "Expert System"
+        "id": "urn:ngm:class:autoregressive-model",
+        "label": "Autoregressive Model"
       },
       {
-        "id": "urn:ngm:class:rule-based-systems",
-        "label": "Rule-Based System"
+        "id": "urn:ngm:class:energy-based-model",
+        "label": "Energy-Based Model"
       },
       {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       },
       {
-        "id": "urn:ngm:class:model-training",
-        "label": "Model Training"
+        "id": "urn:ngm:class:normalising-flow",
+        "label": "Normalising Flow"
       },
       {
-        "id": "urn:ngm:class:hardware-engineering",
-        "label": "Hardware Engineering"
+        "id": "urn:ngm:class:variational-autoencoder",
+        "label": "Variational Autoencoder"
       }
     ],
     "bridgesTo": [
@@ -796,66 +816,66 @@
         "label": "User Interface Architecture"
       },
       {
-        "id": "urn:ngm:class:decision-support",
-        "label": "Decision Support"
+        "id": "urn:ngm:class:ai-watermarking",
+        "label": "AI Watermarking"
       },
       {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
+        "id": "urn:ngm:class:c2-pa-standard",
+        "label": "C2PA Standard"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:content-provenance",
+        "label": "Content Provenance"
       },
       {
-        "id": "urn:ngm:class:a-b-testing",
-        "label": "A-B Testing"
+        "id": "urn:ngm:class:creative-tools",
+        "label": "Creative Tools"
       },
       {
-        "id": "urn:ngm:class:canary-deployment",
-        "label": "Canary Deployment"
+        "id": "urn:ngm:class:drug-discovery",
+        "label": "Drug Discovery"
       },
       {
-        "id": "urn:ngm:class:model-monitoring",
-        "label": "Model Monitoring"
+        "id": "urn:ngm:class:game-asset-generation",
+        "label": "Game Asset Generation"
       },
       {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
+        "id": "urn:ngm:class:medical-image-synthesis",
+        "label": "Medical Image Synthesis"
       }
     ],
     "standardizedBy": [
       {
+        "id": "urn:ngm:class:c2pa-coalition-for-content-provenance-and-authenticity",
+        "label": "C2PA Coalition for Content Provenance and Authenticity"
+      },
+      {
+        "id": "urn:ngm:class:cvpr",
+        "label": "CVPR"
+      },
+      {
+        "id": "urn:ngm:class:fid-benchmark-protocol",
+        "label": "FID Benchmark Protocol"
+      },
+      {
+        "id": "urn:ngm:class:iclr",
+        "label": "ICLR"
+      },
+      {
+        "id": "urn:ngm:class:icml",
+        "label": "ICML"
+      },
+      {
+        "id": "urn:ngm:class:mlcommons",
+        "label": "MLCommons MLPerf"
+      },
+      {
+        "id": "urn:ngm:class:neur-ips",
+        "label": "NeurIPS"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23053",
         "label": "ISO-IEC 23053"
-      },
-      {
-        "id": "urn:ngm:class:nist-ai-risk-management-framework",
-        "label": "NIST AI Risk Management Framework"
-      },
-      {
-        "id": "urn:ngm:class:ieee-std-730",
-        "label": "IEEE Std 730"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec-12207",
-        "label": "ISO/IEC 12207"
-      },
-      {
-        "id": "urn:ngm:class:swebok",
-        "label": "SWEBOK"
-      },
-      {
-        "id": "urn:ngm:class:alan-turing-institute",
-        "label": "Alan Turing Institute"
-      },
-      {
-        "id": "urn:ngm:class:acm",
-        "label": "ACM"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
       }
     ],
     "partOf": [

@@ -43,7 +43,7 @@ dependsOn:
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:mining
   - urn:ngm:class:asic
-  - urn:ngm:class:electricity-markets
+  - urn:ngm:class:electricity-market
   - urn:ngm:class:fossil-fuel-infrastructure
   - urn:ngm:class:renewable-energy-capacity
   - urn:ngm:class:bitcoin

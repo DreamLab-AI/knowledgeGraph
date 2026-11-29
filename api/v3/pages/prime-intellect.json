@@ -484,6 +484,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
@@ -504,6 +509,11 @@
       "slug": "large-language-model"
     },
     {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
       "id": "urn:ngm:class:robo-robot-type",
       "label": "Robot Type",
       "slug": "robo-robot-type"
@@ -514,6 +524,16 @@
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:agent",
       "label": "Agent",
       "slug": "agent"
@@ -522,11 +542,6 @@
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
     },
     {
       "id": "urn:ngm:class:deep-learning",
@@ -567,6 +582,11 @@
       "id": "urn:ngm:class:sc-platform-and-environment",
       "label": "Platform and Environment",
       "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
     },
     {
       "id": "urn:ngm:class:agent-entity",
@@ -968,6 +988,10 @@
         "label": "Intelligent Environment"
       },
       {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
+      },
+      {
         "id": "urn:ngm:class:multi-agent-system",
         "label": "Multi-Agent System"
       },
@@ -978,10 +1002,6 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [

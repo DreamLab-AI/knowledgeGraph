@@ -148,8 +148,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       }
     ],
     "requires": [

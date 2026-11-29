@@ -11,7 +11,6 @@ is-a:
   - urn:ngm:class:data-science
   - urn:ngm:class:scientific-computing
   - urn:ngm:class:artificial-intelligence
-  - urn:ngm:class:biology
 hasPart:
   - urn:ngm:class:bioinformatics
   - urn:ngm:class:systems-biology

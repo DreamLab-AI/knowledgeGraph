@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:blockchain
   - urn:ngm:class:verifiable-data-registry
   - urn:ngm:class:distributed-ledger
-  - urn:ngm:class:decentralized-identifier-method
+  - urn:ngm:class:did-method
   - urn:ngm:class:byzantine-fault-tolerance
   - urn:ngm:class:hyperledger-foundation
 hasPart:

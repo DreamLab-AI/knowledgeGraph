@@ -204,14 +204,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Policy-Based Access Control"
-      },
-      {
-        "id": "urn:ngm:class:attribute-based-access-control",
-        "label": "Attribute-Based Access Control"
-      },
-      {
         "id": "urn:ngm:class:relationship-based-access-control",
         "label": "Relationship-Based Access Control"
       },
@@ -234,6 +226,14 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Permission Management"
+      },
+      {
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity Store"
       }
     ],
     "requires": [
@@ -544,6 +544,14 @@
     ],
     "relatedTo": [
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Policy-Based Access Control"
+      },
+      {
+        "id": "urn:ngm:class:attribute-based-access-control",
+        "label": "Attribute-Based Access Control"
+      },
+      {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
       },
@@ -566,14 +574,6 @@
       {
         "id": "urn:ngm:class:separation-of-duties",
         "label": "Separation of Duties"
-      },
-      {
-        "id": "urn:ngm:class:api-gateway",
-        "label": "API Gateway"
-      },
-      {
-        "id": "urn:ngm:class:authorisation",
-        "label": "Authorisation"
       }
     ]
   },

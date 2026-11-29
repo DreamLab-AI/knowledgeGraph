@@ -40,10 +40,6 @@
         "label": "rb 0067 force torque sensor"
       },
       {
-        "id": "urn:ngm:class:rb-0068-vision-system",
-        "label": "rb 0068 vision system"
-      },
-      {
         "id": "urn:ngm:class:rb-0069-lidar",
         "label": "rb 0069 lidar"
       },
@@ -183,6 +179,10 @@
       {
         "id": "urn:ngm:class:sensor-fusion",
         "label": "Sensor Fusion"
+      },
+      {
+        "id": "urn:ngm:class:rb-0068-vision-system",
+        "label": "rb 0068 vision system"
       }
     ]
   },

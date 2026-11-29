@@ -10,7 +10,7 @@ quality: 0.35
 is-a:
   - urn:ngm:class:sc-interaction
 requires:
-  - urn:ngm:class:measurement-framework
+  - urn:ngm:class:measurement-frameworks
   - urn:ngm:class:psychometric-scale
 enables:
   - urn:ngm:class:performance-optimization

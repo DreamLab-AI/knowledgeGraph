@@ -75,7 +75,7 @@ supports:
 standardizedBy:
   - urn:ngm:class:comet-metric
   - urn:ngm:class:iso-639-language-codes
-  - urn:ngm:class:wmt-shared-tasks
+  - urn:ngm:class:wmt-shared-task
   - urn:ngm:class:iwslt
   - urn:ngm:class:flores-200-evaluation-set
 relatedTo:

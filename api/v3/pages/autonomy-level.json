@@ -30,12 +30,7 @@
   "qualityScore": 0.5,
   "maturity": "emerging",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:agent",
-        "label": "Agent"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:human-in-the-loop",
@@ -77,6 +72,10 @@
       {
         "id": "urn:ngm:class:objective",
         "label": "Objective"
+      },
+      {
+        "id": "urn:ngm:class:agent",
+        "label": "Agent"
       }
     ]
   },

@@ -108,8 +108,8 @@
         "label": "Homography"
       },
       {
-        "id": "urn:ngm:class:non-linear-least-squares",
-        "label": "Non-Linear Least Squares"
+        "id": "urn:ngm:class:nonlinear-least-squares",
+        "label": "Nonlinear Least Squares"
       },
       {
         "id": "urn:ngm:class:chessboard-pattern",

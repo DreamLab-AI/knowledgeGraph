@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:normal-mapping",
         "label": "Normal Mapping"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud",
-        "label": "Point Cloud"
       }
     ],
     "requires": [
@@ -155,6 +151,10 @@
         "label": "Geometry"
       },
       {
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
+      },
+      {
         "id": "urn:ngm:class:3-d-asset",
         "label": "3D Asset"
       },
@@ -177,10 +177,6 @@
       {
         "id": "urn:ngm:class:rendering-pipeline",
         "label": "Rendering Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:6-do-f-tracking",
-        "label": "6DoF Tracking"
       }
     ],
     "requires": [
@@ -367,10 +363,6 @@
       {
         "id": "urn:ngm:class:scene-representation",
         "label": "Scene Representation"
-      },
-      {
-        "id": "urn:ngm:class:point-cloud",
-        "label": "Point Cloud"
       }
     ],
     "relatedTo": [

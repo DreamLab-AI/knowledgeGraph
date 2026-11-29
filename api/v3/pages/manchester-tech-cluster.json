@@ -26,12 +26,7 @@
   "qualityScore": 0.0,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:north-england-innovation-corridor",
-        "label": "North England Innovation Corridor"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -73,6 +68,10 @@
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:north-england-innovation-corridor",
+        "label": "North England Innovation Corridor"
       }
     ]
   },

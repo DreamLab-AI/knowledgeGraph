@@ -10,7 +10,6 @@ quality: 0.62
 is-a:
   - urn:ngm:class:computer-hardware
 hasPart:
-  - urn:ngm:class:computer-hardware
   - urn:ngm:class:cache-layer
   - urn:ngm:class:instruction-set-architecture
 requires:
@@ -44,6 +43,7 @@ relatedTo:
   - urn:ngm:class:throughput
   - urn:ngm:class:latency
   - urn:ngm:class:computer-architecture
+  - urn:ngm:class:computer-hardware
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

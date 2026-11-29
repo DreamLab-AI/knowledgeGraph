@@ -14,7 +14,6 @@ is-a:
   - urn:ngm:class:sequential-monte-carlo
   - urn:ngm:class:monte-carlo-methods
   - urn:ngm:class:nonparametric-filter
-  - urn:ngm:class:recursive-bayesian-estimator
 hasPart:
   - urn:ngm:class:effective-sample-size
   - urn:ngm:class:importance-sampling

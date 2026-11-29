@@ -694,8 +694,8 @@
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
         "id": "urn:ngm:class:eu-ai-act",

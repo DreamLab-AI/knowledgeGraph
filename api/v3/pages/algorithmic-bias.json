@@ -32,10 +32,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:bias-detection-methods",
-        "label": "Bias Detection Methods"
-      },
-      {
         "id": "urn:ngm:class:fairness-metrics",
         "label": "Fairness Metrics"
       },
@@ -267,6 +263,10 @@
       {
         "id": "urn:ngm:class:automation-bias",
         "label": "Automation Bias"
+      },
+      {
+        "id": "urn:ngm:class:bias-detection-methods",
+        "label": "Bias Detection Methods"
       }
     ]
   },

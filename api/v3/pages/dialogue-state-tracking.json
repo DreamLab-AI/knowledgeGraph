@@ -733,6 +733,10 @@
     {
       "slug": "response-generation",
       "label": "Response Generation"
+    },
+    {
+      "slug": "task-oriented-dialogue-systems",
+      "label": "Task-Oriented Dialogue Systems"
     }
   ],
   "reviewBinding": {

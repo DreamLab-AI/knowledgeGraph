@@ -84,8 +84,8 @@
         "label": "Symmetric Encryption"
       },
       {
-        "id": "urn:ngm:class:checksums",
-        "label": "Checksums"
+        "id": "urn:ngm:class:checksum",
+        "label": "Checksum"
       }
     ],
     "bridgesTo": [

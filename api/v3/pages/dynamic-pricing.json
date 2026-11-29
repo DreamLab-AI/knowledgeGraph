@@ -278,6 +278,11 @@
       "slug": "mathematical-foundations"
     },
     {
+      "id": "urn:ngm:class:operations-research",
+      "label": "Operations Research",
+      "slug": "operations-research"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -359,12 +364,12 @@
         "label": "Training Data"
       },
       {
-        "id": "urn:ngm:class:neural-network-architecture",
-        "label": "Neural Network Architecture"
+        "id": "urn:ngm:class:data",
+        "label": "Data"
       },
       {
-        "id": "urn:ngm:class:optimisation-algorithm",
-        "label": "Optimisation Algorithm"
+        "id": "urn:ngm:class:mathematical-modelling",
+        "label": "Mathematical Modelling"
       }
     ],
     "enables": [
@@ -475,6 +480,10 @@
         "label": "Simulation"
       },
       {
+        "id": "urn:ngm:class:heuristic-methods",
+        "label": "Heuristic Methods"
+      },
+      {
         "id": "urn:ngm:class:expert-systems",
         "label": "Expert System"
       },
@@ -517,8 +526,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:association-rule-learning",
-        "label": "Association Rule Learning"
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
       }
     ],
     "uses": [
@@ -653,6 +662,10 @@
     {
       "slug": "hyper-personalisation",
       "label": "Hyper personalisation"
+    },
+    {
+      "slug": "revenue-management",
+      "label": "Revenue Management"
     }
   ],
   "reviewBinding": {

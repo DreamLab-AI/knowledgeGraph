@@ -10,7 +10,6 @@ quality: 0.8
 is-a:
   - urn:ngm:class:software-engineering
 hasPart:
-  - urn:ngm:class:ontology-structure
   - urn:ngm:class:ontology-definition
 supports:
   - urn:ngm:class:blockchain
@@ -23,6 +22,7 @@ relatedTo:
   - urn:ngm:class:semantic-web-linked-data-standard-standards
   - urn:ngm:class:domain-ontology
   - urn:ngm:class:owl-class-hierarchy
+  - urn:ngm:class:ontology-structure
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 

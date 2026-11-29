@@ -572,9 +572,24 @@
       "slug": "automation"
     },
     {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:regulation",
+      "label": "Regulation",
+      "slug": "regulation"
+    },
+    {
+      "id": "urn:ngm:class:safety-engineering",
+      "label": "Safety Engineering",
+      "slug": "safety-engineering"
     },
     {
       "id": "urn:ngm:class:specification",
@@ -587,9 +602,19 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -755,6 +780,22 @@
         "label": "Programmable Logic Controllers"
       },
       {
+        "id": "urn:ngm:class:legislation",
+        "label": "Legislation"
+      },
+      {
+        "id": "urn:ngm:class:standards",
+        "label": "Standards"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
+      },
+      {
         "id": "urn:ngm:class:data",
         "label": "Data"
       },
@@ -775,6 +816,26 @@
       {
         "id": "urn:ngm:class:technical-requirements",
         "label": "Technical Requirements"
+      },
+      {
+        "id": "urn:ngm:class:accountability",
+        "label": "Accountability"
+      },
+      {
+        "id": "urn:ngm:class:decision-rights",
+        "label": "Decision Rights"
+      },
+      {
+        "id": "urn:ngm:class:policy-enforcement",
+        "label": "Policy Enforcement"
+      },
+      {
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
+      },
+      {
+        "id": "urn:ngm:class:policy",
+        "label": "Policy"
       }
     ],
     "contrastsWith": [
@@ -795,20 +856,20 @@
         "label": "Human in the Loop"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:deregulation",
+        "label": "Deregulation"
       },
       {
-        "id": "urn:ngm:class:hardware-engineering",
-        "label": "Hardware Engineering"
+        "id": "urn:ngm:class:self-regulation",
+        "label": "Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:tribal-knowledge",
-        "label": "Tribal Knowledge"
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
       },
       {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       }
     ],
     "bridgesTo": [
@@ -859,6 +920,14 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:impact-assessment",
+        "label": "Impact Assessment"
+      },
+      {
+        "id": "urn:ngm:class:risk-assessment",
+        "label": "Risk Assessment"
+      },
+      {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
       },
@@ -869,14 +938,6 @@
       {
         "id": "urn:ngm:class:infrastructure-as-code",
         "label": "Infrastructure as Code"
-      },
-      {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability"
-      },
-      {
-        "id": "urn:ngm:class:static-analysis",
-        "label": "Static Analysis"
       }
     ],
     "supports": [
@@ -905,12 +966,12 @@
         "label": "Supply Chain Management"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
+        "id": "urn:ngm:class:data-protection",
+        "label": "Data Protection"
       },
       {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
+        "id": "urn:ngm:class:safety",
+        "label": "Safety"
       }
     ],
     "standardizedBy": [
@@ -948,6 +1009,14 @@
       }
     ],
     "partOf": [
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:public-policy",
+        "label": "Public Policy"
+      },
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
@@ -1432,8 +1501,24 @@
       "label": "EMC Standard"
     },
     {
+      "slug": "industrial-safety",
+      "label": "Industrial Safety"
+    },
+    {
+      "slug": "normative-framework",
+      "label": "Normative Framework"
+    },
+    {
+      "slug": "product-regulation",
+      "label": "Product Regulation"
+    },
+    {
       "slug": "quality-standard",
       "label": "Quality Standard"
+    },
+    {
+      "slug": "safety-regulation",
+      "label": "Safety Regulation"
     }
   ],
   "reviewBinding": {

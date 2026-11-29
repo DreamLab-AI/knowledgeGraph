@@ -361,8 +361,8 @@
         "label": "Low-resource NLP"
       },
       {
-        "id": "urn:ngm:class:multilingual-models",
-        "label": "Multilingual Models"
+        "id": "urn:ngm:class:multilingual-model",
+        "label": "Multilingual Model"
       },
       {
         "id": "urn:ngm:class:natural-language-understanding",
@@ -398,6 +398,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:assistive-technology",
+      "label": "Assistive Technology",
+      "slug": "assistive-technology"
+    },
+    {
       "id": "urn:ngm:class:audio-processing",
       "label": "Audio Processing",
       "slug": "audio-processing"
@@ -408,6 +413,16 @@
       "slug": "distributed-collaboration"
     },
     {
+      "id": "urn:ngm:class:distributed-collaboration-technology",
+      "label": "Distributed Collaboration Technology",
+      "slug": "distributed-collaboration-technology"
+    },
+    {
+      "id": "urn:ngm:class:accessibility",
+      "label": "Accessibility",
+      "slug": "accessibility"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -416,6 +431,11 @@
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:collaboration-platform",
+      "label": "Collaboration Platform",
+      "slug": "collaboration-platform"
     },
     {
       "id": "urn:ngm:class:digital-infrastructure",
@@ -438,14 +458,114 @@
       "slug": "ai-technique"
     },
     {
+      "id": "urn:ngm:class:design-principle",
+      "label": "Design Principle",
+      "slug": "design-principle"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:human-factors",
+      "label": "Human Factors",
+      "slug": "human-factors"
+    },
+    {
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:non-functional-requirement",
+      "label": "Non-Functional Requirement",
+      "slug": "non-functional-requirement"
+    },
+    {
+      "id": "urn:ngm:class:quality-attribute",
+      "label": "Quality Attribute",
+      "slug": "quality-attribute"
+    },
+    {
+      "id": "urn:ngm:class:sc-governance-and-safety",
+      "label": "Governance and Safety",
+      "slug": "sc-governance-and-safety"
+    },
+    {
+      "id": "urn:ngm:class:design-thinking",
+      "label": "Design Thinking",
+      "slug": "design-thinking"
+    },
+    {
+      "id": "urn:ngm:class:human-robot-interaction",
+      "label": "Human Robot Interaction",
+      "slug": "human-robot-interaction"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:interaction-design",
+      "label": "Interaction Design",
+      "slug": "interaction-design"
+    },
+    {
+      "id": "urn:ngm:class:quality-assurance",
+      "label": "Quality Assurance",
+      "slug": "quality-assurance"
+    },
+    {
+      "id": "urn:ngm:class:requirements-engineering",
+      "label": "Requirements Engineering",
+      "slug": "requirements-engineering"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
+    },
+    {
+      "id": "urn:ngm:class:robotics",
+      "label": "Robotics",
+      "slug": "robotics"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:automation",
+      "label": "Automation",
+      "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -603,12 +723,20 @@
         "label": "Psychoacoustics"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:atag-2-0",
+        "label": "ATAG 2.0"
       },
       {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:en-301-549",
+        "label": "EN 301 549"
+      },
+      {
+        "id": "urn:ngm:class:pour-principles",
+        "label": "POUR Principles"
+      },
+      {
+        "id": "urn:ngm:class:section-508",
+        "label": "Section 508"
       }
     ],
     "contrastsWith": [
@@ -675,8 +803,8 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:audio-generation",
-        "label": "Audio Generation"
+        "id": "urn:ngm:class:accessibility",
+        "label": "Accessibility"
       }
     ],
     "uses": [
@@ -761,20 +889,24 @@
         "label": "Telecommunications"
       },
       {
-        "id": "urn:ngm:class:cloud-native-computing-foundation",
-        "label": "Cloud Native Computing Foundation"
+        "id": "urn:ngm:class:bs-8878",
+        "label": "BS 8878"
       },
       {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
+        "id": "urn:ngm:class:en-301-549",
+        "label": "EN 301 549"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:iso-iec-40500",
+        "label": "ISO/IEC 40500"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:section-508",
+        "label": "Section 508"
+      },
+      {
+        "id": "urn:ngm:class:w3c-wai",
+        "label": "W3C WAI"
       }
     ],
     "partOf": [
@@ -789,6 +921,26 @@
       {
         "id": "urn:ngm:class:signal-processing",
         "label": "Signal Processing"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:user-experience-design",
+        "label": "User Experience Design"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:systems-engineering",
+        "label": "Systems Engineering"
       }
     ],
     "relatedTo": [
@@ -1044,8 +1196,8 @@
       "label": "Multi-language Model"
     },
     {
-      "slug": "multilingual-models",
-      "label": "Multilingual Models"
+      "slug": "multilingual-model",
+      "label": "Multilingual Model"
     },
     {
       "slug": "multilingual-teams",
@@ -1232,6 +1384,14 @@
     {
       "slug": "ar-frame",
       "label": "AR Frame"
+    },
+    {
+      "slug": "accessibility-tools",
+      "label": "Accessibility Tools"
+    },
+    {
+      "slug": "distributed-collaboration-enablers",
+      "label": "Distributed Collaboration Enablers"
     },
     {
       "slug": "speech-and-voice",

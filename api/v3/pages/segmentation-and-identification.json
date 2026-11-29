@@ -1072,6 +1072,10 @@
   ],
   "backlinks": [
     {
+      "slug": "image-analysis",
+      "label": "Image Analysis"
+    },
+    {
       "slug": "knowhere-visitor-attention-system",
       "label": "KnoWhere Visitor Attention System"
     },

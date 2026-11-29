@@ -366,8 +366,8 @@
         "label": "Traditional Financial Infrastructure"
       },
       {
-        "id": "urn:ngm:class:checksums",
-        "label": "Checksums"
+        "id": "urn:ngm:class:checksum",
+        "label": "Checksum"
       },
       {
         "id": "urn:ngm:class:symmetric-encryption",

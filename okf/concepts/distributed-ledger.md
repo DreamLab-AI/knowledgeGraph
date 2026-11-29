@@ -22,7 +22,6 @@ hasPart:
   - urn:ngm:class:cryptographic-hash
   - urn:ngm:class:peer-to-peer-network
   - urn:ngm:class:transaction-pool
-  - urn:ngm:class:blockchain
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:merkle-tree
   - urn:ngm:class:block-structure
@@ -64,7 +63,7 @@ dependsOn:
   - urn:ngm:class:cryptographic-hash-function
   - urn:ngm:class:public-key-cryptography
   - urn:ngm:class:network-connectivity
-  - urn:ngm:class:node-operators
+  - urn:ngm:class:node-operator
   - urn:ngm:class:governance-framework
   - urn:ngm:class:network-infrastructure
   - urn:ngm:class:cryptography
@@ -105,7 +104,7 @@ supports:
   - urn:ngm:class:retail-cbdc
   - urn:ngm:class:securities-settlement
   - urn:ngm:class:supply-chain-provenance
-  - urn:ngm:class:tokenised-deposits
+  - urn:ngm:class:tokenised-deposit
   - urn:ngm:class:real-world-asset
   - urn:ngm:class:trade-finance
   - urn:ngm:class:wholesale-cbdc
@@ -141,6 +140,7 @@ relatedTo:
   - urn:ngm:class:cbdc-frameworks
   - urn:ngm:class:infra-computing-and-cloud
   - urn:ngm:class:network-infrastructure
+  - urn:ngm:class:blockchain
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

@@ -147,8 +147,8 @@
         "label": "Distance Metric"
       },
       {
-        "id": "urn:ngm:class:geometric-primitives",
-        "label": "Geometric Primitives"
+        "id": "urn:ngm:class:geometric-primitive",
+        "label": "Geometric Primitive"
       },
       {
         "id": "urn:ngm:class:depth-sensing",

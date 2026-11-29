@@ -184,6 +184,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:hardware-security",
+      "label": "Hardware Security",
+      "slug": "hardware-security"
+    },
+    {
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
@@ -209,6 +214,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:computer-hardware",
+      "label": "Computer Hardware",
+      "slug": "computer-hardware"
+    },
+    {
       "id": "urn:ngm:class:data-governance",
       "label": "Data Governance",
       "slug": "data-governance"
@@ -217,6 +227,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -234,9 +249,19 @@
       "slug": "data-management"
     },
     {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     }
   ],
   "inheritedRelations": {

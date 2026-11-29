@@ -38,10 +38,6 @@
       {
         "id": "urn:ngm:class:inverted-index",
         "label": "Inverted File Index"
-      },
-      {
-        "id": "urn:ngm:class:nearest-neighbor-search",
-        "label": "Approximate Nearest Neighbor"
       }
     ],
     "requires": [
@@ -109,8 +105,8 @@
         "label": "Euclidean Distance"
       },
       {
-        "id": "urn:ngm:class:kd-tree",
-        "label": "KD-Tree"
+        "id": "urn:ngm:class:k-d-tree",
+        "label": "k-d Tree"
       }
     ],
     "supports": [],

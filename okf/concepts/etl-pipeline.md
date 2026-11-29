@@ -14,7 +14,6 @@ is-a:
   - urn:ngm:class:data-engineering
 hasPart:
   - urn:ngm:class:data-pipeline
-  - urn:ngm:class:data-integration
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:extract-phase
   - urn:ngm:class:transform-phase
@@ -92,6 +91,7 @@ relatedTo:
   - urn:ngm:class:stream-processing
   - urn:ngm:class:data-mesh
   - urn:ngm:class:lakehouse-architecture
+  - urn:ngm:class:data-integration
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:48:39Z"}
 ---
 

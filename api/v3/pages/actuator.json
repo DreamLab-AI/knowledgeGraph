@@ -42,10 +42,6 @@
       {
         "id": "urn:ngm:class:series-elastic-actuator",
         "label": "Series Elastic Actuator"
-      },
-      {
-        "id": "urn:ngm:class:electric-linear-actuator",
-        "label": "Linear Actuator"
       }
     ],
     "requires": [
@@ -218,6 +214,10 @@
       {
         "id": "urn:ngm:class:prosthetics",
         "label": "Prosthetics"
+      },
+      {
+        "id": "urn:ngm:class:electric-linear-actuator",
+        "label": "Linear Actuator"
       }
     ]
   },

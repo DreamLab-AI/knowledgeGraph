@@ -342,6 +342,16 @@
       "slug": "governance-framework"
     },
     {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
+    },
+    {
       "id": "urn:ngm:class:economic-layer",
       "label": "Economic Layer",
       "slug": "economic-layer"

@@ -32,10 +32,6 @@
         "label": "Stablecoin"
       },
       {
-        "id": "urn:ngm:class:central-bank-digital-currency",
-        "label": "Central Bank Digital Currency"
-      },
-      {
         "id": "urn:ngm:class:token-standard",
         "label": "Token Standard"
       }
@@ -147,6 +143,10 @@
       {
         "id": "urn:ngm:class:supply-chain-finance",
         "label": "Supply Chain Finance"
+      },
+      {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
       }
     ]
   },
@@ -195,6 +195,10 @@
   "inheritedRelations": {
     "hasPart": [
       {
+        "id": "urn:ngm:class:central-bank-digital-currency",
+        "label": "Central Bank Digital Currency"
+      },
+      {
         "id": "urn:ngm:class:cryptocurrency",
         "label": "Cryptocurrency"
       },
@@ -221,10 +225,6 @@
       {
         "id": "urn:ngm:class:cryptocurrency-exchange",
         "label": "Cryptocurrency Exchange"
-      },
-      {
-        "id": "urn:ngm:class:nft-marketplace",
-        "label": "NFT Marketplace"
       }
     ],
     "requires": [

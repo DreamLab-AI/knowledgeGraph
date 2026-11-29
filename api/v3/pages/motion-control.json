@@ -409,11 +409,6 @@
       "slug": "computer-science"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -1179,6 +1174,10 @@
     {
       "slug": "manipulator-arm",
       "label": "Manipulator Arm"
+    },
+    {
+      "slug": "mechatronics",
+      "label": "Mechatronics"
     },
     {
       "slug": "position-control",

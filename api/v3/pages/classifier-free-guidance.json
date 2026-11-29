@@ -995,6 +995,10 @@
       "label": "Automatic1111"
     },
     {
+      "slug": "conditional-generation",
+      "label": "Conditional Generation"
+    },
+    {
       "slug": "conditional-image-generation",
       "label": "Conditional Image Generation"
     },

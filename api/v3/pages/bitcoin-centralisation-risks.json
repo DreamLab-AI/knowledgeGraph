@@ -373,6 +373,11 @@
       "slug": "cybersecurity"
     },
     {
+      "id": "urn:ngm:class:risk-management",
+      "label": "Risk Management",
+      "slug": "risk-management"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -524,6 +529,10 @@
         "label": "Public Key Infrastructure"
       },
       {
+        "id": "urn:ngm:class:threat-modelling",
+        "label": "Threat Modeling"
+      },
+      {
         "id": "urn:ngm:class:secure-communication",
         "label": "Secure Communication Protocols"
       }
@@ -536,6 +545,14 @@
       {
         "id": "urn:ngm:class:eu-ai-act",
         "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-23894",
+        "label": "ISO 23894"
+      },
+      {
+        "id": "urn:ngm:class:nist-ai-risk-management-framework",
+        "label": "NIST AI Risk Management Framework"
       },
       {
         "id": "urn:ngm:class:zero-trust-architecture",
@@ -650,6 +667,14 @@
         "label": "AI Safety"
       },
       {
+        "id": "urn:ngm:class:compliance-framework",
+        "label": "Compliance Framework"
+      },
+      {
+        "id": "urn:ngm:class:stakeholder-trust",
+        "label": "Stakeholder Trust"
+      },
+      {
         "id": "urn:ngm:class:data-security",
         "label": "Data Security"
       },
@@ -664,10 +689,6 @@
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -684,6 +705,14 @@
         "label": "NIST Cybersecurity Framework"
       },
       {
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
+      },
+      {
+        "id": "urn:ngm:class:iso-31000",
+        "label": "ISO 31000"
+      },
+      {
         "id": "urn:ngm:class:iso-iec",
         "label": "ISO/IEC"
       },
@@ -696,6 +725,14 @@
       {
         "id": "urn:ngm:class:ai-regulation",
         "label": "General-Purpose AI Regulation"
+      },
+      {
+        "id": "urn:ngm:class:ai-governance-and-ethics",
+        "label": "AI Governance and Ethics"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-risk-management",
+        "label": "Enterprise Risk Management"
       },
       {
         "id": "urn:ngm:class:risk-management",
@@ -1223,6 +1260,14 @@
     {
       "slug": "bitcoin-distribution",
       "label": "Bitcoin Distribution"
+    },
+    {
+      "slug": "blockchain-governance-risk",
+      "label": "Blockchain Governance Risk"
+    },
+    {
+      "slug": "concentration-risk",
+      "label": "Concentration Risk"
     }
   ],
   "reviewBinding": {

@@ -13,7 +13,6 @@ hasPart:
   - urn:ngm:class:hnsw-index
   - urn:ngm:class:locality-sensitive-hashing
   - urn:ngm:class:inverted-index
-  - urn:ngm:class:nearest-neighbor-search
 requires:
   - urn:ngm:class:embedding
   - urn:ngm:class:distance-metric
@@ -33,7 +32,7 @@ bridgesTo:
 uses:
   - urn:ngm:class:cosine-similarity
   - urn:ngm:class:euclidean-distance
-  - urn:ngm:class:kd-tree
+  - urn:ngm:class:k-d-tree
 relatedTo:
   - urn:ngm:class:faiss
   - urn:ngm:class:dimensionality-reduction

@@ -196,11 +196,6 @@
       "slug": "distributed-system"
     },
     {
-      "id": "urn:ngm:class:framework",
-      "label": "Framework",
-      "slug": "framework"
-    },
-    {
       "id": "urn:ngm:class:governance-framework",
       "label": "Governance Framework",
       "slug": "governance-framework"
@@ -331,6 +326,11 @@
       "slug": "technical-documentation"
     },
     {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
+    },
+    {
       "id": "urn:ngm:class:ai-governance-and-ethics",
       "label": "AI Governance and Ethics",
       "slug": "ai-governance-and-ethics"
@@ -401,6 +401,11 @@
       "slug": "data-management"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -429,6 +434,16 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -530,8 +545,8 @@
         "label": "Trustable Attestations"
       },
       {
-        "id": "urn:ngm:class:verifiable-presentations",
-        "label": "Verifiable Presentations"
+        "id": "urn:ngm:class:verifiable-presentation",
+        "label": "Verifiable Presentation"
       }
     ],
     "dependsOn": [

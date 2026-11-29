@@ -247,10 +247,6 @@
     "standardizedBy": [],
     "partOf": [
       {
-        "id": "urn:ngm:class:model-selection",
-        "label": "Model Selection"
-      },
-      {
         "id": "urn:ngm:class:applied-machine-learning",
         "label": "Applied Machine Learning"
       }
@@ -283,6 +279,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:model-selection",
+        "label": "Model Selection"
       }
     ]
   },

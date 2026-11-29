@@ -9,7 +9,6 @@ maturity: emerging
 quality: 0.75
 is-a:
   - urn:ngm:class:ai-agent
-  - urn:ngm:class:aiagent
 enables:
   - urn:ngm:class:task-decomposition
 uses:

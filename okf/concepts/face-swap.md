@@ -76,7 +76,7 @@ uses:
 supports:
   - urn:ngm:class:film-vfx
   - urn:ngm:class:virtual-production
-  - urn:ngm:class:personalised-avatars
+  - urn:ngm:class:personalised-avatar
   - urn:ngm:class:privacy-anonymisation
   - urn:ngm:class:forensic-reconstruction
   - urn:ngm:class:educational-reenactment

@@ -280,10 +280,6 @@
         "label": "Tactile Actuator"
       },
       {
-        "id": "urn:ngm:class:tactileactuator",
-        "label": "TactileActuator"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
@@ -302,6 +298,10 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
       }
     ],
     "supports": [

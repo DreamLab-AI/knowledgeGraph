@@ -38,7 +38,7 @@ implements:
   - urn:ngm:class:mi-ca
   - urn:ngm:class:genius-act
   - urn:ngm:class:policy
-  - urn:ngm:class:international-agreements
+  - urn:ngm:class:international-agreement
 contrastsWith:
   - urn:ngm:class:regulatory-arbitrage
   - urn:ngm:class:self-regulation

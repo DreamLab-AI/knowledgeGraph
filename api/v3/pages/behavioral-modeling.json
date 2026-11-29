@@ -40,10 +40,6 @@
         "label": "Behavioral Analytics"
       },
       {
-        "id": "urn:ngm:class:behavior-analysis",
-        "label": "Behavior Analysis"
-      },
-      {
         "id": "urn:ngm:class:anomaly-detection",
         "label": "Anomaly Detection"
       },
@@ -368,6 +364,10 @@
       {
         "id": "urn:ngm:class:meta-learning",
         "label": "Meta-Learning"
+      },
+      {
+        "id": "urn:ngm:class:behavior-analysis",
+        "label": "Behavior Analysis"
       }
     ]
   },

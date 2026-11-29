@@ -417,6 +417,11 @@
       "slug": "distributed-system"
     },
     {
+      "id": "urn:ngm:class:financial-technology",
+      "label": "Financial Technology",
+      "slug": "financial-technology"
+    },
+    {
       "id": "urn:ngm:class:multi-party-database",
       "label": "Multi-Party Database",
       "slug": "multi-party-database"
@@ -442,9 +447,19 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:digital-agreement",
       "label": "Digital Agreement",
       "slug": "digital-agreement"
+    },
+    {
+      "id": "urn:ngm:class:digital-economy",
+      "label": "Digital Economy",
+      "slug": "digital-economy"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -507,6 +522,16 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:economic-systems",
+      "label": "Economic Systems",
+      "slug": "economic-systems"
+    },
+    {
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
@@ -522,6 +547,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
@@ -532,19 +562,39 @@
       "slug": "open-standard"
     },
     {
-      "id": "urn:ngm:class:sc-standards-and-interop",
-      "label": "Standards and Interoperability",
-      "slug": "sc-standards-and-interop"
-    },
-    {
-      "id": "urn:ngm:class:technical-standard",
-      "label": "Technical Standard",
-      "slug": "technical-standard"
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
     },
     {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:technical-standard",
+      "label": "Technical Standard",
+      "slug": "technical-standard"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -575,16 +625,6 @@
       "id": "urn:ngm:class:data",
       "label": "Data",
       "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
-      "id": "urn:ngm:class:infra-data-management",
-      "label": "Data Management (Infrastructure)",
-      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -716,8 +756,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
+        "id": "urn:ngm:class:node-operator",
+        "label": "Node Operator"
       },
       {
         "id": "urn:ngm:class:public-key-cryptography",
@@ -878,8 +918,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:tokenised-deposits",
-        "label": "Tokenised Deposits"
+        "id": "urn:ngm:class:tokenised-deposit",
+        "label": "Tokenised Deposit"
       },
       {
         "id": "urn:ngm:class:wholesale-cbdc",
@@ -958,8 +998,8 @@
         "label": "Computer Science"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning System"
+        "id": "urn:ngm:class:financial-services",
+        "label": "Financial Services"
       }
     ],
     "relatedTo": [
@@ -1355,6 +1395,10 @@
     {
       "slug": "enterprise-smart-contracts",
       "label": "Enterprise Smart Contracts"
+    },
+    {
+      "slug": "financial-services-technology",
+      "label": "Financial Services Technology"
     },
     {
       "slug": "hyperledger-iroha",

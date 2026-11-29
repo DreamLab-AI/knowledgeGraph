@@ -29,7 +29,7 @@ enables:
   - urn:ngm:class:regulatory-reporting
 dependsOn:
   - urn:ngm:class:risk-assessment
-  - urn:ngm:class:internal-controls
+  - urn:ngm:class:internal-control
 contrastsWith:
   - urn:ngm:class:monitoring
   - urn:ngm:class:inspection

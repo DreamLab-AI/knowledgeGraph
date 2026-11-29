@@ -333,12 +333,12 @@
         "label": "Complex Networks"
       },
       {
-        "id": "urn:ngm:class:scale-free-networks",
-        "label": "Scale-Free Networks"
+        "id": "urn:ngm:class:scale-free-network",
+        "label": "Scale-Free Network"
       },
       {
-        "id": "urn:ngm:class:small-world-networks",
-        "label": "Small-World Networks"
+        "id": "urn:ngm:class:small-world-network",
+        "label": "Small-World Network"
       },
       {
         "id": "urn:ngm:class:community-governance",
@@ -987,6 +987,10 @@
     {
       "slug": "data-aggregation",
       "label": "Data Aggregation"
+    },
+    {
+      "slug": "graph-analysis",
+      "label": "Graph Analysis"
     },
     {
       "slug": "knowledge-graphing",

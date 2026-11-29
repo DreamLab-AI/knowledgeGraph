@@ -62,8 +62,8 @@
         "label": "Texture Coordinates"
       },
       {
-        "id": "urn:ngm:class:mathematical-functions",
-        "label": "Mathematical Functions"
+        "id": "urn:ngm:class:mathematical-function",
+        "label": "Mathematical Function"
       }
     ],
     "enables": [
@@ -78,10 +78,6 @@
       {
         "id": "urn:ngm:class:resolution-independent-graphics",
         "label": "Resolution Independent Graphics"
-      },
-      {
-        "id": "urn:ngm:class:procedural-materials",
-        "label": "Procedural Materials"
       }
     ],
     "dependsOn": [
@@ -207,11 +203,6 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -712,8 +703,8 @@
       "label": "Material System"
     },
     {
-      "slug": "mathematical-functions",
-      "label": "Mathematical Functions"
+      "slug": "mathematical-function",
+      "label": "Mathematical Function"
     },
     {
       "slug": "memory-efficient-texturing",
@@ -726,10 +717,6 @@
     {
       "slug": "pattern-generator",
       "label": "Pattern Generator"
-    },
-    {
-      "slug": "procedural-materials",
-      "label": "Procedural Materials"
     },
     {
       "slug": "resolution-independent-graphics",

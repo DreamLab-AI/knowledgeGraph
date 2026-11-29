@@ -735,21 +735,26 @@
         "label": "Parallel Computing"
       },
       {
+        "id": "urn:ngm:class:inference-optimisation",
+        "label": "Inference Optimisation"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:data-preprocessing",
-        "label": "Data Preprocessing"
       }
     ]
   },
   "wikilinks": [],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "request-scheduling",
+      "label": "Request Scheduling"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

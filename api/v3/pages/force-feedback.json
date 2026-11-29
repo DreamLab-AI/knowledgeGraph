@@ -164,8 +164,8 @@
         "label": "Piezoelectric Sensors"
       },
       {
-        "id": "urn:ngm:class:tactile-actuators",
-        "label": "Tactile Actuators"
+        "id": "urn:ngm:class:tactile-actuator",
+        "label": "Tactile Actuator"
       },
       {
         "id": "urn:ngm:class:vibration-motors",

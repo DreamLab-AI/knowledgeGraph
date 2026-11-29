@@ -80,6 +80,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:human-computer-interface",
+      "label": "Human Computer Interface",
+      "slug": "human-computer-interface"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"

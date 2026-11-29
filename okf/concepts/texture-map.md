@@ -21,7 +21,7 @@ enables:
   - urn:ngm:class:physically-based-rendering
   - urn:ngm:class:real-time-rendering
 contrastsWith:
-  - urn:ngm:class:procedural-material
+  - urn:ngm:class:procedural-texture
   - urn:ngm:class:implicit-neural-representation
 uses:
   - urn:ngm:class:rasterization

@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:network-layer",
-        "label": "Network Layer"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:operating-system",
@@ -102,6 +97,10 @@
       {
         "id": "urn:ngm:class:packet-switching",
         "label": "Packet Switching"
+      },
+      {
+        "id": "urn:ngm:class:network-layer",
+        "label": "Network Layer"
       }
     ]
   },

@@ -469,8 +469,8 @@
         "label": "Statistical Process Control"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       },
       {
         "id": "urn:ngm:class:graphical-model",
@@ -692,6 +692,10 @@
     {
       "slug": "random-variable",
       "label": "Random Variable"
+    },
+    {
+      "slug": "statistical-object",
+      "label": "Statistical Object"
     },
     {
       "slug": "variance",

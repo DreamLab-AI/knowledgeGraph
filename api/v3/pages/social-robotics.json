@@ -95,8 +95,8 @@
         "label": "Artificial Intelligence"
       },
       {
-        "id": "urn:ngm:class:social-sciences",
-        "label": "Social Sciences"
+        "id": "urn:ngm:class:social-science",
+        "label": "Social Science"
       }
     ],
     "uses": [
@@ -572,8 +572,8 @@
       "label": "Social Intelligence"
     },
     {
-      "slug": "social-sciences",
-      "label": "Social Sciences"
+      "slug": "social-science",
+      "label": "Social Science"
     },
     {
       "slug": "computer-vision",

@@ -104,8 +104,8 @@
         "label": "Cloud Computing"
       },
       {
-        "id": "urn:ngm:class:managed-services",
-        "label": "Managed Services"
+        "id": "urn:ngm:class:managed-service",
+        "label": "Managed Service"
       }
     ],
     "standardizedBy": [],

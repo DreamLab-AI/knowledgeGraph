@@ -25,7 +25,7 @@ enables:
   - urn:ngm:class:blockchain-verification
   - urn:ngm:class:capability-attestation
   - urn:ngm:class:decentralised-trust
-  - urn:ngm:class:verifiable-claims
+  - urn:ngm:class:verifiable-claim
   - urn:ngm:class:work-completion-proof
 implements:
   - urn:ngm:class:rfc-8785-canonical-json

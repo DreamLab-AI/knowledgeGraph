@@ -312,6 +312,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:legged-robot",
+      "label": "Legged Robot",
+      "slug": "legged-robot"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -726,6 +731,10 @@
         "label": "Robotics"
       },
       {
+        "id": "urn:ngm:class:mobile-robot",
+        "label": "Mobile Robot"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       }
@@ -1060,6 +1069,10 @@
     }
   ],
   "backlinks": [
+    {
+      "slug": "bipedal-robot",
+      "label": "Bipedal Robot"
+    },
     {
       "slug": "hydraulic-actuator",
       "label": "Hydraulic Actuator"

@@ -139,8 +139,8 @@
         "label": "Greenwashing"
       },
       {
-        "id": "urn:ngm:class:nationally-determined-contributions",
-        "label": "Nationally Determined Contributions"
+        "id": "urn:ngm:class:nationally-determined-contribution",
+        "label": "Nationally Determined Contribution"
       }
     ]
   },

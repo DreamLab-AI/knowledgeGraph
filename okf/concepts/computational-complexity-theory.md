@@ -17,9 +17,9 @@ hasPart:
   - urn:ngm:class:parameterised-complexity
   - urn:ngm:class:fine-grained-complexity
   - urn:ngm:class:counting-complexity
-  - urn:ngm:class:interactive-proofs
+  - urn:ngm:class:interactive-proof
   - urn:ngm:class:derandomisation
-  - urn:ngm:class:approximation-algorithms
+  - urn:ngm:class:approximation-algorithm
   - urn:ngm:class:automata-theory
   - urn:ngm:class:average-case-complexity
   - urn:ngm:class:communication-complexity
@@ -35,7 +35,7 @@ enables:
   - urn:ngm:class:quantum-computing
   - urn:ngm:class:cryptographic-hardness-assumption
   - urn:ngm:class:sat-solving
-  - urn:ngm:class:approximation-algorithms
+  - urn:ngm:class:approximation-algorithm
   - urn:ngm:class:computational-learning-theory
   - urn:ngm:class:formal-verification
   - urn:ngm:class:post-quantum-cryptography

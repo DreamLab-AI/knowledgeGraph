@@ -104,7 +104,7 @@
         "label": "Digital Asset"
       },
       {
-        "id": "urn:ngm:class:crypto-asset",
+        "id": "urn:ngm:class:cryptoasset",
         "label": "Crypto Asset"
       },
       {
@@ -228,6 +228,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:mathematical-science",

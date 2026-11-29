@@ -72,15 +72,15 @@
         "label": "Action Selection"
       },
       {
-        "id": "urn:ngm:class:meta-cognition",
-        "label": "Meta-Cognition"
+        "id": "urn:ngm:class:metacognition",
+        "label": "Metacognition"
       },
       {
         "id": "urn:ngm:class:production-rules",
         "label": "Production Rules"
       },
       {
-        "id": "urn:ngm:class:goal-directed-behaviour",
+        "id": "urn:ngm:class:goal-directed-behavior",
         "label": "Goal-Directed Behaviour"
       }
     ],
@@ -946,8 +946,8 @@
       "label": "Probabilistic Graphical Models"
     },
     {
-      "slug": "meta-cognition",
-      "label": "Meta-Cognition"
+      "slug": "metacognition",
+      "label": "Metacognition"
     },
     {
       "slug": "goal-directed-behaviour",

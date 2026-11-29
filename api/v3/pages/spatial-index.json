@@ -58,8 +58,8 @@
         "label": "Coordinate System"
       },
       {
-        "id": "urn:ngm:class:geometric-primitives",
-        "label": "Geometric Primitives"
+        "id": "urn:ngm:class:geometric-primitive",
+        "label": "Geometric Primitive"
       },
       {
         "id": "urn:ngm:class:bounding-box",
@@ -401,8 +401,8 @@
       "label": "EWG/MSF taxonomy"
     },
     {
-      "slug": "geometric-primitives",
-      "label": "Geometric Primitives"
+      "slug": "geometric-primitive",
+      "label": "Geometric Primitive"
     },
     {
       "slug": "grid-based-index",

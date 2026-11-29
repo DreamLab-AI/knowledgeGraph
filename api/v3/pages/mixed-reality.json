@@ -96,8 +96,8 @@
         "label": "Spatial Mapping"
       },
       {
-        "id": "urn:ngm:class:pass-through-video",
-        "label": "Pass-Through Video"
+        "id": "urn:ngm:class:passthrough-video",
+        "label": "Passthrough Video"
       }
     ],
     "requires": [
@@ -429,6 +429,11 @@
       "slug": "extended-reality-xr"
     },
     {
+      "id": "urn:ngm:class:human-computer-interface",
+      "label": "Human Computer Interface",
+      "slug": "human-computer-interface"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -442,6 +447,11 @@
       "id": "urn:ngm:class:immersive-technology",
       "label": "Immersive Technology",
       "slug": "immersive-technology"
+    },
+    {
+      "id": "urn:ngm:class:sc-interaction",
+      "label": "Interaction Technology",
+      "slug": "sc-interaction"
     },
     {
       "id": "urn:ngm:class:digital-technology",
@@ -917,8 +927,8 @@
       "label": "Pancake Lens"
     },
     {
-      "slug": "pass-through-video",
-      "label": "Pass-Through Video"
+      "slug": "passthrough-video",
+      "label": "Passthrough Video"
     },
     {
       "slug": "perception-layer",
@@ -1161,6 +1171,10 @@
     {
       "slug": "microsoft-mesh",
       "label": "Microsoft Mesh"
+    },
+    {
+      "slug": "perceptual-computing",
+      "label": "Perceptual Computing"
     },
     {
       "slug": "screen-sharing",

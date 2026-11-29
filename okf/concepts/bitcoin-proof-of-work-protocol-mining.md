@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:proof-of-work
   - urn:ngm:class:consensus-mechanism
-  - urn:ngm:class:cryptographic-mining
+  - urn:ngm:class:cryptocurrency-mining
   - urn:ngm:class:distributed-computing
   - urn:ngm:class:industrial-process
 hasPart:

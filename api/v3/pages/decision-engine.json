@@ -387,9 +387,19 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:decision-support",
+      "label": "Decision Support",
+      "slug": "decision-support"
+    },
+    {
       "id": "urn:ngm:class:knowledge-representation",
       "label": "Knowledge Representation",
       "slug": "knowledge-representation"
+    },
+    {
+      "id": "urn:ngm:class:ai-application",
+      "label": "AI Application",
+      "slug": "ai-application"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -413,34 +423,38 @@
         "label": "Knowledge Base"
       },
       {
+        "id": "urn:ngm:class:recommendation-engine",
+        "label": "Recommendation Engine"
+      },
+      {
         "id": "urn:ngm:class:ontology",
         "label": "Ontology"
       },
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
+        "id": "urn:ngm:class:autonomous-driving",
+        "label": "Autonomous Driving"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
-      },
-      {
-        "id": "urn:ngm:class:generative-ai",
-        "label": "Generative AI"
+        "id": "urn:ngm:class:conversational-ai",
+        "label": "Conversational AI"
       }
     ],
     "requires": [
       {
         "id": "urn:ngm:class:production-rules",
         "label": "Production Rules"
+      },
+      {
+        "id": "urn:ngm:class:data-integration",
+        "label": "Data Integration"
       },
       {
         "id": "urn:ngm:class:formal-logic",
@@ -461,6 +475,18 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:distributed-decision-making",
+        "label": "Distributed Decision Making"
+      },
+      {
+        "id": "urn:ngm:class:evidence-based-policy",
+        "label": "Evidence-Based Policy"
+      },
+      {
+        "id": "urn:ngm:class:strategic-planning",
+        "label": "Strategic Planning"
+      },
+      {
         "id": "urn:ngm:class:automated-reasoning",
         "label": "Automated Reasoning"
       },
@@ -479,18 +505,6 @@
       {
         "id": "urn:ngm:class:question-answering",
         "label": "Question Answering"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
-        "id": "urn:ngm:class:intelligent-automation",
-        "label": "Intelligent Automation"
-      },
-      {
-        "id": "urn:ngm:class:personalisation",
-        "label": "Personalisation"
       }
     ],
     "dependsOn": [
@@ -501,6 +515,14 @@
       {
         "id": "urn:ngm:class:logic-programming",
         "label": "Logic Programming"
+      },
+      {
+        "id": "urn:ngm:class:inference",
+        "label": "Machine Learning Inference"
+      },
+      {
+        "id": "urn:ngm:class:real-time-data-pipeline",
+        "label": "Real-Time Data Pipeline"
       }
     ],
     "implements": [
@@ -549,6 +571,10 @@
         "label": "Smart Contract"
       },
       {
+        "id": "urn:ngm:class:financial-risk-management",
+        "label": "Financial Risk Management"
+      },
+      {
         "id": "urn:ngm:class:database-schema",
         "label": "Database Schema"
       },
@@ -563,10 +589,6 @@
       {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
       }
     ],
     "uses": [
@@ -583,16 +605,24 @@
         "label": "Semantic Network"
       },
       {
+        "id": "urn:ngm:class:data-analytics",
+        "label": "Data Analytics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
+        "id": "urn:ngm:class:retrieval-augmented-generation",
+        "label": "Retrieval-Augmented Generation"
+      },
+      {
         "id": "urn:ngm:class:description-logic",
         "label": "Description Logic"
       },
       {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
-      },
-      {
-        "id": "urn:ngm:class:semantic-web",
-        "label": "Semantic Web"
       }
     ],
     "supports": [
@@ -603,6 +633,18 @@
       {
         "id": "urn:ngm:class:configuration-management",
         "label": "Configuration Management"
+      },
+      {
+        "id": "urn:ngm:class:bounded-rationality",
+        "label": "Bounded Rationality"
+      },
+      {
+        "id": "urn:ngm:class:decision-transparency",
+        "label": "Decision Transparency"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:knowledge-management",
@@ -625,28 +667,28 @@
         "label": "Natural Language Processing"
       },
       {
+        "id": "urn:ngm:class:decision-theory",
+        "label": "Decision Theory"
+      },
+      {
+        "id": "urn:ngm:class:clinical-decision-support",
+        "label": "Clinical Decision Support"
+      },
+      {
+        "id": "urn:ngm:class:informed-decision-making",
+        "label": "Informed decision-making"
+      },
+      {
+        "id": "urn:ngm:class:predictive-analytics",
+        "label": "Predictive Analytics"
+      },
+      {
+        "id": "urn:ngm:class:transparent-decision-making",
+        "label": "Transparent Decision Making"
+      },
+      {
         "id": "urn:ngm:class:controlled-vocabulary",
         "label": "Controlled Vocabulary"
-      },
-      {
-        "id": "urn:ngm:class:information-extraction",
-        "label": "Information Extraction"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-management",
-        "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:neural-symbolic-integration",
-        "label": "Neural-Symbolic Integration"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
-      },
-      {
-        "id": "urn:ngm:class:ai-technique",
-        "label": "AI Technique"
       }
     ]
   },
@@ -872,6 +914,10 @@
     {
       "slug": "autonomous-operation",
       "label": "Autonomous Operation"
+    },
+    {
+      "slug": "decision-intelligence",
+      "label": "Decision Intelligence"
     }
   ],
   "reviewBinding": {

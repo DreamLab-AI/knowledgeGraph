@@ -32,10 +32,6 @@
         "label": "Data Integrity"
       },
       {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
         "id": "urn:ngm:class:two-phase-commit",
         "label": "Two-Phase Commit"
       }
@@ -150,6 +146,10 @@
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ]
   },
@@ -230,6 +230,11 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -280,6 +285,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
@@ -298,6 +308,21 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -603,8 +628,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:tokenised-deposits",
-        "label": "Tokenised Deposits"
+        "id": "urn:ngm:class:tokenised-deposit",
+        "label": "Tokenised Deposit"
       }
     ],
     "standardizedBy": [

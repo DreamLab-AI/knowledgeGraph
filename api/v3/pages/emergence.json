@@ -150,8 +150,8 @@
         "label": "Information Theory"
       },
       {
-        "id": "urn:ngm:class:non-linear-dynamics",
-        "label": "Non-Linear Dynamics"
+        "id": "urn:ngm:class:nonlinear-dynamics",
+        "label": "Nonlinear Dynamics"
       },
       {
         "id": "urn:ngm:class:stochastic-process",
@@ -234,8 +234,8 @@
         "label": "Phase Diagrams"
       },
       {
-        "id": "urn:ngm:class:order-parameters",
-        "label": "Order Parameters"
+        "id": "urn:ngm:class:order-parameter",
+        "label": "Order Parameter"
       },
       {
         "id": "urn:ngm:class:power-law-distributions",
@@ -341,9 +341,19 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:complex-systems",
+      "label": "Complex Systems",
+      "slug": "complex-systems"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -354,6 +364,21 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -393,6 +418,14 @@
     ],
     "requires": [
       {
+        "id": "urn:ngm:class:dynamical-systems",
+        "label": "Dynamical Systems"
+      },
+      {
+        "id": "urn:ngm:class:network-theory",
+        "label": "Network Theory"
+      },
+      {
         "id": "urn:ngm:class:data-centre",
         "label": "Data Center"
       },
@@ -419,6 +452,14 @@
     ],
     "enables": [
       {
+        "id": "urn:ngm:class:resilience-engineering",
+        "label": "Resilience Engineering"
+      },
+      {
+        "id": "urn:ngm:class:simulation",
+        "label": "Simulation"
+      },
+      {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
       },
@@ -441,23 +482,39 @@
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
-      },
-      {
-        "id": "urn:ngm:class:technology-ecosystem",
-        "label": "Technology Ecosystem"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:distributed-system",
+        "label": "Distributed System"
+      },
+      {
+        "id": "urn:ngm:class:ecology",
+        "label": "Ecology"
+      },
+      {
+        "id": "urn:ngm:class:economics",
+        "label": "Economics"
+      },
+      {
+        "id": "urn:ngm:class:feedback-loop",
+        "label": "Feedback Loop"
+      },
       {
         "id": "urn:ngm:class:data",
         "label": "Data"
@@ -467,29 +524,49 @@
         "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
-      },
-      {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
-      {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:cybernetics",
+        "label": "Cybernetics"
       }
     ],
     "uses": [
       {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:containerisation",
+        "label": "Containerisation"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure-as-code",
+        "label": "Infrastructure as Code"
+      },
+      {
+        "id": "urn:ngm:class:observability",
+        "label": "Observability"
+      },
+      {
+        "id": "urn:ngm:class:static-analysis",
+        "label": "Static Analysis"
+      },
+      {
+        "id": "urn:ngm:class:formal-methods",
+        "label": "Formal Methods"
+      },
+      {
+        "id": "urn:ngm:class:type-theory",
+        "label": "Type Theory"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:adaptive-systems",
+        "label": "Adaptive Systems"
+      },
+      {
+        "id": "urn:ngm:class:swarm-intelligence",
+        "label": "Swarm Intelligence"
+      },
       {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
@@ -511,6 +588,26 @@
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
+      },
+      {
+        "id": "urn:ngm:class:swebok",
+        "label": "SWEBOK"
+      },
+      {
+        "id": "urn:ngm:class:acm",
+        "label": "ACM"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "relatedTo": [
@@ -822,8 +919,8 @@
       "label": "Newman 2018 Networks Second Edition"
     },
     {
-      "slug": "non-linear-dynamics",
-      "label": "Non-Linear Dynamics"
+      "slug": "nonlinear-dynamics",
+      "label": "Nonlinear Dynamics"
     },
     {
       "slug": "non-linear-interaction",
@@ -836,10 +933,6 @@
     {
       "slug": "order-parameter",
       "label": "Order Parameter"
-    },
-    {
-      "slug": "order-parameters",
-      "label": "Order Parameters"
     },
     {
       "slug": "organisational-pattern",
@@ -1048,8 +1141,16 @@
       "label": "Artificial Life"
     },
     {
+      "slug": "collective-behaviour",
+      "label": "Collective Behaviour"
+    },
+    {
       "slug": "complex-adaptive-systems",
       "label": "Complex Adaptive Systems"
+    },
+    {
+      "slug": "complex-systems-concept",
+      "label": "Complex Systems Concept"
     },
     {
       "slug": "complex-systems",
@@ -1060,12 +1161,24 @@
       "label": "Cortex Agent"
     },
     {
+      "slug": "cross-scale-phenomenon",
+      "label": "Cross-Scale Phenomenon"
+    },
+    {
       "slug": "cybernetics",
       "label": "Cybernetics"
     },
     {
       "slug": "model-training",
       "label": "Model Training"
+    },
+    {
+      "slug": "non-reductive-property",
+      "label": "Non-Reductive Property"
+    },
+    {
+      "slug": "organisational-pattern",
+      "label": "Organisational Pattern"
     },
     {
       "slug": "self-organised-criticality",

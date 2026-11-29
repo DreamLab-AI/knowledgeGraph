@@ -40,7 +40,7 @@
         "label": "SWE-bench"
       },
       {
-        "id": "urn:ngm:class:web-arena",
+        "id": "urn:ngm:class:webarena",
         "label": "WebArena"
       },
       {
@@ -447,6 +447,11 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -557,8 +562,8 @@
         "label": "Ground Truth Labels"
       },
       {
-        "id": "urn:ngm:class:held-out-test-sets",
-        "label": "Held-Out Test Sets"
+        "id": "urn:ngm:class:held-out-test-set",
+        "label": "Held-Out Test Set"
       }
     ],
     "enables": [
@@ -920,7 +925,7 @@
       "label": "SWE-bench"
     },
     {
-      "slug": "web-arena",
+      "slug": "webarena",
       "label": "WebArena"
     },
     {

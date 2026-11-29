@@ -28,7 +28,6 @@ bridgesTo:
 uses:
   - urn:ngm:class:tactile-actuator
   - urn:ngm:class:haptics
-  - urn:ngm:class:tactileactuator
 supports:
   - urn:ngm:class:virtual-reality
   - urn:ngm:class:augmented-reality

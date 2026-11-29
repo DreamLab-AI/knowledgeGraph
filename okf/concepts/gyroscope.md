@@ -10,7 +10,7 @@ quality: 0.56
 is-a:
   - urn:ngm:class:robo-perception
   - urn:ngm:class:robotics
-  - urn:ngm:class:inertial-sensor
+  - urn:ngm:class:sensor
 requires:
   - urn:ngm:class:sensor-fusion
   - urn:ngm:class:bias-compensation

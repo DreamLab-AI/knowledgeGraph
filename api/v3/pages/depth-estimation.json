@@ -636,16 +636,16 @@
         "label": "Semantic Segmentation"
       },
       {
+        "id": "urn:ngm:class:image-segmentation",
+        "label": "Image Segmentation"
+      },
+      {
         "id": "urn:ngm:class:ar-scene-graph",
         "label": "Ar Scene Graph"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:mixed-reality",
-        "label": "Mixed Reality"
       }
     ]
   },
@@ -1127,6 +1127,14 @@
     {
       "slug": "dwpose",
       "label": "DWPose"
+    },
+    {
+      "slug": "dense-prediction",
+      "label": "Dense Prediction"
+    },
+    {
+      "slug": "geometric-vision",
+      "label": "Geometric Vision"
     },
     {
       "slug": "hand-tracking",

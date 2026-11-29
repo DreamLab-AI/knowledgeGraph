@@ -21,9 +21,9 @@ hasPart:
   - urn:ngm:class:server-sent-events
   - urn:ngm:class:stdio-transport
   - urn:ngm:class:tool-schema
-  - urn:ngm:class:mcp-resources
-  - urn:ngm:class:mcp-tools
-  - urn:ngm:class:mcp-prompts
+  - urn:ngm:class:mcp-resource
+  - urn:ngm:class:mcp-tool
+  - urn:ngm:class:mcp-prompt
   - urn:ngm:class:mcp-sampling
 requires:
   - urn:ngm:class:json-data-interchange-format-rpc
@@ -57,7 +57,7 @@ implements:
   - urn:ngm:class:agentic-internet
   - urn:ngm:class:dynamic-tool-discovery
 contrastsWith:
-  - urn:ngm:class:langchain-tools
+  - urn:ngm:class:langchain-tool
   - urn:ngm:class:openai-function-calling
   - urn:ngm:class:semantic-kernel
   - urn:ngm:class:auto-gen

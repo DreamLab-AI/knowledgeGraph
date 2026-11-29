@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:cryptographic-proof",
-        "label": "Cryptographic Proof"
-      },
-      {
         "id": "urn:ngm:class:cryptographic-verification",
         "label": "Cryptographic Verification"
       }
@@ -117,6 +113,10 @@
       {
         "id": "urn:ngm:class:stark",
         "label": "STARK"
+      },
+      {
+        "id": "urn:ngm:class:cryptographic-proof",
+        "label": "Cryptographic Proof"
       }
     ]
   },

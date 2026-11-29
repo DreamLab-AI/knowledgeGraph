@@ -42,11 +42,11 @@ uses:
   - urn:ngm:class:epipolar-geometry
   - urn:ngm:class:ground-control-point
 partOf:
-  - urn:ngm:class:3-d-reconstruction
   - urn:ngm:class:reality-capture-workflow
 relatedTo:
   - urn:ngm:class:neural-radiance-field
   - urn:ngm:class:3-d-gaussian-splatting
+  - urn:ngm:class:3-d-reconstruction
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T15:20:00Z"}
 ---
 

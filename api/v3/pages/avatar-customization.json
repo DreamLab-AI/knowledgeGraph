@@ -143,6 +143,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:digital-content",
+      "label": "Digital Content",
+      "slug": "digital-content"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
@@ -190,15 +195,23 @@
         "label": "Rendering Pipeline"
       },
       {
-        "id": "urn:ngm:class:6-do-f-tracking",
-        "label": "6DoF Tracking"
+        "id": "urn:ngm:class:digital-rights",
+        "label": "Digital Rights"
       },
       {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
+        "id": "urn:ngm:class:metadata",
+        "label": "Metadata"
       }
     ],
     "requires": [
+      {
+        "id": "urn:ngm:class:content-delivery-network",
+        "label": "Content Delivery Network"
+      },
+      {
+        "id": "urn:ngm:class:storage-systems",
+        "label": "Storage"
+      },
       {
         "id": "urn:ngm:class:depth-sensing",
         "label": "Depth Sensing"
@@ -222,20 +235,20 @@
       {
         "id": "urn:ngm:class:user-research",
         "label": "User Research"
-      },
-      {
-        "id": "urn:ngm:class:computational-infrastructure",
-        "label": "Computational Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:neural-network",
-        "label": "Neural Network"
       }
     ],
     "enables": [
       {
         "id": "urn:ngm:class:immersive-entertainment",
         "label": "Immersive Entertainment"
+      },
+      {
+        "id": "urn:ngm:class:digital-content-creation",
+        "label": "Digital Content Creation"
+      },
+      {
+        "id": "urn:ngm:class:user-experience",
+        "label": "User Experience"
       },
       {
         "id": "urn:ngm:class:digital-twin",
@@ -256,14 +269,16 @@
       {
         "id": "urn:ngm:class:accessibility",
         "label": "Accessibility"
+      }
+    ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:digital-rights-management",
+        "label": "Digital Rights Management"
       },
       {
-        "id": "urn:ngm:class:adaptive-interfaces",
-        "label": "Adaptive Interfaces"
-      },
-      {
-        "id": "urn:ngm:class:human-ai-collaboration",
-        "label": "Human-AI Collaboration"
+        "id": "urn:ngm:class:encoding",
+        "label": "Encoding"
       }
     ],
     "contrastsWith": [
@@ -277,6 +292,14 @@
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
       {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
@@ -300,17 +323,21 @@
       {
         "id": "urn:ngm:class:gesture-recognition",
         "label": "Gesture Recognition"
-      },
-      {
-        "id": "urn:ngm:class:location-based-service",
-        "label": "Location Based Service"
-      },
-      {
-        "id": "urn:ngm:class:augmented-reality",
-        "label": "Augmented Reality"
       }
     ],
     "uses": [
+      {
+        "id": "urn:ngm:class:content-distribution",
+        "label": "Content Distribution"
+      },
+      {
+        "id": "urn:ngm:class:data-compression",
+        "label": "Compression"
+      },
+      {
+        "id": "urn:ngm:class:digital-asset-management",
+        "label": "Digital Asset Management"
+      },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
@@ -330,21 +357,21 @@
       {
         "id": "urn:ngm:class:hand-tracking",
         "label": "Hand Tracking"
-      },
-      {
-        "id": "urn:ngm:class:haptic-feedback",
-        "label": "Haptic Feedback"
-      },
-      {
-        "id": "urn:ngm:class:head-mounted-display",
-        "label": "Head-Mounted Display"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:e-commerce",
+        "label": "E-Commerce"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
+      },
       {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
@@ -386,16 +413,16 @@
         "label": "Immersive Experience"
       },
       {
-        "id": "urn:ngm:class:positioning-navigation-and-timing",
-        "label": "Positioning Navigation and Timing"
+        "id": "urn:ngm:class:content-moderation",
+        "label": "Content Moderation"
       },
       {
-        "id": "urn:ngm:class:affective-computing",
-        "label": "Affective Computing"
+        "id": "urn:ngm:class:intellectual-property-rights",
+        "label": "Intellectual Property"
       },
       {
-        "id": "urn:ngm:class:conversational-ai",
-        "label": "Conversational AI"
+        "id": "urn:ngm:class:nft",
+        "label": "NFT"
       }
     ]
   },
@@ -437,6 +464,10 @@
     {
       "slug": "digital-avatar",
       "label": "Digital Avatar"
+    },
+    {
+      "slug": "digital-personalization",
+      "label": "Digital Personalisation"
     },
     {
       "slug": "etsi-domain-creative-media",

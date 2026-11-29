@@ -48,7 +48,7 @@ enables:
   - urn:ngm:class:3d-asset-interchange
   - urn:ngm:class:web-3d-visualization
   - urn:ngm:class:ar-vr-experiences
-  - urn:ngm:class:collaborative-workflows
+  - urn:ngm:class:collaborative-workflow
 dependsOn:
   - urn:ngm:class:json-format
   - urn:ngm:class:binary-encoding

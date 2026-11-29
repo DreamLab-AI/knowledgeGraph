@@ -199,8 +199,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       },
       {
         "id": "urn:ngm:class:pervasive-computing",

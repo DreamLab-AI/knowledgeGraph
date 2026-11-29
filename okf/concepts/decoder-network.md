@@ -13,7 +13,7 @@ is-a:
 hasPart:
   - urn:ngm:class:upsampling
   - urn:ngm:class:transposed-convolution
-  - urn:ngm:class:skip-connection
+  - urn:ngm:class:residual-connection
   - urn:ngm:class:attention-mechanism
   - urn:ngm:class:loss-function
 requires:

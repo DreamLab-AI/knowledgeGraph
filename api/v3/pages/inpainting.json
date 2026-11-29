@@ -330,6 +330,11 @@
       "slug": "image-generation"
     },
     {
+      "id": "urn:ngm:class:image-processing",
+      "label": "Image Processing",
+      "slug": "image-processing"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -353,6 +358,11 @@
       "id": "urn:ngm:class:media-production",
       "label": "Media Production",
       "slug": "media-production"
+    },
+    {
+      "id": "urn:ngm:class:signal-processing",
+      "label": "Signal Processing",
+      "slug": "signal-processing"
     },
     {
       "id": "urn:ngm:class:sc-content-and-assets",
@@ -691,6 +701,14 @@
         "label": "NIST AI Standards"
       },
       {
+        "id": "urn:ngm:class:ieee-signal-processing-society",
+        "label": "IEEE Signal Processing Society"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-jtc1-sc29",
+        "label": "ISO/IEC JTC1 SC29"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23053",
         "label": "ISO-IEC 23053"
       },
@@ -701,14 +719,6 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
-      },
-      {
-        "id": "urn:ngm:class:open-xr",
-        "label": "OpenXR"
-      },
-      {
-        "id": "urn:ngm:class:web-xr",
-        "label": "WebXR"
       }
     ],
     "partOf": [
@@ -719,6 +729,10 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
+        "label": "Machine Learning Pipeline"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",
@@ -759,8 +773,8 @@
         "label": "Prompt Engineering"
       },
       {
-        "id": "urn:ngm:class:multimodal-ai-architecture-ai",
-        "label": "Multimodal AI"
+        "id": "urn:ngm:class:computer-vision",
+        "label": "Computer Vision"
       }
     ]
   },
@@ -1214,6 +1228,10 @@
     {
       "slug": "fooocus",
       "label": "Fooocus"
+    },
+    {
+      "slug": "image-restoration",
+      "label": "Image Restoration"
     },
     {
       "slug": "image-to-image",

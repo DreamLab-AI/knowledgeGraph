@@ -53,7 +53,7 @@ uses:
   - urn:ngm:class:access-control
   - urn:ngm:class:mutual-tls
   - urn:ngm:class:behavioural-analytics
-  - urn:ngm:class:micro-segmentation
+  - urn:ngm:class:microsegmentation
 supports:
   - urn:ngm:class:cloud-security
   - urn:ngm:class:privileged-access-management

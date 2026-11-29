@@ -58,7 +58,7 @@ implements:
   - urn:ngm:class:design-thinking
   - urn:ngm:class:human-centred-design
   - urn:ngm:class:agile-design
-  - urn:ngm:class:design-sprints
+  - urn:ngm:class:design-sprint
   - urn:ngm:class:jobs-to-be-done-framework
   - urn:ngm:class:continuous-discovery
   - urn:ngm:class:double-diamond-process

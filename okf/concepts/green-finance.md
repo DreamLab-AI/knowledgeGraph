@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:carbon-markets
   - urn:ngm:class:impact-investing
   - urn:ngm:class:blended-finance
-  - urn:ngm:class:sustainability-linked-loans
+  - urn:ngm:class:sustainability-linked-loan
 requires:
   - urn:ngm:class:esg-reporting
   - urn:ngm:class:eu-taxonomy

@@ -321,14 +321,29 @@
       "slug": "computational-imaging"
     },
     {
+      "id": "urn:ngm:class:computer-graphics",
+      "label": "Computer Graphics",
+      "slug": "computer-graphics"
+    },
+    {
       "id": "urn:ngm:class:computer-vision",
       "label": "Computer Vision",
       "slug": "computer-vision"
     },
     {
+      "id": "urn:ngm:class:display-technology",
+      "label": "Display Technology",
+      "slug": "display-technology"
+    },
+    {
       "id": "urn:ngm:class:image-processing",
       "label": "Image Processing",
       "slug": "image-processing"
+    },
+    {
+      "id": "urn:ngm:class:rendering",
+      "label": "Rendering",
+      "slug": "rendering"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -339,6 +354,11 @@
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:display-hardware",
+      "label": "Display Hardware",
+      "slug": "display-hardware"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -359,6 +379,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     }
   ],
   "inheritedRelations": {
@@ -426,8 +456,8 @@
         "label": "Signal Processing"
       },
       {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
+        "id": "urn:ngm:class:3-d-geometry",
+        "label": "3D Geometry"
       }
     ],
     "enables": [
@@ -460,8 +490,8 @@
         "label": "Scene Understanding"
       },
       {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Vehicle Navigation"
+        "id": "urn:ngm:class:3-d-animation",
+        "label": "3D Animation"
       }
     ],
     "dependsOn": [
@@ -480,6 +510,22 @@
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Networks"
+      },
+      {
+        "id": "urn:ngm:class:photonics",
+        "label": "Photonics"
+      },
+      {
+        "id": "urn:ngm:class:semiconductor-manufacturing",
+        "label": "Semiconductor Manufacturing"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System-on-Chip"
+      },
+      {
+        "id": "urn:ngm:class:gpu",
+        "label": "GPU"
       }
     ],
     "implements": [
@@ -518,6 +564,18 @@
         "label": "Traditional Film Photography"
       },
       {
+        "id": "urn:ngm:class:image-processing",
+        "label": "Image Processing"
+      },
+      {
+        "id": "urn:ngm:class:audio-technology",
+        "label": "Audio Technology"
+      },
+      {
+        "id": "urn:ngm:class:haptic-feedback",
+        "label": "Haptic Feedback"
+      },
+      {
         "id": "urn:ngm:class:point-cloud-processing",
         "label": "Point Cloud Processing"
       },
@@ -526,15 +584,15 @@
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
-      },
-      {
-        "id": "urn:ngm:class:symbolic-ai",
-        "label": "Symbolic AI"
+        "id": "urn:ngm:class:flat-panel-display",
+        "label": "Flat Panel Display"
       }
     ],
     "bridgesTo": [
+      {
+        "id": "urn:ngm:class:neural-rendering",
+        "label": "Neural Rendering"
+      },
       {
         "id": "urn:ngm:class:artificial-intelligence",
         "label": "Artificial Intelligence"
@@ -562,10 +620,6 @@
       {
         "id": "urn:ngm:class:pan-sharpening",
         "label": "Pan-sharpening"
-      },
-      {
-        "id": "urn:ngm:class:spatial-computing",
-        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -612,30 +666,42 @@
         "label": "Smartphone"
       },
       {
+        "id": "urn:ngm:class:ar-display-device",
+        "label": "Ar Display Device"
+      },
+      {
+        "id": "urn:ngm:class:human-computer-interaction",
+        "label": "Human Computer Interaction"
+      },
+      {
+        "id": "urn:ngm:class:xr-device",
+        "label": "XR Device"
+      },
+      {
+        "id": "urn:ngm:class:eye-tracking",
+        "label": "Eye Tracking"
+      },
+      {
+        "id": "urn:ngm:class:foveated-rendering",
+        "label": "Foveated Rendering"
+      },
+      {
         "id": "urn:ngm:class:ai-ethics",
         "label": "AI Ethics"
-      },
-      {
-        "id": "urn:ngm:class:explainable-ai",
-        "label": "Explainable AI"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning",
-        "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:motion-capture",
-        "label": "Motion Capture"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications",
-        "label": "Telecommunications"
       }
     ],
     "standardizedBy": [
       {
         "id": "urn:ngm:class:c2-pa",
         "label": "C2PA"
+      },
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
+        "id": "urn:ngm:class:display-industry-standards",
+        "label": "Display Industry Standards"
       },
       {
         "id": "urn:ngm:class:ieee-signal-processing-society",
@@ -652,6 +718,10 @@
       {
         "id": "urn:ngm:class:web-xr",
         "label": "WebXR"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
       }
     ],
     "partOf": [
@@ -662,6 +732,14 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-pipeline",
         "label": "Machine Learning Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing Platform"
+      },
+      {
+        "id": "urn:ngm:class:xr-device",
+        "label": "XR Device"
       }
     ],
     "relatedTo": [
@@ -678,6 +756,10 @@
         "label": "Virtual Reality"
       },
       {
+        "id": "urn:ngm:class:novel-view-synthesis",
+        "label": "Novel View Synthesis"
+      },
+      {
         "id": "urn:ngm:class:3-d-reconstruction",
         "label": "3D Reconstruction"
       },
@@ -692,10 +774,6 @@
       {
         "id": "urn:ngm:class:image-noise-reduction",
         "label": "Image Noise Reduction"
-      },
-      {
-        "id": "urn:ngm:class:image-segmentation",
-        "label": "Image Segmentation"
       }
     ]
   },
@@ -983,16 +1061,32 @@
   ],
   "backlinks": [
     {
+      "slug": "image-based-rendering",
+      "label": "Image Based Rendering"
+    },
+    {
       "slug": "immersive-display-infrastructure",
       "label": "Immersive Display Infrastructure"
+    },
+    {
+      "slug": "optical-representation",
+      "label": "Optical Representation"
     },
     {
       "slug": "optical-sensor-array",
       "label": "Optical Sensor Array"
     },
     {
+      "slug": "radiance-field",
+      "label": "Radiance Field"
+    },
+    {
       "slug": "screen-sharing",
       "label": "Screen Sharing"
+    },
+    {
+      "slug": "volumetric-display",
+      "label": "Volumetric Display"
     }
   ],
   "reviewBinding": {

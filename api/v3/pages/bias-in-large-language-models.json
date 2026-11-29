@@ -1269,6 +1269,10 @@
       "label": "Reasoning"
     },
     {
+      "slug": "representational-harm",
+      "label": "Representational Harm"
+    },
+    {
       "slug": "response-generation",
       "label": "Response Generation"
     },

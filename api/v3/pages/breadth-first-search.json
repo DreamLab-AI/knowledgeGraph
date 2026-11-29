@@ -604,6 +604,10 @@
     {
       "slug": "beam-search",
       "label": "Beam Search"
+    },
+    {
+      "slug": "uninformed-search",
+      "label": "Uninformed Search"
     }
   ],
   "reviewBinding": {

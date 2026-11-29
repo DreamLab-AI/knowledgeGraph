@@ -150,10 +150,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:autonomous-system",
-        "label": "Autonomous System"
-      },
-      {
         "id": "urn:ngm:class:state",
         "label": "State"
       },
@@ -180,6 +176,10 @@
       {
         "id": "urn:ngm:class:generative-ai",
         "label": "Generative AI"
+      },
+      {
+        "id": "urn:ngm:class:knowledge-graph-construction",
+        "label": "Knowledge Graph Construction"
       }
     ],
     "requires": [
@@ -378,6 +378,10 @@
         "label": "Autonomous Agent"
       },
       {
+        "id": "urn:ngm:class:autonomous-system",
+        "label": "Autonomous System"
+      },
+      {
         "id": "urn:ngm:class:knowledge-graph",
         "label": "Knowledge Graph"
       },
@@ -396,10 +400,6 @@
       {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
-      },
-      {
-        "id": "urn:ngm:class:neural-symbolic-integration",
-        "label": "Neural-Symbolic Integration"
       }
     ]
   },

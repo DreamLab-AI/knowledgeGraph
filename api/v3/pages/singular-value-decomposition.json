@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:feature-extraction",
-        "label": "Feature Extraction"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -75,6 +70,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning"
+      },
+      {
+        "id": "urn:ngm:class:feature-extraction",
+        "label": "Feature Extraction"
       }
     ]
   },

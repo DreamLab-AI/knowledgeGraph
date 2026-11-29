@@ -86,10 +86,6 @@
         "label": "Metadata"
       },
       {
-        "id": "urn:ngm:class:metadata-management",
-        "label": "Metadata Management"
-      },
-      {
         "id": "urn:ngm:class:schema-registry",
         "label": "Schema Registry"
       },
@@ -104,6 +100,10 @@
       {
         "id": "urn:ngm:class:data-integration",
         "label": "Data Integration"
+      },
+      {
+        "id": "urn:ngm:class:data-lake",
+        "label": "Data Lake"
       }
     ],
     "requires": [

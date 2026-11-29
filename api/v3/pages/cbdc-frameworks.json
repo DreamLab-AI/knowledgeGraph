@@ -475,14 +475,34 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:monetary-policy",
+      "label": "Monetary Policy",
+      "slug": "monetary-policy"
+    },
+    {
       "id": "urn:ngm:class:payment-infrastructure",
       "label": "Payment Infrastructure",
       "slug": "payment-infrastructure"
     },
     {
+      "id": "urn:ngm:class:payment-system",
+      "label": "Payment System",
+      "slug": "payment-system"
+    },
+    {
+      "id": "urn:ngm:class:standards",
+      "label": "Standards",
+      "slug": "standards"
+    },
+    {
       "id": "urn:ngm:class:digital-economy",
       "label": "Digital Economy",
       "slug": "digital-economy"
+    },
+    {
+      "id": "urn:ngm:class:economic-governance",
+      "label": "Economic Governance",
+      "slug": "economic-governance"
     },
     {
       "id": "urn:ngm:class:financial-infrastructure",
@@ -493,6 +513,21 @@
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:metaverse",
+      "label": "Metaverse",
+      "slug": "metaverse"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -515,19 +550,9 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:ai-research-area",
-      "label": "AI Research Area",
-      "slug": "ai-research-area"
-    },
-    {
-      "id": "urn:ngm:class:artificial-intelligence",
-      "label": "Artificial Intelligence",
-      "slug": "artificial-intelligence"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
+      "id": "urn:ngm:class:multiverse",
+      "label": "Multiverse",
+      "slug": "multiverse"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -540,9 +565,29 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:ai-research-area",
+      "label": "AI Research Area",
+      "slug": "ai-research-area"
+    },
+    {
+      "id": "urn:ngm:class:artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "slug": "artificial-intelligence"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     }
   ],
   "inheritedRelations": {
@@ -678,8 +723,8 @@
         "label": "Rule of Law"
       },
       {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
+        "id": "urn:ngm:class:economics",
+        "label": "Economics"
       }
     ],
     "implements": [
@@ -694,6 +739,10 @@
       {
         "id": "urn:ngm:class:swift-messaging",
         "label": "SWIFT Messaging"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "contrastsWith": [
@@ -804,8 +853,24 @@
         "label": "Cross-Border Settlement"
       },
       {
+        "id": "urn:ngm:class:full-employment",
+        "label": "Full Employment"
+      },
+      {
+        "id": "urn:ngm:class:monetary-policy-transmission",
+        "label": "Monetary Policy Transmission"
+      },
+      {
         "id": "urn:ngm:class:digital-commerce",
         "label": "Digital Commerce"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
+      },
+      {
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       },
       {
         "id": "urn:ngm:class:capital-markets",
@@ -814,22 +879,6 @@
       {
         "id": "urn:ngm:class:decentralised-finance",
         "label": "Decentralised Finance"
-      },
-      {
-        "id": "urn:ngm:class:financial-instruments",
-        "label": "Financial Instruments"
-      },
-      {
-        "id": "urn:ngm:class:financial-services",
-        "label": "Financial Services"
-      },
-      {
-        "id": "urn:ngm:class:fault-tolerance",
-        "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
       }
     ],
     "standardizedBy": [
@@ -874,6 +923,22 @@
       {
         "id": "urn:ngm:class:financial-services",
         "label": "Financial Services"
+      },
+      {
+        "id": "urn:ngm:class:economic-governance",
+        "label": "Economic Governance"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:multiverse",
+        "label": "Multiverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [
@@ -890,6 +955,10 @@
         "label": "Regulatory Technology"
       },
       {
+        "id": "urn:ngm:class:iso-20022",
+        "label": "ISO 20022"
+      },
+      {
         "id": "urn:ngm:class:financial-crime-detection",
         "label": "Financial Crime"
       },
@@ -904,10 +973,6 @@
       {
         "id": "urn:ngm:class:financial-instruments",
         "label": "Financial Instruments"
-      },
-      {
-        "id": "urn:ngm:class:payment-system",
-        "label": "Payment System"
       }
     ]
   },
@@ -1417,6 +1482,14 @@
     {
       "slug": "micropayment",
       "label": "Micropayment"
+    },
+    {
+      "slug": "monetary-policy-framework",
+      "label": "Monetary Policy Framework"
+    },
+    {
+      "slug": "payment-system-standard",
+      "label": "Payment System Standard"
     },
     {
       "slug": "quorum-blockchain",

@@ -10,7 +10,6 @@ quality: 0.52
 is-a:
   - urn:ngm:class:ai-governance-and-ethics
   - urn:ngm:class:technology-company
-  - urn:ngm:class:research-organisation
   - urn:ngm:class:software-vendor
   - urn:ngm:class:industry-sector
   - urn:ngm:class:commercial-enterprise

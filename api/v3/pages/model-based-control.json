@@ -184,8 +184,8 @@
         "label": "Sequential Quadratic Programming"
       },
       {
-        "id": "urn:ngm:class:interior-point-methods",
-        "label": "Interior Point Methods"
+        "id": "urn:ngm:class:interior-point-method",
+        "label": "Interior Point Method"
       },
       {
         "id": "urn:ngm:class:koopman-operator-methods",
@@ -334,11 +334,6 @@
       "id": "urn:ngm:class:dynamical-systems",
       "label": "Dynamical Systems",
       "slug": "dynamical-systems"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:motion-planning",
@@ -950,8 +945,8 @@
       "label": "Inertia Tensor"
     },
     {
-      "slug": "interior-point-methods",
-      "label": "Interior Point Methods"
+      "slug": "interior-point-method",
+      "label": "Interior Point Method"
     },
     {
       "slug": "iso-10218-robot-safety",
@@ -1138,6 +1133,10 @@
     {
       "slug": "mathematical-model",
       "label": "Mathematical Model"
+    },
+    {
+      "slug": "predictive-control",
+      "label": "Predictive Control"
     },
     {
       "slug": "robot-hardware",

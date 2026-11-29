@@ -171,6 +171,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:linked-data",
+      "label": "Linked Data",
+      "slug": "linked-data"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -284,6 +289,16 @@
         "label": "Selective Disclosure"
       }
     ],
+    "implements": [
+      {
+        "id": "urn:ngm:class:five-star-data",
+        "label": "Five-Star Data"
+      },
+      {
+        "id": "urn:ngm:class:linked-data-platform",
+        "label": "Linked Data Platform"
+      }
+    ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:data-hoarding",
@@ -300,6 +315,14 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:data-silo",
+        "label": "Data Silo"
+      },
+      {
+        "id": "urn:ngm:class:relational-database",
+        "label": "Relational Database"
       }
     ],
     "bridgesTo": [
@@ -360,6 +383,14 @@
       {
         "id": "urn:ngm:class:machine-learning-discipline-infrastructure",
         "label": "Machine Learning Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:json-data-interchange-format-ld",
+        "label": "JSON-LD"
+      },
+      {
+        "id": "urn:ngm:class:owl",
+        "label": "OWL"
       }
     ],
     "supports": [
@@ -420,6 +451,14 @@
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:rdf-schema",
+        "label": "RDF Schema"
+      },
+      {
+        "id": "urn:ngm:class:world-wide-web-consortium",
+        "label": "World Wide Web Consortium"
       }
     ],
     "relatedTo": [
@@ -635,6 +674,10 @@
     {
       "slug": "lang-chain",
       "label": "LangChain"
+    },
+    {
+      "slug": "linked-data-platform-resource",
+      "label": "Linked Data Platform Resource"
     },
     {
       "slug": "model-context-protocol",

@@ -216,8 +216,8 @@
         "label": "Lightning Network"
       },
       {
-        "id": "urn:ngm:class:autonomous-economic-agents",
-        "label": "Autonomous Economic Agents"
+        "id": "urn:ngm:class:autonomous-economic-agent",
+        "label": "Autonomous Economic Agent"
       },
       {
         "id": "urn:ngm:class:smart-contract",
@@ -701,8 +701,8 @@
       "label": "Anthropic"
     },
     {
-      "slug": "autonomous-economic-agents",
-      "label": "Autonomous Economic Agents"
+      "slug": "autonomous-economic-agent",
+      "label": "Autonomous Economic Agent"
     },
     {
       "slug": "data-management",

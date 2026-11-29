@@ -124,16 +124,16 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:utility-theory",
-        "label": "Utility Theory"
-      },
-      {
         "id": "urn:ngm:class:value-function",
         "label": "Value Function"
       },
       {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
+      },
+      {
+        "id": "urn:ngm:class:deep-learning",
+        "label": "Deep Learning"
       }
     ],
     "requires": [
@@ -404,8 +404,8 @@
         "label": "Risk Management"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       }
     ],
     "standardizedBy": [
@@ -432,10 +432,6 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:decision-theory",
-        "label": "Decision Theory"
-      },
-      {
         "id": "urn:ngm:class:measure-theory",
         "label": "Measure Theory"
       },
@@ -449,6 +445,10 @@
       }
     ],
     "relatedTo": [
+      {
+        "id": "urn:ngm:class:decision-theory",
+        "label": "Decision Theory"
+      },
       {
         "id": "urn:ngm:class:microeconomics",
         "label": "Microeconomics"
@@ -476,10 +476,6 @@
       {
         "id": "urn:ngm:class:decision-making",
         "label": "Decision Making"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
       }
     ]
   },

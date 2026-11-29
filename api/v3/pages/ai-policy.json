@@ -335,6 +335,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -405,8 +410,8 @@
         "label": "Executive Sponsorship"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:enforcement-mechanism",
+        "label": "Enforcement Mechanism"
       }
     ],
     "enables": [
@@ -443,6 +448,16 @@
         "label": "Resource Management"
       }
     ],
+    "dependsOn": [
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
+      }
+    ],
     "implements": [
       {
         "id": "urn:ngm:class:policy",
@@ -470,6 +485,14 @@
       }
     ],
     "contrastsWith": [
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
+      },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"

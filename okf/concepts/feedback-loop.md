@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:software-engineering
   - urn:ngm:class:control-mechanism
   - urn:ngm:class:circular-causality
-  - urn:ngm:class:closed-loop-system
+  - urn:ngm:class:closed-loop-control
   - urn:ngm:class:system-mechanism
   - urn:ngm:class:cybernetic-process
 hasPart:
@@ -38,7 +38,7 @@ enables:
   - urn:ngm:class:self-regulation
   - urn:ngm:class:stability
   - urn:ngm:class:adaptation
-  - urn:ngm:class:goal-directed-behaviour
+  - urn:ngm:class:goal-directed-behavior
 dependsOn:
   - urn:ngm:class:control-theory
   - urn:ngm:class:signal-processing

@@ -365,6 +365,10 @@
         "label": "Stereo Vision"
       },
       {
+        "id": "urn:ngm:class:3-d-reconstruction",
+        "label": "3D Reconstruction Pipeline"
+      },
+      {
         "id": "urn:ngm:class:avatar-system",
         "label": "Avatar System"
       },
@@ -375,10 +379,6 @@
       {
         "id": "urn:ngm:class:digital-twin",
         "label": "Digital Twin"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
       }
     ]
   },

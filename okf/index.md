@@ -2,14 +2,14 @@
 okf_version: "0.2"
 type: Index
 title: NarrativeGoldmine Knowledge Bundle
-generation: visionGraph@595cbce8742fc2e1ebae6a01c674dfdbca8b4656
+generation: visionGraph@c97cab4004aaba8f0e0243151c21a4f0aefe6c2e
 vocabulary_version: 3
-concept_count: 9276
+concept_count: 9804
 ---
 
 # NarrativeGoldmine Knowledge Bundle
 
-9276 concepts, exported from generation `visionGraph@595cbce8742fc2e1ebae6a01c674dfdbca8b4656`.
+9804 concepts, exported from generation `visionGraph@c97cab4004aaba8f0e0243151c21a4f0aefe6c2e`.
 
 - [1Hive](concepts/1-hive.md) — `urn:ngm:class:1-hive`
 - [1inch](concepts/1-inch.md) — `urn:ngm:class:1-inch`
@@ -78,6 +78,7 @@ concept_count: 9276
 - [Accessibility Audit Tool](concepts/accessibility-audit-tool.md) — `urn:ngm:class:accessibility-audit-tool`
 - [Accessibility Captioning](concepts/accessibility-captioning.md) — `urn:ngm:class:accessibility-captioning`
 - [Accessibility Standard](concepts/accessibility-standard.md) — `urn:ngm:class:accessibility-standard`
+- [Accessibility Tools](concepts/accessibility-tools.md) — `urn:ngm:class:accessibility-tools`
 - [Accessibility Tree](concepts/accessibility-tree.md) — `urn:ngm:class:accessibility-tree`
 - [Accessible Design](concepts/accessible-design.md) — `urn:ngm:class:accessible-design`
 - [Accessible Experience](concepts/accessible-experience.md) — `urn:ngm:class:accessible-experience`
@@ -169,6 +170,7 @@ concept_count: 9276
 - [Age Verification](concepts/age-verification.md) — `urn:ngm:class:age-verification`
 - [Agent](concepts/agent.md) — `urn:ngm:class:agent`
 - [Agent Action](concepts/agent-action.md) — `urn:ngm:class:agent-action`
+- [Agent Architecture](concepts/agent-architecture.md) — `urn:ngm:class:agent-architecture`
 - [Agent Artefact](concepts/agent-artefact.md) — `urn:ngm:class:agent-artefact`
 - [Agent-Based Modelling](concepts/agent-based-modelling.md) — `urn:ngm:class:agent-based-modelling`
 - [Agent Capability](concepts/agent-capability.md) — `urn:ngm:class:agent-capability`
@@ -181,6 +183,7 @@ concept_count: 9276
 - [Agent Delegation](concepts/agent-delegation.md) — `urn:ngm:class:agent-delegation`
 - [Agent Development SDKs](concepts/agent-development-sdks.md) — `urn:ngm:class:agent-development-sdks`
 - [Agent Ecosystem](concepts/agent-ecosystem.md) — `urn:ngm:class:agent-ecosystem`
+- [Agent Engineering](concepts/agent-engineering.md) — `urn:ngm:class:agent-engineering`
 - [Agent Entity](concepts/agent-entity.md) — `urn:ngm:class:agent-entity`
 - [Agent Evaluation Benchmarks](concepts/agent-evaluation-benchmarks.md) — `urn:ngm:class:agent-evaluation-benchmarks`
 - [Agent Event Stream](concepts/agent-event-stream.md) — `urn:ngm:class:agent-event-stream`
@@ -201,7 +204,9 @@ concept_count: 9276
 - [Agent Memory](concepts/agent-memory.md) — `urn:ngm:class:agent-memory`
 - [Agent Memory Layers](concepts/agent-memory-layers.md) — `urn:ngm:class:agent-memory-layers`
 - [Agent Operational Profile](concepts/agent-operational-profile.md) — `urn:ngm:class:agent-operational-profile`
+- [Agent Orchestration Framework](concepts/agent-orchestration-framework.md) — `urn:ngm:class:agent-orchestration-framework`
 - [Agent Orchestrator](concepts/agent-orchestrator.md) — `urn:ngm:class:agent-orchestrator`
+- [Agent-Oriented Computing](concepts/agent-oriented-computing.md) — `urn:ngm:class:agent-oriented-computing`
 - [Agent Output Specification](concepts/agent-output-specification.md) — `urn:ngm:class:agent-output-specification`
 - [Agent Personality](concepts/agent-personality.md) — `urn:ngm:class:agent-personality`
 - [Agent Primitives](concepts/agent-primitives.md) — `urn:ngm:class:agent-primitives`
@@ -221,6 +226,7 @@ concept_count: 9276
 - [Agentic AI](concepts/agentic-ai.md) — `urn:ngm:class:agentic-ai`
 - [Agentic AI Practitioner Training Programme](concepts/agentic-ai-practitioner-training-programme.md) — `urn:ngm:class:agentic-ai-practitioner-training-programme`
 - [Agentic Architecture](concepts/agentic-architecture.md) — `urn:ngm:class:agentic-architecture`
+- [Agentic Capability](concepts/agentic-capability.md) — `urn:ngm:class:agentic-capability`
 - [Agentic Coding](concepts/agentic-coding.md) — `urn:ngm:class:agentic-coding`
 - [Agentic Finance](concepts/agentic-finance.md) — `urn:ngm:class:agentic-finance`
 - [Agentic Harness](concepts/agentic-harness.md) — `urn:ngm:class:agentic-harness`
@@ -266,6 +272,7 @@ concept_count: 9276
 - [AI-Assisted Developer Tooling](concepts/ai-assisted-developer-tooling.md) — `urn:ngm:class:ai-assisted-developer-tooling`
 - [AI-Assisted Development Practice](concepts/ai-assisted-development-practice.md) — `urn:ngm:class:ai-assisted-development-practice`
 - [AI-Assisted Ontology Elicitation Method](concepts/ai-assisted-ontology-elicitation-method.md) — `urn:ngm:class:ai-assisted-ontology-elicitation-method`
+- [AI Audio](concepts/ai-audio.md) — `urn:ngm:class:ai-audio`
 - [AI Audit](concepts/ai-audit.md) — `urn:ngm:class:ai-audit`
 - [AI-Augmented Code Review](concepts/ai-augmented-code-review.md) — `urn:ngm:class:ai-augmented-code-review`
 - [AI-Augmented Research Tooling Suite](concepts/ai-augmented-research-tooling-suite.md) — `urn:ngm:class:ai-augmented-research-tooling-suite`
@@ -315,6 +322,7 @@ concept_count: 9276
 - [AI Development Tools](concepts/ai-development-tools.md) — `urn:ngm:class:ai-development-tools`
 - [AI Diagram Tools](concepts/ai-diagram-tools.md) — `urn:ngm:class:ai-diagram-tools`
 - [AI Documentation](concepts/ai-documentation.md) — `urn:ngm:class:ai-documentation`
+- [AI Documentation Framework](concepts/ai-documentation-framework.md) — `urn:ngm:class:ai-documentation-framework`
 - [AI Documentation Standards](concepts/ai-documentation-standards.md) — `urn:ngm:class:ai-documentation-standards`
 - [AI-Driven Efficiency](concepts/ai-driven-efficiency.md) — `urn:ngm:class:ai-driven-efficiency`
 - [AI-Driven Enterprise](concepts/ai-driven-enterprise.md) — `urn:ngm:class:ai-driven-enterprise`
@@ -329,6 +337,7 @@ concept_count: 9276
 - [AI Energy Consumption](concepts/ai-energy-consumption.md) — `urn:ngm:class:ai-energy-consumption`
 - [AI Energy Optimisation](concepts/ai-energy-optimisation.md) — `urn:ngm:class:ai-energy-optimisation`
 - [AI Energy Scarcity](concepts/ai-energy-scarcity.md) — `urn:ngm:class:ai-energy-scarcity`
+- [AI Engineering](concepts/ai-engineering.md) — `urn:ngm:class:ai-engineering`
 - [AI Ethics](concepts/ai-ethics.md) — `urn:ngm:class:ai-ethics`
 - [AI Ethics Board](concepts/ai-ethics-board.md) — `urn:ngm:class:ai-ethics-board`
 - [AI Ethics Checklist](concepts/ai-ethics-checklist.md) — `urn:ngm:class:ai-ethics-checklist`
@@ -403,6 +412,7 @@ concept_count: 9276
 - [AI Productivity Debate](concepts/ai-productivity-debate.md) — `urn:ngm:class:ai-productivity-debate`
 - [AI Productivity Gains](concepts/ai-productivity-gains.md) — `urn:ngm:class:ai-productivity-gains`
 - [AI Productivity Impact](concepts/ai-productivity-impact.md) — `urn:ngm:class:ai-productivity-impact`
+- [AI Productivity Tool](concepts/ai-productivity-tool.md) — `urn:ngm:class:ai-productivity-tool`
 - [AI Provider](concepts/ai-provider.md) — `urn:ngm:class:ai-provider`
 - [AI Public Opinion](concepts/ai-public-opinion.md) — `urn:ngm:class:ai-public-opinion`
 - [AI Regulation](concepts/ai-regulation.md) — `urn:ngm:class:ai-regulation`
@@ -427,6 +437,7 @@ concept_count: 9276
 - [AI Safety Red Lines](concepts/ai-safety-red-lines.md) — `urn:ngm:class:ai-safety-red-lines`
 - [AI Safety Research](concepts/ai-safety-research.md) — `urn:ngm:class:ai-safety-research`
 - [AI Safety Summit](concepts/ai-safety-summit.md) — `urn:ngm:class:ai-safety-summit`
+- [AI Safety Technique](concepts/ai-safety-technique.md) — `urn:ngm:class:ai-safety-technique`
 - [AI Sales Quotas](concepts/ai-sales-quotas.md) — `urn:ngm:class:ai-sales-quotas`
 - [AI Scrapers](concepts/ai-scrapers.md) — `urn:ngm:class:ai-scrapers`
 - [AI Search](concepts/ai-search.md) — `urn:ngm:class:ai-search`
@@ -507,6 +518,7 @@ concept_count: 9276
 - [AlphaFold](concepts/alphafold.md) — `urn:ngm:class:alphafold`
 - [Alpine Tundra](concepts/alpine-tundra.md) — `urn:ngm:class:alpine-tundra`
 - [ALPR Networks](concepts/alpr-networks.md) — `urn:ngm:class:alpr-networks`
+- [Alternative Dispute Resolution](concepts/alternative-dispute-resolution.md) — `urn:ngm:class:alternative-dispute-resolution`
 - [Alternative Text](concepts/alternative-text.md) — `urn:ngm:class:alternative-text`
 - [AltspaceVR](concepts/altspace-vr.md) — `urn:ngm:class:altspace-vr`
 - [AluVM](concepts/alu-vm.md) — `urn:ngm:class:alu-vm`
@@ -523,6 +535,8 @@ concept_count: 9276
 - [Analog To Digital Converter](concepts/analog-to-digital-converter.md) — `urn:ngm:class:analog-to-digital-converter`
 - [Analogue To Digital Conversion](concepts/analogue-to-digital-conversion.md) — `urn:ngm:class:analogue-to-digital-conversion`
 - [Analytics Engine](concepts/analytics-engine.md) — `urn:ngm:class:analytics-engine`
+- [Analytics Platforms](concepts/analytics-platforms.md) — `urn:ngm:class:analytics-platforms`
+- [ANCE](concepts/ance.md) — `urn:ngm:class:ance`
 - [Anchor-Based Detection](concepts/anchor-based-detection.md) — `urn:ngm:class:anchor-based-detection`
 - [Anchorage Digital](concepts/anchorage-digital.md) — `urn:ngm:class:anchorage-digital`
 - [Anemometer](concepts/anemometer.md) — `urn:ngm:class:anemometer`
@@ -554,7 +568,9 @@ concept_count: 9276
 - [Anthropic Economic Index](concepts/anthropic-economic-index.md) — `urn:ngm:class:anthropic-economic-index`
 - [Anti Aliasing](concepts/anti-aliasing.md) — `urn:ngm:class:anti-aliasing`
 - [Anti Counterfeiting](concepts/anti-counterfeiting.md) — `urn:ngm:class:anti-counterfeiting`
+- [Anti-Financial Crime Regime](concepts/anti-financial-crime-regime.md) — `urn:ngm:class:anti-financial-crime-regime`
 - [Anti-Money Laundering](concepts/anti-money-laundering.md) — `urn:ngm:class:anti-money-laundering`
+- [Anticipatory Governance](concepts/anticipatory-governance.md) — `urn:ngm:class:anticipatory-governance`
 - [Anycast Routing](concepts/anycast-routing.md) — `urn:ngm:class:anycast-routing`
 - [Apache Airflow](concepts/apache-airflow.md) — `urn:ngm:class:apache-airflow`
 - [Apache Atlas](concepts/apache-atlas.md) — `urn:ngm:class:apache-atlas`
@@ -565,6 +581,7 @@ concept_count: 9276
 - [Apache Parquet](concepts/apache-parquet.md) — `urn:ngm:class:apache-parquet`
 - [Apache Spark](concepts/apache-spark.md) — `urn:ngm:class:apache-spark`
 - [API](concepts/api.md) — `urn:ngm:class:api`
+- [API Client](concepts/api-client.md) — `urn:ngm:class:api-client`
 - [Api Contract](concepts/api-contract.md) — `urn:ngm:class:api-contract`
 - [API Design](concepts/api-design.md) — `urn:ngm:class:api-design`
 - [Api Economy](concepts/api-economy.md) — `urn:ngm:class:api-economy`
@@ -591,9 +608,12 @@ concept_count: 9276
 - [Application Binary Interface](concepts/application-binary-interface.md) — `urn:ngm:class:application-binary-interface`
 - [Application Development](concepts/application-development.md) — `urn:ngm:class:application-development`
 - [Application Layer](concepts/application-layer.md) — `urn:ngm:class:application-layer`
+- [Application Layer Protocol](concepts/application-layer-protocol.md) — `urn:ngm:class:application-layer-protocol`
 - [Application-Specific Blockchain](concepts/application-specific-blockchain.md) — `urn:ngm:class:application-specific-blockchain`
 - [Application Window Capture](concepts/application-window-capture.md) — `urn:ngm:class:application-window-capture`
+- [Applied AI Research Lab](concepts/applied-ai-research-lab.md) — `urn:ngm:class:applied-ai-research-lab`
 - [Applied AI Research Portfolio](concepts/applied-ai-research-portfolio.md) — `urn:ngm:class:applied-ai-research-portfolio`
+- [Applied Artificial Intelligence](concepts/applied-artificial-intelligence.md) — `urn:ngm:class:applied-artificial-intelligence`
 - [Applied Machine Learning](concepts/applied-machine-learning.md) — `urn:ngm:class:applied-machine-learning`
 - [Applied Mathematics](concepts/applied-mathematics.md) — `urn:ngm:class:applied-mathematics`
 - [Apprenticeship Learning](concepts/apprenticeship-learning.md) — `urn:ngm:class:apprenticeship-learning`
@@ -606,6 +626,7 @@ concept_count: 9276
 - [Ar Display Device](concepts/ar-display-device.md) — `urn:ngm:class:ar-display-device`
 - [Ar Experiences](concepts/ar-experiences.md) — `urn:ngm:class:ar-experiences`
 - [AR Frame](concepts/ar-frame.md) — `urn:ngm:class:ar-frame`
+- [AR Hardware](concepts/ar-hardware.md) — `urn:ngm:class:ar-hardware`
 - [AR Interoperability](concepts/ar-interoperability.md) — `urn:ngm:class:ar-interoperability`
 - [AR Occlusion](concepts/ar-occlusion.md) — `urn:ngm:class:ar-occlusion`
 - [Ar Overlay](concepts/ar-overlay.md) — `urn:ngm:class:ar-overlay`
@@ -641,6 +662,7 @@ concept_count: 9276
 - [ARM TrustZone](concepts/arm-trust-zone.md) — `urn:ngm:class:arm-trust-zone`
 - [ARP4754A](concepts/arp4754-a.md) — `urn:ngm:class:arp4754-a`
 - [ARPU](concepts/arpu.md) — `urn:ngm:class:arpu`
+- [Art Classification](concepts/art-classification.md) — `urn:ngm:class:art-classification`
 - [Artifact Metadata](concepts/artifact-metadata.md) — `urn:ngm:class:artifact-metadata`
 - [Artificial General Intelligence](concepts/artificial-general-intelligence.md) — `urn:ngm:class:artificial-general-intelligence`
 - [Artificial Intelligence](concepts/artificial-intelligence.md) — `urn:ngm:class:artificial-intelligence`
@@ -652,13 +674,16 @@ concept_count: 9276
 - [ASIC](concepts/asic.md) — `urn:ngm:class:asic`
 - [Assemble-to-Order](concepts/assemble-to-order.md) — `urn:ngm:class:assemble-to-order`
 - [Assembly Automation](concepts/assembly-automation.md) — `urn:ngm:class:assembly-automation`
+- [Assessment Framework](concepts/assessment-framework.md) — `urn:ngm:class:assessment-framework`
 - [Asset Archive](concepts/asset-archive.md) — `urn:ngm:class:asset-archive`
 - [Asset Creation](concepts/asset-creation.md) — `urn:ngm:class:asset-creation`
 - [Asset Database](concepts/asset-database.md) — `urn:ngm:class:asset-database`
 - [Asset Digitization](concepts/asset-digitization.md) — `urn:ngm:class:asset-digitization`
 - [Asset Format Standards](concepts/asset-format-standards.md) — `urn:ngm:class:asset-format-standards`
+- [Asset Health Management](concepts/asset-health-management.md) — `urn:ngm:class:asset-health-management`
 - [Asset Interoperability](concepts/asset-interoperability.md) — `urn:ngm:class:asset-interoperability`
 - [Asset Inventory](concepts/asset-inventory.md) — `urn:ngm:class:asset-inventory`
+- [Asset Issuance Protocol](concepts/asset-issuance-protocol.md) — `urn:ngm:class:asset-issuance-protocol`
 - [Asset Liquidity](concepts/asset-liquidity.md) — `urn:ngm:class:asset-liquidity`
 - [Asset Management](concepts/asset-management.md) — `urn:ngm:class:asset-management`
 - [Asset Management System](concepts/asset-management-system.md) — `urn:ngm:class:asset-management-system`
@@ -673,6 +698,7 @@ concept_count: 9276
 - [Asset Tracking](concepts/asset-tracking.md) — `urn:ngm:class:asset-tracking`
 - [Asset Trading](concepts/asset-trading.md) — `urn:ngm:class:asset-trading`
 - [Asset Transfer](concepts/asset-transfer.md) — `urn:ngm:class:asset-transfer`
+- [Asset Transfer Mechanism](concepts/asset-transfer-mechanism.md) — `urn:ngm:class:asset-transfer-mechanism`
 - [Assimilation](concepts/assimilation.md) — `urn:ngm:class:assimilation`
 - [Assistive Robotics](concepts/assistive-robotics.md) — `urn:ngm:class:assistive-robotics`
 - [Assistive Technology](concepts/assistive-technology.md) — `urn:ngm:class:assistive-technology`
@@ -710,6 +736,7 @@ concept_count: 9276
 - [Atomic Swap](concepts/atomic-swap.md) — `urn:ngm:class:atomic-swap`
 - [Attack Vector](concepts/attack-vector.md) — `urn:ngm:class:attack-vector`
 - [Attention Aware Interaction](concepts/attention-aware-interaction.md) — `urn:ngm:class:attention-aware-interaction`
+- [Attention Control](concepts/attention-control.md) — `urn:ngm:class:attention-control`
 - [Attention Economy](concepts/attention-economy.md) — `urn:ngm:class:attention-economy`
 - [Attention Head](concepts/attention-head.md) — `urn:ngm:class:attention-head`
 - [Attention Mask](concepts/attention-mask.md) — `urn:ngm:class:attention-mask`
@@ -730,6 +757,7 @@ concept_count: 9276
 - [Audience Segmentation](concepts/audience-segmentation.md) — `urn:ngm:class:audience-segmentation`
 - [Audio Codec](concepts/audio-codec.md) — `urn:ngm:class:audio-codec`
 - [Audio Compression](concepts/audio-compression.md) — `urn:ngm:class:audio-compression`
+- [Audio Configuration](concepts/audio-configuration.md) — `urn:ngm:class:audio-configuration`
 - [Audio Driver](concepts/audio-driver.md) — `urn:ngm:class:audio-driver`
 - [Audio Engine](concepts/audio-engine.md) — `urn:ngm:class:audio-engine`
 - [Audio Generation](concepts/audio-generation.md) — `urn:ngm:class:audio-generation`
@@ -758,6 +786,7 @@ concept_count: 9276
 - [Authenticated Encryption](concepts/authenticated-encryption.md) — `urn:ngm:class:authenticated-encryption`
 - [Authentication](concepts/authentication.md) — `urn:ngm:class:authentication`
 - [Authentication Mechanism](concepts/authentication-mechanism.md) — `urn:ngm:class:authentication-mechanism`
+- [Authentication Method](concepts/authentication-method.md) — `urn:ngm:class:authentication-method`
 - [Authentication Protocol](concepts/authentication-protocol.md) — `urn:ngm:class:authentication-protocol`
 - [Authentication Service](concepts/authentication-service.md) — `urn:ngm:class:authentication-service`
 - [Authentication Standards](concepts/authentication-standards.md) — `urn:ngm:class:authentication-standards`
@@ -771,6 +800,7 @@ concept_count: 9276
 - [AutoML](concepts/auto-ml.md) — `urn:ngm:class:auto-ml`
 - [Autoencoder](concepts/autoencoder.md) — `urn:ngm:class:autoencoder`
 - [Automata Theory](concepts/automata-theory.md) — `urn:ngm:class:automata-theory`
+- [Automated Agent](concepts/automated-agent.md) — `urn:ngm:class:automated-agent`
 - [Automated Code Review](concepts/automated-code-review.md) — `urn:ngm:class:automated-code-review`
 - [Automated Decision Making](concepts/automated-decision-making.md) — `urn:ngm:class:automated-decision-making`
 - [Automated Design](concepts/automated-design.md) — `urn:ngm:class:automated-design`
@@ -778,6 +808,7 @@ concept_count: 9276
 - [Automated Market Maker](concepts/automated-market-maker.md) — `urn:ngm:class:automated-market-maker`
 - [Automated Market Making](concepts/automated-market-making.md) — `urn:ngm:class:automated-market-making`
 - [Automated Modeling](concepts/automated-modeling.md) — `urn:ngm:class:automated-modeling`
+- [Automated Optimisation System](concepts/automated-optimisation-system.md) — `urn:ngm:class:automated-optimisation-system`
 - [Automated Planning](concepts/automated-planning.md) — `urn:ngm:class:automated-planning`
 - [Automated Podcasting](concepts/automated-podcasting.md) — `urn:ngm:class:automated-podcasting`
 - [Automated Reasoning](concepts/automated-reasoning.md) — `urn:ngm:class:automated-reasoning`
@@ -839,6 +870,7 @@ concept_count: 9276
 - [Avatar Wearable](concepts/avatar-wearable.md) — `urn:ngm:class:avatar-wearable`
 - [Avionics](concepts/avionics.md) — `urn:ngm:class:avionics`
 - [Awareness](concepts/awareness.md) — `urn:ngm:class:awareness`
+- [Awareness Mechanisms](concepts/awareness-mechanisms.md) — `urn:ngm:class:awareness-mechanisms`
 - [Axelar](concepts/axelar.md) — `urn:ngm:class:axelar`
 - [Axie Infinity](concepts/axie-infinity.md) — `urn:ngm:class:axie-infinity`
 - [Aztec](concepts/aztec.md) — `urn:ngm:class:aztec`
@@ -923,11 +955,13 @@ concept_count: 9276
 - [Beam Search](concepts/beam-search.md) — `urn:ngm:class:beam-search`
 - [Beam Search Decoding](concepts/beam-search-decoding.md) — `urn:ngm:class:beam-search-decoding`
 - [Beamforming](concepts/beamforming.md) — `urn:ngm:class:beamforming`
+- [Bearer Instrument](concepts/bearer-instrument.md) — `urn:ngm:class:bearer-instrument`
 - [Bearer Token](concepts/bearer-token.md) — `urn:ngm:class:bearer-token`
 - [Behavior Analysis](concepts/behavior-analysis.md) — `urn:ngm:class:behavior-analysis`
 - [Behavioral Learning](concepts/behavioral-learning.md) — `urn:ngm:class:behavioral-learning`
 - [Behavioral Modeling](concepts/behavioral-modeling.md) — `urn:ngm:class:behavioral-modeling`
 - [Behaviour Tree](concepts/behaviour-tree.md) — `urn:ngm:class:behaviour-tree`
+- [Behavioural AI](concepts/behavioural-ai.md) — `urn:ngm:class:behavioural-ai`
 - [Behavioural Analytics](concepts/behavioural-analytics.md) — `urn:ngm:class:behavioural-analytics`
 - [Behavioural Economics](concepts/behavioural-economics.md) — `urn:ngm:class:behavioural-economics`
 - [Behavioural Feedback Loop](concepts/behavioural-feedback-loop.md) — `urn:ngm:class:behavioural-feedback-loop`
@@ -937,6 +971,7 @@ concept_count: 9276
 - [Belief Desire Intention](concepts/belief-desire-intention.md) — `urn:ngm:class:belief-desire-intention`
 - [Belief Propagation](concepts/belief-propagation.md) — `urn:ngm:class:belief-propagation`
 - [Bellman Equation](concepts/bellman-equation.md) — `urn:ngm:class:bellman-equation`
+- [Bellman-Ford Algorithm](concepts/bellman-ford-algorithm.md) — `urn:ngm:class:bellman-ford-algorithm`
 - [Benchmark Dataset](concepts/benchmark-dataset.md) — `urn:ngm:class:benchmark-dataset`
 - [Benchmark Evaluation](concepts/benchmark-evaluation.md) — `urn:ngm:class:benchmark-evaluation`
 - [Benchmark Standard](concepts/benchmark-standard.md) — `urn:ngm:class:benchmark-standard`
@@ -952,8 +987,10 @@ concept_count: 9276
 - [Beyond Low Earth Orbit Spacecraft](concepts/beyond-low-earth-orbit-spacecraft.md) — `urn:ngm:class:beyond-low-earth-orbit-spacecraft`
 - [Beyond Low Earth Orbit Spaceflight](concepts/beyond-low-earth-orbit-spaceflight.md) — `urn:ngm:class:beyond-low-earth-orbit-spaceflight`
 - [Bfloat16](concepts/bfloat16.md) — `urn:ngm:class:bfloat16`
+- [BGE-M3](concepts/bge-m3.md) — `urn:ngm:class:bge-m3`
 - [Bi-elliptic Transfer](concepts/bi-elliptic-transfer.md) — `urn:ngm:class:bi-elliptic-transfer`
 - [Bi-Encoder](concepts/bi-encoder.md) — `urn:ngm:class:bi-encoder`
+- [Bi-Encoder Retrieval](concepts/bi-encoder-retrieval.md) — `urn:ngm:class:bi-encoder-retrieval`
 - [Bias](concepts/bias.md) — `urn:ngm:class:bias`
 - [Bias And Fairness](concepts/bias-and-fairness.md) — `urn:ngm:class:bias-and-fairness`
 - [Bias Detection Methods](concepts/bias-detection-methods.md) — `urn:ngm:class:bias-detection-methods`
@@ -972,8 +1009,10 @@ concept_count: 9276
 - [BIM Virtual Model](concepts/bim-virtual-model.md) — `urn:ngm:class:bim-virtual-model`
 - [Binance](concepts/binance.md) — `urn:ngm:class:binance`
 - [Binary Buffer](concepts/binary-buffer.md) — `urn:ngm:class:binary-buffer`
+- [Binary Classifier](concepts/binary-classifier.md) — `urn:ngm:class:binary-classifier`
 - [Binary Data Mask](concepts/binary-data-mask.md) — `urn:ngm:class:binary-data-mask`
 - [Binary Encoding](concepts/binary-encoding.md) — `urn:ngm:class:binary-encoding`
+- [Binary Instruction Format](concepts/binary-instruction-format.md) — `urn:ngm:class:binary-instruction-format`
 - [Binaural Audio](concepts/binaural-audio.md) — `urn:ngm:class:binaural-audio`
 - [Binaural Rendering](concepts/binaural-rendering.md) — `urn:ngm:class:binaural-rendering`
 - [Binding Corporate Rules](concepts/binding-corporate-rules.md) — `urn:ngm:class:binding-corporate-rules`
@@ -984,7 +1023,9 @@ concept_count: 9276
 - [Bioinformatics](concepts/bioinformatics.md) — `urn:ngm:class:bioinformatics`
 - [Biomarker Discovery](concepts/biomarker-discovery.md) — `urn:ngm:class:biomarker-discovery`
 - [Biomechanics](concepts/biomechanics.md) — `urn:ngm:class:biomechanics`
+- [Biomedical Device](concepts/biomedical-device.md) — `urn:ngm:class:biomedical-device`
 - [Biomedical Engineering](concepts/biomedical-engineering.md) — `urn:ngm:class:biomedical-engineering`
+- [Biomedical Informatics](concepts/biomedical-informatics.md) — `urn:ngm:class:biomedical-informatics`
 - [Biometric Authentication](concepts/biometric-authentication.md) — `urn:ngm:class:biometric-authentication`
 - [Biometric Binding Mechanism](concepts/biometric-binding-mechanism.md) — `urn:ngm:class:biometric-binding-mechanism`
 - [Biometric Data](concepts/biometric-data.md) — `urn:ngm:class:biometric-data`
@@ -1008,12 +1049,14 @@ concept_count: 9276
 - [BIP Process](concepts/bip-process.md) — `urn:ngm:class:bip-process`
 - [BIP-39](concepts/bip39.md) — `urn:ngm:class:bip39`
 - [Bipedal Balance](concepts/bipedal-balance.md) — `urn:ngm:class:bipedal-balance`
+- [Bipedal Robot](concepts/bipedal-robot.md) — `urn:ngm:class:bipedal-robot`
 - [Bipropellant Propulsion](concepts/bipropellant-propulsion.md) — `urn:ngm:class:bipropellant-propulsion`
 - [BIS Innovation Hub](concepts/bis-innovation-hub.md) — `urn:ngm:class:bis-innovation-hub`
 - [Bit Error Rate](concepts/bit-error-rate.md) — `urn:ngm:class:bit-error-rate`
 - [BitGo](concepts/bit-go.md) — `urn:ngm:class:bit-go`
 - [BitVM](concepts/bit-vm.md) — `urn:ngm:class:bit-vm`
 - [Bitcoin](concepts/bitcoin.md) — `urn:ngm:class:bitcoin`
+- [Bitcoin Exposure Product](concepts/bitcoin-exposure-product.md) — `urn:ngm:class:bitcoin-exposure-product`
 - [Bitcoin Proof-of-Work Protocol](concepts/bitcoin-proof-of-work-protocol.md) — `urn:ngm:class:bitcoin-proof-of-work-protocol`
 - [Bitcoin As Money](concepts/bitcoin-proof-of-work-protocol-as-money.md) — `urn:ngm:class:bitcoin-proof-of-work-protocol-as-money`
 - [Bitcoin Cash](concepts/bitcoin-proof-of-work-protocol-cash.md) — `urn:ngm:class:bitcoin-proof-of-work-protocol-cash`
@@ -1038,6 +1081,7 @@ concept_count: 9276
 - [Bitcoin Value Proposition](concepts/bitcoin-proof-of-work-protocol-value-proposition.md) — `urn:ngm:class:bitcoin-proof-of-work-protocol-value-proposition`
 - [Bitcoin Whitepaper](concepts/bitcoin-proof-of-work-protocol-whitepaper.md) — `urn:ngm:class:bitcoin-proof-of-work-protocol-whitepaper`
 - [Bitcoin Protocol](concepts/bitcoin-protocol.md) — `urn:ngm:class:bitcoin-protocol`
+- [Bitcoin Protocol Stack](concepts/bitcoin-protocol-stack.md) — `urn:ngm:class:bitcoin-protocol-stack`
 - [Bitcoin Script](concepts/bitcoin-script.md) — `urn:ngm:class:bitcoin-script`
 - [Bitcoin Transaction](concepts/bitcoin-transaction.md) — `urn:ngm:class:bitcoin-transaction`
 - [Bitfinex](concepts/bitfinex.md) — `urn:ngm:class:bitfinex`
@@ -1047,6 +1091,7 @@ concept_count: 9276
 - [Bittensor](concepts/bittensor.md) — `urn:ngm:class:bittensor`
 - [Bittorrent](concepts/bittorrent.md) — `urn:ngm:class:bittorrent`
 - [Black-Box Model](concepts/black-box-model.md) — `urn:ngm:class:black-box-model`
+- [Black-Box Optimisation](concepts/black-box-optimisation.md) — `urn:ngm:class:black-box-optimisation`
 - [Black Hole](concepts/black-hole.md) — `urn:ngm:class:black-hole`
 - [BlackRock](concepts/black-rock.md) — `urn:ngm:class:black-rock`
 - [BlackRock Bitcoin ETF](concepts/black-rock-bitcoin-etf.md) — `urn:ngm:class:black-rock-bitcoin-etf`
@@ -1060,6 +1105,7 @@ concept_count: 9276
 - [Blender 3D Creation Suite](concepts/blender-3d-creation-suite.md) — `urn:ngm:class:blender-3d-creation-suite`
 - [Bletchley Declaration](concepts/bletchley-declaration.md) — `urn:ngm:class:bletchley-declaration`
 - [BLEU Score](concepts/bleu-score.md) — `urn:ngm:class:bleu-score`
+- [Blind Image Restoration](concepts/blind-image-restoration.md) — `urn:ngm:class:blind-image-restoration`
 - [Blind Signatures](concepts/blind-signatures.md) — `urn:ngm:class:blind-signatures`
 - [BLIP-2 Captioner](concepts/blip-2-captioner.md) — `urn:ngm:class:blip-2-captioner`
 - [Blob Transaction](concepts/blob-transaction.md) — `urn:ngm:class:blob-transaction`
@@ -1098,6 +1144,7 @@ concept_count: 9276
 - [Blockchain Environmental Impact Assessment](concepts/blockchain-environmental-impact-assessment.md) — `urn:ngm:class:blockchain-environmental-impact-assessment`
 - [Blockchain Gaming](concepts/blockchain-gaming.md) — `urn:ngm:class:blockchain-gaming`
 - [Blockchain Governance](concepts/blockchain-governance.md) — `urn:ngm:class:blockchain-governance`
+- [Blockchain Governance Risk](concepts/blockchain-governance-risk.md) — `urn:ngm:class:blockchain-governance-risk`
 - [Blockchain Identity](concepts/blockchain-identity.md) — `urn:ngm:class:blockchain-identity`
 - [Blockchain Infrastructure](concepts/blockchain-infrastructure.md) — `urn:ngm:class:blockchain-infrastructure`
 - [Blockchain Interoperability](concepts/blockchain-interoperability.md) — `urn:ngm:class:blockchain-interoperability`
@@ -1108,6 +1155,7 @@ concept_count: 9276
 - [Blockchain Protocol](concepts/blockchain-protocol.md) — `urn:ngm:class:blockchain-protocol`
 - [Blockchain Provenance](concepts/blockchain-provenance.md) — `urn:ngm:class:blockchain-provenance`
 - [Blockchain Scalability](concepts/blockchain-scalability.md) — `urn:ngm:class:blockchain-scalability`
+- [Blockchain Scalability Solution](concepts/blockchain-scalability-solution.md) — `urn:ngm:class:blockchain-scalability-solution`
 - [Blockchain Security](concepts/blockchain-security.md) — `urn:ngm:class:blockchain-security`
 - [Blockchain Sustainability](concepts/blockchain-sustainability.md) — `urn:ngm:class:blockchain-sustainability`
 - [Blockchain Technology Laboratory](concepts/blockchain-technology-laboratory.md) — `urn:ngm:class:blockchain-technology-laboratory`
@@ -1151,6 +1199,7 @@ concept_count: 9276
 - [Brightness Temperature](concepts/brightness-temperature.md) — `urn:ngm:class:brightness-temperature`
 - [Broadband Connectivity](concepts/broadband-connectivity.md) — `urn:ngm:class:broadband-connectivity`
 - [Broadcast Production](concepts/broadcast-production.md) — `urn:ngm:class:broadcast-production`
+- [Broadcast Standards](concepts/broadcast-standards.md) — `urn:ngm:class:broadcast-standards`
 - [Broadcast Television](concepts/broadcast-television.md) — `urn:ngm:class:broadcast-television`
 - [Broadcasting](concepts/broadcasting.md) — `urn:ngm:class:broadcasting`
 - [Brown Dwarf](concepts/brown-dwarf.md) — `urn:ngm:class:brown-dwarf`
@@ -1172,6 +1221,7 @@ concept_count: 9276
 - [Burning Mechanism](concepts/burning-mechanism.md) — `urn:ngm:class:burning-mechanism`
 - [Business Continuity](concepts/business-continuity.md) — `urn:ngm:class:business-continuity`
 - [Business Intelligence](concepts/business-intelligence.md) — `urn:ngm:class:business-intelligence`
+- [Business Logic Code](concepts/business-logic-code.md) — `urn:ngm:class:business-logic-code`
 - [Business Logic Layer](concepts/business-logic-layer.md) — `urn:ngm:class:business-logic-layer`
 - [Business Process Automation](concepts/business-process-automation.md) — `urn:ngm:class:business-process-automation`
 - [Business Process Management](concepts/business-process-management.md) — `urn:ngm:class:business-process-management`
@@ -1233,9 +1283,11 @@ concept_count: 9276
 - [Capacity Requirements Planning](concepts/capacity-requirements-planning.md) — `urn:ngm:class:capacity-requirements-planning`
 - [Capital Adequacy](concepts/capital-adequacy.md) — `urn:ngm:class:capital-adequacy`
 - [Capital Allocation](concepts/capital-allocation.md) — `urn:ngm:class:capital-allocation`
+- [Capital Deployment](concepts/capital-deployment.md) — `urn:ngm:class:capital-deployment`
 - [Capital Efficiency](concepts/capital-efficiency.md) — `urn:ngm:class:capital-efficiency`
 - [Capital Formation](concepts/capital-formation.md) — `urn:ngm:class:capital-formation`
 - [Capital Markets](concepts/capital-markets.md) — `urn:ngm:class:capital-markets`
+- [Capital Markets Regulation](concepts/capital-markets-regulation.md) — `urn:ngm:class:capital-markets-regulation`
 - [Carbon Accounting](concepts/carbon-accounting.md) — `urn:ngm:class:carbon-accounting`
 - [Carbon Accounting Software](concepts/carbon-accounting-software.md) — `urn:ngm:class:carbon-accounting-software`
 - [Carbon-Aware Computing](concepts/carbon-aware-computing.md) — `urn:ngm:class:carbon-aware-computing`
@@ -1302,6 +1354,7 @@ concept_count: 9276
 - [Central Bank](concepts/central-bank.md) — `urn:ngm:class:central-bank`
 - [Central Bank Digital Currency](concepts/central-bank-digital-currency.md) — `urn:ngm:class:central-bank-digital-currency`
 - [Central Bank Infrastructure](concepts/central-bank-infrastructure.md) — `urn:ngm:class:central-bank-infrastructure`
+- [Central Bank Money](concepts/central-bank-money.md) — `urn:ngm:class:central-bank-money`
 - [Central Banking](concepts/central-banking.md) — `urn:ngm:class:central-banking`
 - [Central Limit Theorem](concepts/central-limit-theorem.md) — `urn:ngm:class:central-limit-theorem`
 - [Central Processing Unit](concepts/central-processing-unit.md) — `urn:ngm:class:central-processing-unit`
@@ -1314,6 +1367,7 @@ concept_count: 9276
 - [Centralised Identifier](concepts/centralised-identifier.md) — `urn:ngm:class:centralised-identifier`
 - [Centralised Identity](concepts/centralised-identity.md) — `urn:ngm:class:centralised-identity`
 - [Centralised Application](concepts/centralized-application.md) — `urn:ngm:class:centralized-application`
+- [Centralised Control Architecture](concepts/centralized-control-architecture.md) — `urn:ngm:class:centralized-control-architecture`
 - [Centralized Identity Provider](concepts/centralized-identity-provider.md) — `urn:ngm:class:centralized-identity-provider`
 - [Centralized Swarm Control](concepts/centralized-swarm-control.md) — `urn:ngm:class:centralized-swarm-control`
 - [Centre of Gravity Analysis](concepts/centre-of-gravity-analysis.md) — `urn:ngm:class:centre-of-gravity-analysis`
@@ -1326,6 +1380,7 @@ concept_count: 9276
 - [Certificate Revocation List](concepts/certificate-revocation-list.md) — `urn:ngm:class:certificate-revocation-list`
 - [Certificate Transparency](concepts/certificate-transparency.md) — `urn:ngm:class:certificate-transparency`
 - [Certification](concepts/certification.md) — `urn:ngm:class:certification`
+- [Certification Scheme](concepts/certification-scheme.md) — `urn:ngm:class:certification-scheme`
 - [CFTC](concepts/cftc.md) — `urn:ngm:class:cftc`
 - [ChaCha20-Poly1305](concepts/cha-cha20-poly1305.md) — `urn:ngm:class:cha-cha20-poly1305`
 - [Chain of Custody](concepts/chain-of-custody.md) — `urn:ngm:class:chain-of-custody`
@@ -1372,6 +1427,7 @@ concept_count: 9276
 - [Cinematic Rendering](concepts/cinematic-rendering.md) — `urn:ngm:class:cinematic-rendering`
 - [Circle](concepts/circle.md) — `urn:ngm:class:circle`
 - [Circuit Breaker](concepts/circuit-breaker.md) — `urn:ngm:class:circuit-breaker`
+- [Circular Causality](concepts/circular-causality.md) — `urn:ngm:class:circular-causality`
 - [Circular Economy](concepts/circular-economy.md) — `urn:ngm:class:circular-economy`
 - [Circular Orbit](concepts/circular-orbit.md) — `urn:ngm:class:circular-orbit`
 - [Circular Supply Chain](concepts/circular-supply-chain.md) — `urn:ngm:class:circular-supply-chain`
@@ -1382,6 +1438,8 @@ concept_count: 9276
 - [Cislunar Space Radiation Environment](concepts/cislunar-space-radiation-environment.md) — `urn:ngm:class:cislunar-space-radiation-environment`
 - [Citi Token Services](concepts/citi-token-services.md) — `urn:ngm:class:citi-token-services`
 - [Civic Participation](concepts/civic-participation.md) — `urn:ngm:class:civic-participation`
+- [Civil Liability](concepts/civil-liability.md) — `urn:ngm:class:civil-liability`
+- [Civil Liberties](concepts/civil-liberties.md) — `urn:ngm:class:civil-liberties`
 - [Civitai](concepts/civitai.md) — `urn:ngm:class:civitai`
 - [Civitai Workflow Sharing](concepts/civitai-workflow-sharing.md) — `urn:ngm:class:civitai-workflow-sharing`
 - [Clarity](concepts/clarity.md) — `urn:ngm:class:clarity`
@@ -1408,6 +1466,7 @@ concept_count: 9276
 - [Client-Side Validation](concepts/client-side-validation.md) — `urn:ngm:class:client-side-validation`
 - [Climate Action](concepts/climate-action.md) — `urn:ngm:class:climate-action`
 - [Climate Action DAO](concepts/climate-action-dao.md) — `urn:ngm:class:climate-action-dao`
+- [Climate-Aligned Finance](concepts/climate-aligned-finance.md) — `urn:ngm:class:climate-aligned-finance`
 - [Climate Change](concepts/climate-change.md) — `urn:ngm:class:climate-change`
 - [Climate Change Mitigation](concepts/climate-change-mitigation.md) — `urn:ngm:class:climate-change-mitigation`
 - [Climate Commitments](concepts/climate-commitments.md) — `urn:ngm:class:climate-commitments`
@@ -1419,6 +1478,7 @@ concept_count: 9276
 - [Climate-Related Supply Chain Risk](concepts/climate-related-supply-chain-risk.md) — `urn:ngm:class:climate-related-supply-chain-risk`
 - [Climate Risk](concepts/climate-risk.md) — `urn:ngm:class:climate-risk`
 - [Climate Risk Assessment](concepts/climate-risk-assessment.md) — `urn:ngm:class:climate-risk-assessment`
+- [Climate Risk Management](concepts/climate-risk-management.md) — `urn:ngm:class:climate-risk-management`
 - [Climate Scenario Analysis](concepts/climate-scenario-analysis.md) — `urn:ngm:class:climate-scenario-analysis`
 - [Climate Tech](concepts/climate-tech.md) — `urn:ngm:class:climate-tech`
 - [Clinical Decision Support](concepts/clinical-decision-support.md) — `urn:ngm:class:clinical-decision-support`
@@ -1438,10 +1498,12 @@ concept_count: 9276
 - [Cloud Mask](concepts/cloud-mask.md) — `urn:ngm:class:cloud-mask`
 - [Cloud Native](concepts/cloud-native.md) — `urn:ngm:class:cloud-native`
 - [Cloud-Native Applications](concepts/cloud-native-applications.md) — `urn:ngm:class:cloud-native-applications`
+- [Cloud Native Component](concepts/cloud-native-component.md) — `urn:ngm:class:cloud-native-component`
 - [Cloud Native Computing Foundation](concepts/cloud-native-computing-foundation.md) — `urn:ngm:class:cloud-native-computing-foundation`
 - [Cloud Platform](concepts/cloud-platform.md) — `urn:ngm:class:cloud-platform`
 - [Cloud Rendering](concepts/cloud-rendering.md) — `urn:ngm:class:cloud-rendering`
 - [Cloud Security](concepts/cloud-security.md) — `urn:ngm:class:cloud-security`
+- [Cloud Service Model](concepts/cloud-service-model.md) — `urn:ngm:class:cloud-service-model`
 - [Cloud Shadow Mask](concepts/cloud-shadow-mask.md) — `urn:ngm:class:cloud-shadow-mask`
 - [Cloud Storage](concepts/cloud-storage.md) — `urn:ngm:class:cloud-storage`
 - [Cloud Storage Infrastructure](concepts/cloud-storage-infrastructure.md) — `urn:ngm:class:cloud-storage-infrastructure`
@@ -1473,6 +1535,7 @@ concept_count: 9276
 - [Cognitive Feedback Interface](concepts/cognitive-feedback-interface.md) — `urn:ngm:class:cognitive-feedback-interface`
 - [Cognitive Load](concepts/cognitive-load.md) — `urn:ngm:class:cognitive-load`
 - [Cognitive Load Metric](concepts/cognitive-load-metric.md) — `urn:ngm:class:cognitive-load-metric`
+- [Cognitive Map](concepts/cognitive-map.md) — `urn:ngm:class:cognitive-map`
 - [Cognitive Modelling](concepts/cognitive-modelling.md) — `urn:ngm:class:cognitive-modelling`
 - [Cognitive Psychology](concepts/cognitive-psychology.md) — `urn:ngm:class:cognitive-psychology`
 - [Cognitive Science](concepts/cognitive-science.md) — `urn:ngm:class:cognitive-science`
@@ -1488,9 +1551,12 @@ concept_count: 9276
 - [Cold Storage](concepts/cold-storage.md) — `urn:ngm:class:cold-storage`
 - [Collaboration](concepts/collaboration.md) — `urn:ngm:class:collaboration`
 - [Collaboration Platform](concepts/collaboration-platform.md) — `urn:ngm:class:collaboration-platform`
+- [Collaboration Software](concepts/collaboration-software.md) — `urn:ngm:class:collaboration-software`
 - [Collaboration Technology](concepts/collaboration-technology.md) — `urn:ngm:class:collaboration-technology`
 - [Collaboration Tools](concepts/collaboration-tools.md) — `urn:ngm:class:collaboration-tools`
+- [Collaborative Development](concepts/collaborative-development.md) — `urn:ngm:class:collaborative-development`
 - [Collaborative Editing](concepts/collaborative-editing.md) — `urn:ngm:class:collaborative-editing`
+- [Collaborative Learning Infrastructure](concepts/collaborative-learning-infrastructure.md) — `urn:ngm:class:collaborative-learning-infrastructure`
 - [Collaborative Planning, Forecasting and Replenishment](concepts/collaborative-planning-forecasting-and-replenishment.md) — `urn:ngm:class:collaborative-planning-forecasting-and-replenishment`
 - [Collaborative Systems Modality](concepts/collaborative-systems-modality.md) — `urn:ngm:class:collaborative-systems-modality`
 - [Collaborative Design](concepts/collaborative-systems-modality-design.md) — `urn:ngm:class:collaborative-systems-modality-design`
@@ -1505,6 +1571,7 @@ concept_count: 9276
 - [Collateral Management](concepts/collateral-management.md) — `urn:ngm:class:collateral-management`
 - [Collateralised Borrowing](concepts/collateralised-borrowing.md) — `urn:ngm:class:collateralised-borrowing`
 - [Collective Action](concepts/collective-action.md) — `urn:ngm:class:collective-action`
+- [Collective Behaviour](concepts/collective-behaviour.md) — `urn:ngm:class:collective-behaviour`
 - [Collective Communication](concepts/collective-communication.md) — `urn:ngm:class:collective-communication`
 - [Collective Decision Making](concepts/collective-decision-making.md) — `urn:ngm:class:collective-decision-making`
 - [Collective Governance](concepts/collective-governance.md) — `urn:ngm:class:collective-governance`
@@ -1525,10 +1592,14 @@ concept_count: 9276
 - [Comfy-Org GitHub Organisation](concepts/comfy-org-github-organisation.md) — `urn:ngm:class:comfy-org-github-organisation`
 - [Comfy Ui](concepts/comfy-ui.md) — `urn:ngm:class:comfy-ui`
 - [Command and Data Handling](concepts/command-and-data-handling.md) — `urn:ngm:class:command-and-data-handling`
+- [Commercial AI Systems](concepts/commercial-ai-systems.md) — `urn:ngm:class:commercial-ai-systems`
 - [Commercial Bank](concepts/commercial-bank.md) — `urn:ngm:class:commercial-bank`
+- [Commercial Enterprise](concepts/commercial-enterprise.md) — `urn:ngm:class:commercial-enterprise`
 - [Commit](concepts/commit.md) — `urn:ngm:class:commit`
 - [Commit-Reveal Scheme](concepts/commit-reveal-scheme.md) — `urn:ngm:class:commit-reveal-scheme`
 - [Commitment Scheme](concepts/commitment-scheme.md) — `urn:ngm:class:commitment-scheme`
+- [Committee Governance](concepts/committee-governance.md) — `urn:ngm:class:committee-governance`
+- [Commodity](concepts/commodity.md) — `urn:ngm:class:commodity`
 - [Commodity Money](concepts/commodity-money.md) — `urn:ngm:class:commodity-money`
 - [Common Crawl](concepts/common-crawl.md) — `urn:ngm:class:common-crawl`
 - [Common Pool Resources](concepts/common-pool-resources.md) — `urn:ngm:class:common-pool-resources`
@@ -1545,17 +1616,20 @@ concept_count: 9276
 - [Communication Software](concepts/communication-software.md) — `urn:ngm:class:communication-software`
 - [Communication Theory](concepts/communication-theory.md) — `urn:ngm:class:communication-theory`
 - [Communication Tools](concepts/communication-tools.md) — `urn:ngm:class:communication-tools`
+- [Communications Engineering](concepts/communications-engineering.md) — `urn:ngm:class:communications-engineering`
 - [community](concepts/community.md) — `urn:ngm:class:community`
 - [Community Coordination](concepts/community-coordination.md) — `urn:ngm:class:community-coordination`
 - [Community Decision Making](concepts/community-decision-making.md) — `urn:ngm:class:community-decision-making`
 - [Community Detection](concepts/community-detection.md) — `urn:ngm:class:community-detection`
 - [Community Governance](concepts/community-governance.md) — `urn:ngm:class:community-governance`
 - [Community Standards](concepts/community-standards.md) — `urn:ngm:class:community-standards`
+- [Commutative Data Structure](concepts/commutative-data-structure.md) — `urn:ngm:class:commutative-data-structure`
 - [Comparative Planetology](concepts/comparative-planetology.md) — `urn:ngm:class:comparative-planetology`
 - [Compatibility Process](concepts/compatibility-process.md) — `urn:ngm:class:compatibility-process`
 - [Compatibility Standards](concepts/compatibility-standards.md) — `urn:ngm:class:compatibility-standards`
 - [Competency Based Education](concepts/competency-based-education.md) — `urn:ngm:class:competency-based-education`
 - [Competition in AI](concepts/competition-in-ai.md) — `urn:ngm:class:competition-in-ai`
+- [Competition Law](concepts/competition-law.md) — `urn:ngm:class:competition-law`
 - [Compiler](concepts/compiler.md) — `urn:ngm:class:compiler`
 - [Compiler Optimization](concepts/compiler-optimization.md) — `urn:ngm:class:compiler-optimization`
 - [Complaint Infrastructure](concepts/complaint-infrastructure.md) — `urn:ngm:class:complaint-infrastructure`
@@ -1566,6 +1640,7 @@ concept_count: 9276
 - [Complex Adaptive Systems](concepts/complex-adaptive-systems.md) — `urn:ngm:class:complex-adaptive-systems`
 - [Complex Event Processing](concepts/complex-event-processing.md) — `urn:ngm:class:complex-event-processing`
 - [Complex Systems](concepts/complex-systems.md) — `urn:ngm:class:complex-systems`
+- [Complex Systems Concept](concepts/complex-systems-concept.md) — `urn:ngm:class:complex-systems-concept`
 - [Complexity Science](concepts/complexity-science.md) — `urn:ngm:class:complexity-science`
 - [Compliance](concepts/compliance.md) — `urn:ngm:class:compliance`
 - [Compliance Audit Trail](concepts/compliance-audit-trail.md) — `urn:ngm:class:compliance-audit-trail`
@@ -1573,16 +1648,21 @@ concept_count: 9276
 - [Compliance Carbon Market](concepts/compliance-carbon-market.md) — `urn:ngm:class:compliance-carbon-market`
 - [Compliance Control](concepts/compliance-control.md) — `urn:ngm:class:compliance-control`
 - [Compliance Dashboard](concepts/compliance-dashboard.md) — `urn:ngm:class:compliance-dashboard`
+- [Compliance Documentation](concepts/compliance-documentation.md) — `urn:ngm:class:compliance-documentation`
 - [Compliance Evidence](concepts/compliance-evidence.md) — `urn:ngm:class:compliance-evidence`
 - [Compliance Framework](concepts/compliance-framework.md) — `urn:ngm:class:compliance-framework`
+- [Compliance Infrastructure](concepts/compliance-infrastructure.md) — `urn:ngm:class:compliance-infrastructure`
 - [Compliance Layer](concepts/compliance-layer.md) — `urn:ngm:class:compliance-layer`
 - [Compliance Management](concepts/compliance-management.md) — `urn:ngm:class:compliance-management`
+- [Compliance Mechanism](concepts/compliance-mechanism.md) — `urn:ngm:class:compliance-mechanism`
 - [Compliance Monitoring](concepts/compliance-monitoring.md) — `urn:ngm:class:compliance-monitoring`
+- [Compliance Programs](concepts/compliance-programs.md) — `urn:ngm:class:compliance-programs`
 - [Compliance Standards](concepts/compliance-standards.md) — `urn:ngm:class:compliance-standards`
 - [Compliance Systems](concepts/compliance-systems.md) — `urn:ngm:class:compliance-systems`
 - [Compliance Testing](concepts/compliance-testing.md) — `urn:ngm:class:compliance-testing`
 - [Compliance Verification](concepts/compliance-verification.md) — `urn:ngm:class:compliance-verification`
 - [Compliant Manipulation](concepts/compliant-manipulation.md) — `urn:ngm:class:compliant-manipulation`
+- [Compliant Mechanism](concepts/compliant-mechanism.md) — `urn:ngm:class:compliant-mechanism`
 - [Compliant Motion](concepts/compliant-motion.md) — `urn:ngm:class:compliant-motion`
 - [Component](concepts/component.md) — `urn:ngm:class:component`
 - [Component Shortage](concepts/component-shortage.md) — `urn:ngm:class:component-shortage`
@@ -1600,6 +1680,7 @@ concept_count: 9276
 - [Computational Complexity Theory](concepts/computational-complexity-theory.md) — `urn:ngm:class:computational-complexity-theory`
 - [Computational Component](concepts/computational-component.md) — `urn:ngm:class:computational-component`
 - [Computational Creativity](concepts/computational-creativity.md) — `urn:ngm:class:computational-creativity`
+- [Computational Efficiency](concepts/computational-efficiency.md) — `urn:ngm:class:computational-efficiency`
 - [Computational Geometry](concepts/computational-geometry.md) — `urn:ngm:class:computational-geometry`
 - [Computational Hardness Assumption](concepts/computational-hardness-assumption.md) — `urn:ngm:class:computational-hardness-assumption`
 - [Computational Image Relighting Technique](concepts/computational-image-relighting-technique.md) — `urn:ngm:class:computational-image-relighting-technique`
@@ -1619,6 +1700,7 @@ concept_count: 9276
 - [Compute Shader](concepts/compute-shader.md) — `urn:ngm:class:compute-shader`
 - [Computed Torque Control](concepts/computed-torque-control.md) — `urn:ngm:class:computed-torque-control`
 - [Computer Aided Design](concepts/computer-aided-design.md) — `urn:ngm:class:computer-aided-design`
+- [Computer-Aided Drug Design](concepts/computer-aided-drug-design.md) — `urn:ngm:class:computer-aided-drug-design`
 - [Computer Graphics](concepts/computer-graphics.md) — `urn:ngm:class:computer-graphics`
 - [Computer Hardware](concepts/computer-hardware.md) — `urn:ngm:class:computer-hardware`
 - [Computer Science](concepts/computer-science.md) — `urn:ngm:class:computer-science`
@@ -1626,6 +1708,7 @@ concept_count: 9276
 - [Computer Use](concepts/computer-use.md) — `urn:ngm:class:computer-use`
 - [Computer Use and Browser Agents](concepts/computer-use-and-browser-agents.md) — `urn:ngm:class:computer-use-and-browser-agents`
 - [Computer Vision](concepts/computer-vision.md) — `urn:ngm:class:computer-vision`
+- [Computer Vision Application](concepts/computer-vision-application.md) — `urn:ngm:class:computer-vision-application`
 - [Computer Vision System](concepts/computer-vision-system.md) — `urn:ngm:class:computer-vision-system`
 - [Computer Vision Task](concepts/computer-vision-task.md) — `urn:ngm:class:computer-vision-task`
 - [Computer Vision Video Analysis](concepts/computer-vision-video-analysis.md) — `urn:ngm:class:computer-vision-video-analysis`
@@ -1635,13 +1718,19 @@ concept_count: 9276
 - [Computing Platform](concepts/computing-platform.md) — `urn:ngm:class:computing-platform`
 - [Concentrated Liquidity](concepts/concentrated-liquidity.md) — `urn:ngm:class:concentrated-liquidity`
 - [Concentration Inequalities](concepts/concentration-inequalities.md) — `urn:ngm:class:concentration-inequalities`
+- [Concentration Risk](concepts/concentration-risk.md) — `urn:ngm:class:concentration-risk`
 - [Concept Art](concepts/concept-art.md) — `urn:ngm:class:concept-art`
 - [Concept Drift](concepts/concept-drift.md) — `urn:ngm:class:concept-drift`
 - [Conceptual Hierarchy](concepts/conceptual-hierarchy.md) — `urn:ngm:class:conceptual-hierarchy`
 - [Conceptual Layer](concepts/conceptual-layer.md) — `urn:ngm:class:conceptual-layer`
+- [Conceptual Model](concepts/conceptual-model.md) — `urn:ngm:class:conceptual-model`
 - [Concurrency](concepts/concurrency.md) — `urn:ngm:class:concurrency`
 - [Concurrency Control](concepts/concurrency-control.md) — `urn:ngm:class:concurrency-control`
+- [Concurrency Theory](concepts/concurrency-theory.md) — `urn:ngm:class:concurrency-theory`
+- [Concurrent Computing](concepts/concurrent-computing.md) — `urn:ngm:class:concurrent-computing`
+- [Condition-Based Maintenance](concepts/condition-based-maintenance.md) — `urn:ngm:class:condition-based-maintenance`
 - [Condition Monitoring](concepts/condition-monitoring.md) — `urn:ngm:class:condition-monitoring`
+- [Conditional Generation](concepts/conditional-generation.md) — `urn:ngm:class:conditional-generation`
 - [Conditional Image Generation](concepts/conditional-image-generation.md) — `urn:ngm:class:conditional-image-generation`
 - [Conditional Payment](concepts/conditional-payment.md) — `urn:ngm:class:conditional-payment`
 - [Conditional Random Field](concepts/conditional-random-field.md) — `urn:ngm:class:conditional-random-field`
@@ -1704,6 +1793,7 @@ concept_count: 9276
 - [Construction Digital Twin](concepts/construction-digital-twin.md) — `urn:ngm:class:construction-digital-twin`
 - [Consumer AI Adoption](concepts/consumer-ai-adoption.md) — `urn:ngm:class:consumer-ai-adoption`
 - [Consumer AI Market](concepts/consumer-ai-market.md) — `urn:ngm:class:consumer-ai-market`
+- [Consumer AI Product](concepts/consumer-ai-product.md) — `urn:ngm:class:consumer-ai-product`
 - [Consumer Price Index](concepts/consumer-price-index.md) — `urn:ngm:class:consumer-price-index`
 - [Consumer Protection](concepts/consumer-protection.md) — `urn:ngm:class:consumer-protection`
 - [Consumer Trust](concepts/consumer-trust.md) — `urn:ngm:class:consumer-trust`
@@ -1720,6 +1810,7 @@ concept_count: 9276
 - [Content Addressing](concepts/content-addressing.md) — `urn:ngm:class:content-addressing`
 - [Content Authentication](concepts/content-authentication.md) — `urn:ngm:class:content-authentication`
 - [Content Authenticity](concepts/content-authenticity.md) — `urn:ngm:class:content-authenticity`
+- [Content Automation](concepts/content-automation.md) — `urn:ngm:class:content-automation`
 - [Content-Based Filtering](concepts/content-based-filtering.md) — `urn:ngm:class:content-based-filtering`
 - [Content Creation](concepts/content-creation.md) — `urn:ngm:class:content-creation`
 - [Content Creation Pipeline](concepts/content-creation-pipeline.md) — `urn:ngm:class:content-creation-pipeline`
@@ -1760,6 +1851,8 @@ concept_count: 9276
 - [Continuous Authentication](concepts/continuous-authentication.md) — `urn:ngm:class:continuous-authentication`
 - [Continuous Batching](concepts/continuous-batching.md) — `urn:ngm:class:continuous-batching`
 - [Continuous Care Navigator](concepts/continuous-care-navigator.md) — `urn:ngm:class:continuous-care-navigator`
+- [Continuous Control Monitoring](concepts/continuous-control-monitoring.md) — `urn:ngm:class:continuous-control-monitoring`
+- [Continuous Decision-Making](concepts/continuous-decision-making.md) — `urn:ngm:class:continuous-decision-making`
 - [Continuous Delivery](concepts/continuous-delivery.md) — `urn:ngm:class:continuous-delivery`
 - [Continuous Deployment](concepts/continuous-deployment.md) — `urn:ngm:class:continuous-deployment`
 - [continuous improvement](concepts/continuous-improvement.md) — `urn:ngm:class:continuous-improvement`
@@ -1774,12 +1867,17 @@ concept_count: 9276
 - [Contract Theory](concepts/contract-theory.md) — `urn:ngm:class:contract-theory`
 - [Contractum Language](concepts/contractum-language.md) — `urn:ngm:class:contractum-language`
 - [Contrastive Learning](concepts/contrastive-learning.md) — `urn:ngm:class:contrastive-learning`
+- [Control Actions](concepts/control-actions.md) — `urn:ngm:class:control-actions`
 - [Control Algorithm](concepts/control-algorithm.md) — `urn:ngm:class:control-algorithm`
+- [Control Architecture](concepts/control-architecture.md) — `urn:ngm:class:control-architecture`
+- [Control Engineering](concepts/control-engineering.md) — `urn:ngm:class:control-engineering`
+- [Control Feedback Element](concepts/control-feedback-element.md) — `urn:ngm:class:control-feedback-element`
 - [Control Framework](concepts/control-framework.md) — `urn:ngm:class:control-framework`
 - [Control Interface](concepts/control-interface.md) — `urn:ngm:class:control-interface`
 - [Control Law](concepts/control-law.md) — `urn:ngm:class:control-law`
 - [Control Layer](concepts/control-layer.md) — `urn:ngm:class:control-layer`
 - [Control Loop](concepts/control-loop.md) — `urn:ngm:class:control-loop`
+- [Control Mechanism](concepts/control-mechanism.md) — `urn:ngm:class:control-mechanism`
 - [Control Moment Gyroscope](concepts/control-moment-gyroscope.md) — `urn:ngm:class:control-moment-gyroscope`
 - [ControlNet](concepts/control-net.md) — `urn:ngm:class:control-net`
 - [ControlNet and Similar Spatial Conditioning Systems](concepts/control-net-and-similar-spatial-conditioning-systems.md) — `urn:ngm:class:control-net-and-similar-spatial-conditioning-systems`
@@ -1793,6 +1891,8 @@ concept_count: 9276
 - [Convection Zone](concepts/convection-zone.md) — `urn:ngm:class:convection-zone`
 - [Convergence](concepts/convergence.md) — `urn:ngm:class:convergence`
 - [Conversational AI](concepts/conversational-ai.md) — `urn:ngm:class:conversational-ai`
+- [Conversational AI Applications](concepts/conversational-ai-applications.md) — `urn:ngm:class:conversational-ai-applications`
+- [Conversational AI System](concepts/conversational-ai-system.md) — `urn:ngm:class:conversational-ai-system`
 - [Conversational Commerce](concepts/conversational-commerce.md) — `urn:ngm:class:conversational-commerce`
 - [Conversion Pipeline](concepts/conversion-pipeline.md) — `urn:ngm:class:conversion-pipeline`
 - [Conversion Rate Optimisation](concepts/conversion-rate-optimisation.md) — `urn:ngm:class:conversion-rate-optimisation`
@@ -1808,12 +1908,16 @@ concept_count: 9276
 - [Coordinate Frame](concepts/coordinate-frame.md) — `urn:ngm:class:coordinate-frame`
 - [Coordinate Pole](concepts/coordinate-pole.md) — `urn:ngm:class:coordinate-pole`
 - [Coordinate Reference System](concepts/coordinate-reference-system.md) — `urn:ngm:class:coordinate-reference-system`
+- [Coordinate Robots](concepts/coordinate-robots.md) — `urn:ngm:class:coordinate-robots`
 - [Coordinate System](concepts/coordinate-system.md) — `urn:ngm:class:coordinate-system`
 - [Coordinate Transformation](concepts/coordinate-transformation.md) — `urn:ngm:class:coordinate-transformation`
 - [Coordinated Universal Time](concepts/coordinated-universal-time.md) — `urn:ngm:class:coordinated-universal-time`
 - [Coordination Layer](concepts/coordination-layer.md) — `urn:ngm:class:coordination-layer`
 - [Coordination Mechanisms](concepts/coordination-mechanisms.md) — `urn:ngm:class:coordination-mechanisms`
+- [Coordination Primitive](concepts/coordination-primitive.md) — `urn:ngm:class:coordination-primitive`
 - [Coordination Protocol](concepts/coordination-protocol.md) — `urn:ngm:class:coordination-protocol`
+- [Coordination Systems](concepts/coordination-systems.md) — `urn:ngm:class:coordination-systems`
+- [Coordination Technology](concepts/coordination-technology.md) — `urn:ngm:class:coordination-technology`
 - [Copper.co](concepts/copper-co.md) — `urn:ngm:class:copper-co`
 - [Copyright](concepts/copyright.md) — `urn:ngm:class:copyright`
 - [CorDapp](concepts/cor-dapp.md) — `urn:ngm:class:cor-dapp`
@@ -1821,6 +1925,9 @@ concept_count: 9276
 - [Core Lightning](concepts/core-lightning.md) — `urn:ngm:class:core-lightning`
 - [Coreference Resolution](concepts/coreference-resolution.md) — `urn:ngm:class:coreference-resolution`
 - [Coronal Mass Ejection](concepts/coronal-mass-ejection.md) — `urn:ngm:class:coronal-mass-ejection`
+- [Corporate Disclosure](concepts/corporate-disclosure.md) — `urn:ngm:class:corporate-disclosure`
+- [Corporate Finance](concepts/corporate-finance.md) — `urn:ngm:class:corporate-finance`
+- [Corporate Forms](concepts/corporate-forms.md) — `urn:ngm:class:corporate-forms`
 - [Corporate Governance](concepts/corporate-governance.md) — `urn:ngm:class:corporate-governance`
 - [Corporate Sustainability Due Diligence Directive](concepts/corporate-sustainability-due-diligence-directive.md) — `urn:ngm:class:corporate-sustainability-due-diligence-directive`
 - [Corporate Sustainability Reporting](concepts/corporate-sustainability-reporting.md) — `urn:ngm:class:corporate-sustainability-reporting`
@@ -1864,6 +1971,7 @@ concept_count: 9276
 - [Creative Commons](concepts/creative-commons.md) — `urn:ngm:class:creative-commons`
 - [Creative Expression](concepts/creative-expression.md) — `urn:ngm:class:creative-expression`
 - [Creative Industries](concepts/creative-industries.md) — `urn:ngm:class:creative-industries`
+- [Creative Practice](concepts/creative-practice.md) — `urn:ngm:class:creative-practice`
 - [Creative Software](concepts/creative-software.md) — `urn:ngm:class:creative-software`
 - [Creative Tools](concepts/creative-tools.md) — `urn:ngm:class:creative-tools`
 - [Creator Compensation](concepts/creator-compensation.md) — `urn:ngm:class:creator-compensation`
@@ -1889,11 +1997,14 @@ concept_count: 9276
 - [Crew Health Monitoring](concepts/crew-health-monitoring.md) — `urn:ngm:class:crew-health-monitoring`
 - [Crewed Spacecraft](concepts/crewed-spacecraft.md) — `urn:ngm:class:crewed-spacecraft`
 - [Critical Capability](concepts/critical-capability.md) — `urn:ngm:class:critical-capability`
+- [Critical Infrastructure](concepts/critical-infrastructure.md) — `urn:ngm:class:critical-infrastructure`
+- [Critical National Infrastructure](concepts/critical-national-infrastructure.md) — `urn:ngm:class:critical-national-infrastructure`
 - [Critical Tracking Event](concepts/critical-tracking-event.md) — `urn:ngm:class:critical-tracking-event`
 - [CRM](concepts/crm.md) — `urn:ngm:class:crm`
 - [CRM Integration](concepts/crm-integration.md) — `urn:ngm:class:crm-integration`
 - [Crop Monitoring](concepts/crop-monitoring.md) — `urn:ngm:class:crop-monitoring`
 - [Cross Attention](concepts/cross-attention.md) — `urn:ngm:class:cross-attention`
+- [Cross-Border AI Law](concepts/cross-border-ai-law.md) — `urn:ngm:class:cross-border-ai-law`
 - [Cross Border Authentication](concepts/cross-border-authentication.md) — `urn:ngm:class:cross-border-authentication`
 - [Cross Border Compliance](concepts/cross-border-compliance.md) — `urn:ngm:class:cross-border-compliance`
 - [Cross-Border Data Transfer](concepts/cross-border-data-transfer.md) — `urn:ngm:class:cross-border-data-transfer`
@@ -1905,6 +2016,7 @@ concept_count: 9276
 - [Cross Border Regulatory Cooperation](concepts/cross-border-regulatory-cooperation.md) — `urn:ngm:class:cross-border-regulatory-cooperation`
 - [Cross-Border Settlement](concepts/cross-border-settlement.md) — `urn:ngm:class:cross-border-settlement`
 - [Cross-Border Transfer](concepts/cross-border-transfer.md) — `urn:ngm:class:cross-border-transfer`
+- [Cross-Chain Application](concepts/cross-chain-application.md) — `urn:ngm:class:cross-chain-application`
 - [Cross Chain Asset Transfer](concepts/cross-chain-asset-transfer.md) — `urn:ngm:class:cross-chain-asset-transfer`
 - [Cross-Chain Bridge](concepts/cross-chain-bridge.md) — `urn:ngm:class:cross-chain-bridge`
 - [Cross-Chain Communication](concepts/cross-chain-communication.md) — `urn:ngm:class:cross-chain-communication`
@@ -1937,6 +2049,7 @@ concept_count: 9276
 - [Cross-Platform Identity](concepts/cross-platform-identity.md) — `urn:ngm:class:cross-platform-identity`
 - [Cross-Platform Interoperability](concepts/cross-platform-interoperability.md) — `urn:ngm:class:cross-platform-interoperability`
 - [Cross-Platform Rendering](concepts/cross-platform-rendering.md) — `urn:ngm:class:cross-platform-rendering`
+- [Cross-Scale Phenomenon](concepts/cross-scale-phenomenon.md) — `urn:ngm:class:cross-scale-phenomenon`
 - [Cross-System Querying](concepts/cross-system-querying.md) — `urn:ngm:class:cross-system-querying`
 - [Cross-Validation](concepts/cross-validation.md) — `urn:ngm:class:cross-validation`
 - [Crowd Simulation](concepts/crowd-simulation.md) — `urn:ngm:class:crowd-simulation`
@@ -1948,9 +2061,11 @@ concept_count: 9276
 - [Crypto Regulation](concepts/crypto-regulation.md) — `urn:ngm:class:crypto-regulation`
 - [Crypto Token](concepts/crypto-token.md) — `urn:ngm:class:crypto-token`
 - [Crypto Trading](concepts/crypto-trading.md) — `urn:ngm:class:crypto-trading`
+- [Cryptoasset](concepts/cryptoasset.md) — `urn:ngm:class:cryptoasset`
 - [Cryptoasset Regulation](concepts/cryptoasset-regulation.md) — `urn:ngm:class:cryptoasset-regulation`
 - [Cryptoasset Regulatory Framework](concepts/cryptoasset-regulatory-framework.md) — `urn:ngm:class:cryptoasset-regulatory-framework`
 - [Cryptocurrency](concepts/cryptocurrency.md) — `urn:ngm:class:cryptocurrency`
+- [Cryptocurrency Economics](concepts/cryptocurrency-economics.md) — `urn:ngm:class:cryptocurrency-economics`
 - [Cryptocurrency Exchange](concepts/cryptocurrency-exchange.md) — `urn:ngm:class:cryptocurrency-exchange`
 - [Cryptocurrency Mining](concepts/cryptocurrency-mining.md) — `urn:ngm:class:cryptocurrency-mining`
 - [Cryptocurrency Remuneration](concepts/cryptocurrency-remuneration.md) — `urn:ngm:class:cryptocurrency-remuneration`
@@ -1963,18 +2078,22 @@ concept_count: 9276
 - [Cryptographic Commitment](concepts/cryptographic-commitment.md) — `urn:ngm:class:cryptographic-commitment`
 - [Cryptographic Hash](concepts/cryptographic-hash.md) — `urn:ngm:class:cryptographic-hash`
 - [Cryptographic Hash Function](concepts/cryptographic-hash-function.md) — `urn:ngm:class:cryptographic-hash-function`
+- [Cryptographic Identifier](concepts/cryptographic-identifier.md) — `urn:ngm:class:cryptographic-identifier`
 - [Cryptographic Identity](concepts/cryptographic-identity.md) — `urn:ngm:class:cryptographic-identity`
 - [Cryptographic Infrastructure](concepts/cryptographic-infrastructure.md) — `urn:ngm:class:cryptographic-infrastructure`
 - [Cryptographic Key](concepts/cryptographic-key.md) — `urn:ngm:class:cryptographic-key`
+- [Cryptographic Key Container](concepts/cryptographic-key-container.md) — `urn:ngm:class:cryptographic-key-container`
 - [Cryptographic Key Management](concepts/cryptographic-key-management.md) — `urn:ngm:class:cryptographic-key-management`
 - [Cryptographic Layer](concepts/cryptographic-layer.md) — `urn:ngm:class:cryptographic-layer`
 - [Cryptographic Library](concepts/cryptographic-library.md) — `urn:ngm:class:cryptographic-library`
 - [Cryptographic Primitive](concepts/cryptographic-primitive.md) — `urn:ngm:class:cryptographic-primitive`
 - [Cryptographic Privacy Activist](concepts/cryptographic-privacy-activist.md) — `urn:ngm:class:cryptographic-privacy-activist`
 - [Cryptographic Proof](concepts/cryptographic-proof.md) — `urn:ngm:class:cryptographic-proof`
+- [Cryptographic Proof Model](concepts/cryptographic-proof-model.md) — `urn:ngm:class:cryptographic-proof-model`
 - [Cryptographic Proof System](concepts/cryptographic-proof-system.md) — `urn:ngm:class:cryptographic-proof-system`
 - [Cryptographic Protocol](concepts/cryptographic-protocol.md) — `urn:ngm:class:cryptographic-protocol`
 - [Cryptographic Security](concepts/cryptographic-security.md) — `urn:ngm:class:cryptographic-security`
+- [Cryptographic Signalling](concepts/cryptographic-signalling.md) — `urn:ngm:class:cryptographic-signalling`
 - [Cryptographic Signature](concepts/cryptographic-signature.md) — `urn:ngm:class:cryptographic-signature`
 - [Cryptographic Sortition](concepts/cryptographic-sortition.md) — `urn:ngm:class:cryptographic-sortition`
 - [Cryptographic System](concepts/cryptographic-system.md) — `urn:ngm:class:cryptographic-system`
@@ -2009,6 +2128,7 @@ concept_count: 9276
 - [Customer Experience](concepts/customer-experience.md) — `urn:ngm:class:customer-experience`
 - [Customer Experience Management](concepts/customer-experience-management.md) — `urn:ngm:class:customer-experience-management`
 - [Customer Lifetime Value](concepts/customer-lifetime-value.md) — `urn:ngm:class:customer-lifetime-value`
+- [Customer Onboarding Discipline](concepts/customer-onboarding-discipline.md) — `urn:ngm:class:customer-onboarding-discipline`
 - [Customer Order Decoupling Point](concepts/customer-order-decoupling-point.md) — `urn:ngm:class:customer-order-decoupling-point`
 - [Customer Retention](concepts/customer-retention.md) — `urn:ngm:class:customer-retention`
 - [Customer Rewards](concepts/customer-rewards.md) — `urn:ngm:class:customer-rewards`
@@ -2026,10 +2146,13 @@ concept_count: 9276
 - [Cut Mix](concepts/cut-mix.md) — `urn:ngm:class:cut-mix`
 - [CVPR](concepts/cvpr.md) — `urn:ngm:class:cvpr`
 - [Cvss](concepts/cvss.md) — `urn:ngm:class:cvss`
+- [Cyber Operations](concepts/cyber-operations.md) — `urn:ngm:class:cyber-operations`
+- [Cyber-Physical Control](concepts/cyber-physical-control.md) — `urn:ngm:class:cyber-physical-control`
 - [Cyber Physical Systems](concepts/cyber-physical-systems.md) — `urn:ngm:class:cyber-physical-systems`
 - [Cyber Resilience](concepts/cyber-resilience.md) — `urn:ngm:class:cyber-resilience`
 - [Cyber Security and Cryptography](concepts/cyber-security-and-cryptography.md) — `urn:ngm:class:cyber-security-and-cryptography`
 - [Cyber Security and Military](concepts/cyber-security-and-military.md) — `urn:ngm:class:cyber-security-and-military`
+- [Cybernetic Process](concepts/cybernetic-process.md) — `urn:ngm:class:cybernetic-process`
 - [Cybernetics](concepts/cybernetics.md) — `urn:ngm:class:cybernetics`
 - [Cybersecurity](concepts/cybersecurity.md) — `urn:ngm:class:cybersecurity`
 - [Cybersecurity Framework](concepts/cybersecurity-framework.md) — `urn:ngm:class:cybersecurity-framework`
@@ -2049,6 +2172,7 @@ concept_count: 9276
 - [DAO Analytics](concepts/dao-analytics.md) — `urn:ngm:class:dao-analytics`
 - [DAO Governance](concepts/dao-governance.md) — `urn:ngm:class:dao-governance`
 - [DAO Governance for Telecollaboration](concepts/dao-governance-for-telecollaboration.md) — `urn:ngm:class:dao-governance-for-telecollaboration`
+- [DAO Governance Mechanism](concepts/dao-governance-mechanism.md) — `urn:ngm:class:dao-governance-mechanism`
 - [DAO Legal Structures](concepts/dao-legal-structures.md) — `urn:ngm:class:dao-legal-structures`
 - [DAO Tooling](concepts/dao-tooling.md) — `urn:ngm:class:dao-tooling`
 - [Dao Treasury](concepts/dao-treasury.md) — `urn:ngm:class:dao-treasury`
@@ -2057,6 +2181,7 @@ concept_count: 9276
 - [Data](concepts/data.md) — `urn:ngm:class:data`
 - [Data Access Interface](concepts/data-access-interface.md) — `urn:ngm:class:data-access-interface`
 - [Data Acquisition](concepts/data-acquisition.md) — `urn:ngm:class:data-acquisition`
+- [Data Acquisition Pipeline](concepts/data-acquisition-pipeline.md) — `urn:ngm:class:data-acquisition-pipeline`
 - [Data Aggregation](concepts/data-aggregation.md) — `urn:ngm:class:data-aggregation`
 - [Data Analysis](concepts/data-analysis.md) — `urn:ngm:class:data-analysis`
 - [Data Analysis Service](concepts/data-analysis-service.md) — `urn:ngm:class:data-analysis-service`
@@ -2091,9 +2216,11 @@ concept_count: 9276
 - [Data Discovery](concepts/data-discovery.md) — `urn:ngm:class:data-discovery`
 - [Data Distribution Service](concepts/data-distribution-service.md) — `urn:ngm:class:data-distribution-service`
 - [Data Drift](concepts/data-drift.md) — `urn:ngm:class:data-drift`
+- [Data-Driven Governance](concepts/data-driven-governance.md) — `urn:ngm:class:data-driven-governance`
 - [Data Efficient Learning](concepts/data-efficient-learning.md) — `urn:ngm:class:data-efficient-learning`
 - [Data Engineering](concepts/data-engineering.md) — `urn:ngm:class:data-engineering`
 - [Data Ensemble](concepts/data-ensemble.md) — `urn:ngm:class:data-ensemble`
+- [Data Ethics](concepts/data-ethics.md) — `urn:ngm:class:data-ethics`
 - [Data Exchange](concepts/data-exchange.md) — `urn:ngm:class:data-exchange`
 - [Data Exchange Format](concepts/data-exchange-format.md) — `urn:ngm:class:data-exchange-format`
 - [Data Fabric](concepts/data-fabric.md) — `urn:ngm:class:data-fabric`
@@ -2160,6 +2287,7 @@ concept_count: 9276
 - [Data Residency](concepts/data-residency.md) — `urn:ngm:class:data-residency`
 - [Data Schema](concepts/data-schema.md) — `urn:ngm:class:data-schema`
 - [Data Science](concepts/data-science.md) — `urn:ngm:class:data-science`
+- [Data Science Workflow](concepts/data-science-workflow.md) — `urn:ngm:class:data-science-workflow`
 - [Data Security](concepts/data-security.md) — `urn:ngm:class:data-security`
 - [Data Sharing](concepts/data-sharing.md) — `urn:ngm:class:data-sharing`
 - [Data Silo](concepts/data-silo.md) — `urn:ngm:class:data-silo`
@@ -2209,6 +2337,7 @@ concept_count: 9276
 - [Decentralised Agentic Infrastructure Stack](concepts/decentralised-agentic-infrastructure-stack.md) — `urn:ngm:class:decentralised-agentic-infrastructure-stack`
 - [Decentralised Ai](concepts/decentralised-ai.md) — `urn:ngm:class:decentralised-ai`
 - [Decentralised Application](concepts/decentralised-application.md) — `urn:ngm:class:decentralised-application`
+- [Decentralised Architecture](concepts/decentralised-architecture.md) — `urn:ngm:class:decentralised-architecture`
 - [Decentralised Authentication](concepts/decentralised-authentication.md) — `urn:ngm:class:decentralised-authentication`
 - [Decentralised Autonomous Organisation](concepts/decentralised-autonomous-organisation.md) — `urn:ngm:class:decentralised-autonomous-organisation`
 - [Decentralised Coordination](concepts/decentralised-coordination.md) — `urn:ngm:class:decentralised-coordination`
@@ -2217,12 +2346,16 @@ concept_count: 9276
 - [Decentralised Exchange](concepts/decentralised-exchange.md) — `urn:ngm:class:decentralised-exchange`
 - [Decentralised file storage](concepts/decentralised-file-storage.md) — `urn:ngm:class:decentralised-file-storage`
 - [Decentralised Finance](concepts/decentralised-finance.md) — `urn:ngm:class:decentralised-finance`
+- [Decentralised Finance Primitive](concepts/decentralised-finance-primitive.md) — `urn:ngm:class:decentralised-finance-primitive`
 - [Decentralised Governance](concepts/decentralised-governance.md) — `urn:ngm:class:decentralised-governance`
 - [Decentralised Identifier](concepts/decentralised-identifier.md) — `urn:ngm:class:decentralised-identifier`
 - [Decentralised Identity](concepts/decentralised-identity.md) — `urn:ngm:class:decentralised-identity`
 - [Decentralised Network](concepts/decentralised-network.md) — `urn:ngm:class:decentralised-network`
+- [Decentralised Protocol](concepts/decentralised-protocol.md) — `urn:ngm:class:decentralised-protocol`
 - [Decentralised Storage](concepts/decentralised-storage.md) — `urn:ngm:class:decentralised-storage`
+- [Decentralised System](concepts/decentralised-system.md) — `urn:ngm:class:decentralised-system`
 - [Decentralised Trust](concepts/decentralised-trust.md) — `urn:ngm:class:decentralised-trust`
+- [Decentralised Voting](concepts/decentralised-voting.md) — `urn:ngm:class:decentralised-voting`
 - [Decentralised Web](concepts/decentralised-web.md) — `urn:ngm:class:decentralised-web`
 - [Decentralization Layer](concepts/decentralization-layer.md) — `urn:ngm:class:decentralization-layer`
 - [Decentralized Control](concepts/decentralized-control.md) — `urn:ngm:class:decentralized-control`
@@ -2231,12 +2364,15 @@ concept_count: 9276
 - [Decentralized Swarm Control](concepts/decentralized-swarm-control.md) — `urn:ngm:class:decentralized-swarm-control`
 - [Decentralized Trading](concepts/decentralized-trading.md) — `urn:ngm:class:decentralized-trading`
 - [Decision Engine](concepts/decision-engine.md) — `urn:ngm:class:decision-engine`
+- [Decision Intelligence](concepts/decision-intelligence.md) — `urn:ngm:class:decision-intelligence`
 - [Decision Making](concepts/decision-making.md) — `urn:ngm:class:decision-making`
 - [Decision Rights](concepts/decision-rights.md) — `urn:ngm:class:decision-rights`
 - [Decision Support](concepts/decision-support.md) — `urn:ngm:class:decision-support`
+- [Decision System](concepts/decision-system.md) — `urn:ngm:class:decision-system`
 - [Decision Theory](concepts/decision-theory.md) — `urn:ngm:class:decision-theory`
 - [Decision Transparency](concepts/decision-transparency.md) — `urn:ngm:class:decision-transparency`
 - [Decision Tree](concepts/decision-tree.md) — `urn:ngm:class:decision-tree`
+- [Declarative Specification](concepts/declarative-specification.md) — `urn:ngm:class:declarative-specification`
 - [Declination](concepts/declination.md) — `urn:ngm:class:declination`
 - [Decoder](concepts/decoder.md) — `urn:ngm:class:decoder`
 - [Decoder Network](concepts/decoder-network.md) — `urn:ngm:class:decoder-network`
@@ -2246,6 +2382,7 @@ concept_count: 9276
 - [Deep Knowledge Tracing](concepts/deep-knowledge-tracing.md) — `urn:ngm:class:deep-knowledge-tracing`
 - [Deep Learning](concepts/deep-learning.md) — `urn:ngm:class:deep-learning`
 - [Deep Learning Framework](concepts/deep-learning-framework.md) — `urn:ngm:class:deep-learning-framework`
+- [Deep Learning Library](concepts/deep-learning-library.md) — `urn:ngm:class:deep-learning-library`
 - [DeepMind](concepts/deep-mind.md) — `urn:ngm:class:deep-mind`
 - [Deep Neural Network](concepts/deep-neural-network.md) — `urn:ngm:class:deep-neural-network`
 - [Deep Reinforcement Learning](concepts/deep-reinforcement-learning.md) — `urn:ngm:class:deep-reinforcement-learning`
@@ -2256,9 +2393,11 @@ concept_count: 9276
 - [Deepfakes](concepts/deepfakes.md) — `urn:ngm:class:deepfakes`
 - [Deepfakes and fraudulent content](concepts/deepfakes-and-fraudulent-content.md) — `urn:ngm:class:deepfakes-and-fraudulent-content`
 - [Defect Detection](concepts/defect-detection.md) — `urn:ngm:class:defect-detection`
+- [Defence Capability](concepts/defence-capability.md) — `urn:ngm:class:defence-capability`
 - [Defence In Depth](concepts/defence-in-depth.md) — `urn:ngm:class:defence-in-depth`
 - [Deferred Rendering](concepts/deferred-rendering.md) — `urn:ngm:class:deferred-rendering`
 - [DeFi Infrastructure](concepts/defi-infrastructure.md) — `urn:ngm:class:defi-infrastructure`
+- [DeFi Operations](concepts/defi-operations.md) — `urn:ngm:class:defi-operations`
 - [DeFi Protocol](concepts/defi-protocol.md) — `urn:ngm:class:defi-protocol`
 - [Definitions and frameworks for Metaverse](concepts/definitions-and-frameworks-for-metaverse.md) — `urn:ngm:class:definitions-and-frameworks-for-metaverse`
 - [Deflationary Token](concepts/deflationary-token.md) — `urn:ngm:class:deflationary-token`
@@ -2275,6 +2414,7 @@ concept_count: 9276
 - [Delegation Scope](concepts/delegation-scope.md) — `urn:ngm:class:delegation-scope`
 - [Delegation System](concepts/delegation-system.md) — `urn:ngm:class:delegation-system`
 - [Deliberate Demonstration](concepts/deliberate-demonstration.md) — `urn:ngm:class:deliberate-demonstration`
+- [Deliberative System](concepts/deliberative-system.md) — `urn:ngm:class:deliberative-system`
 - [Delivered Duty Paid](concepts/delivered-duty-paid.md) — `urn:ngm:class:delivered-duty-paid`
 - [Delivery Performance Measure](concepts/delivery-performance-measure.md) — `urn:ngm:class:delivery-performance-measure`
 - [Delivery-Versus-Payment](concepts/delivery-versus-payment.md) — `urn:ngm:class:delivery-versus-payment`
@@ -2296,11 +2436,15 @@ concept_count: 9276
 - [Denavit-Hartenberg Parameters](concepts/denavit-hartenberg-parameters.md) — `urn:ngm:class:denavit-hartenberg-parameters`
 - [Denoising Score Matching](concepts/denoising-score-matching.md) — `urn:ngm:class:denoising-score-matching`
 - [Dense Passage Retrieval](concepts/dense-passage-retrieval.md) — `urn:ngm:class:dense-passage-retrieval`
+- [Dense Prediction](concepts/dense-prediction.md) — `urn:ngm:class:dense-prediction`
 - [Dense Retrieval](concepts/dense-retrieval.md) — `urn:ngm:class:dense-retrieval`
 - [Density Estimation](concepts/density-estimation.md) — `urn:ngm:class:density-estimation`
 - [Deorbiting](concepts/deorbiting.md) — `urn:ngm:class:deorbiting`
+- [Dependability](concepts/dependability.md) — `urn:ngm:class:dependability`
 - [Dependency Graph](concepts/dependency-graph.md) — `urn:ngm:class:dependency-graph`
 - [Deployer](concepts/deployer.md) — `urn:ngm:class:deployer`
+- [Deployment Artifact](concepts/deployment-artifact.md) — `urn:ngm:class:deployment-artifact`
+- [Deployment Strategy](concepts/deployment-strategy.md) — `urn:ngm:class:deployment-strategy`
 - [Deposit Return Scheme](concepts/deposit-return-scheme.md) — `urn:ngm:class:deposit-return-scheme`
 - [Depth Buffer](concepts/depth-buffer.md) — `urn:ngm:class:depth-buffer`
 - [Depth Camera](concepts/depth-camera.md) — `urn:ngm:class:depth-camera`
@@ -2315,6 +2459,7 @@ concept_count: 9276
 - [Description Logic](concepts/description-logic.md) — `urn:ngm:class:description-logic`
 - [Deserialisation](concepts/deserialisation.md) — `urn:ngm:class:deserialisation`
 - [Design Pattern](concepts/design-pattern.md) — `urn:ngm:class:design-pattern`
+- [Design Principle](concepts/design-principle.md) — `urn:ngm:class:design-principle`
 - [Design Software](concepts/design-software.md) — `urn:ngm:class:design-software`
 - [Design Systems](concepts/design-systems.md) — `urn:ngm:class:design-systems`
 - [Design Thinking](concepts/design-thinking.md) — `urn:ngm:class:design-thinking`
@@ -2324,10 +2469,12 @@ concept_count: 9276
 - [Determinism](concepts/determinism.md) — `urn:ngm:class:determinism`
 - [Deterministic Execution](concepts/deterministic-execution.md) — `urn:ngm:class:deterministic-execution`
 - [Deterministic Finality](concepts/deterministic-finality.md) — `urn:ngm:class:deterministic-finality`
+- [Deterministic Function](concepts/deterministic-function.md) — `urn:ngm:class:deterministic-function`
 - [Deterministic Networking](concepts/deterministic-networking.md) — `urn:ngm:class:deterministic-networking`
 - [Deterministic Scheduling](concepts/deterministic-scheduling.md) — `urn:ngm:class:deterministic-scheduling`
 - [Deterministic Serialisation](concepts/deterministic-serialisation.md) — `urn:ngm:class:deterministic-serialisation`
 - [DevSecOps](concepts/dev-sec-ops.md) — `urn:ngm:class:dev-sec-ops`
+- [Development Economics](concepts/development-economics.md) — `urn:ngm:class:development-economics`
 - [Development Platform](concepts/development-platform.md) — `urn:ngm:class:development-platform`
 - [Device Drivers](concepts/device-drivers.md) — `urn:ngm:class:device-drivers`
 - [Device Identity](concepts/device-identity.md) — `urn:ngm:class:device-identity`
@@ -2368,18 +2515,24 @@ concept_count: 9276
 - [Difficulty Target](concepts/difficulty-target.md) — `urn:ngm:class:difficulty-target`
 - [Diffie-Hellman Key Exchange](concepts/diffie-hellman-key-exchange.md) — `urn:ngm:class:diffie-hellman-key-exchange`
 - [Diffusion Model](concepts/diffusion-model.md) — `urn:ngm:class:diffusion-model`
+- [Diffusion Model Interface](concepts/diffusion-model-interface.md) — `urn:ngm:class:diffusion-model-interface`
 - [Diffusion of Innovations Theory](concepts/diffusion-of-innovations-theory.md) — `urn:ngm:class:diffusion-of-innovations-theory`
 - [Diffusion Policy](concepts/diffusion-policy.md) — `urn:ngm:class:diffusion-policy`
 - [Diffusion Transformer](concepts/diffusion-transformer.md) — `urn:ngm:class:diffusion-transformer`
 - [Digital Actor Creation](concepts/digital-actor-creation.md) — `urn:ngm:class:digital-actor-creation`
+- [Digital Agreement](concepts/digital-agreement.md) — `urn:ngm:class:digital-agreement`
 - [Digital Archive](concepts/digital-archive.md) — `urn:ngm:class:digital-archive`
 - [Digital Art](concepts/digital-art.md) — `urn:ngm:class:digital-art`
 - [Digital Art Application](concepts/digital-art-application.md) — `urn:ngm:class:digital-art-application`
+- [Digital Artefact](concepts/digital-artefact.md) — `urn:ngm:class:digital-artefact`
 - [Digital Asset](concepts/digital-asset.md) — `urn:ngm:class:digital-asset`
 - [Digital Asset Custody](concepts/digital-asset-custody.md) — `urn:ngm:class:digital-asset-custody`
+- [Digital Asset Ecology](concepts/digital-asset-ecology.md) — `urn:ngm:class:digital-asset-ecology`
+- [Digital Asset Economics](concepts/digital-asset-economics.md) — `urn:ngm:class:digital-asset-economics`
 - [Digital Asset Ecosystem](concepts/digital-asset-ecosystem.md) — `urn:ngm:class:digital-asset-ecosystem`
 - [Digital Asset Governance](concepts/digital-asset-governance.md) — `urn:ngm:class:digital-asset-governance`
 - [Digital Asset Infrastructure](concepts/digital-asset-infrastructure.md) — `urn:ngm:class:digital-asset-infrastructure`
+- [Digital Asset Law](concepts/digital-asset-law.md) — `urn:ngm:class:digital-asset-law`
 - [Digital Asset Lending](concepts/digital-asset-lending.md) — `urn:ngm:class:digital-asset-lending`
 - [Digital Asset Management](concepts/digital-asset-management.md) — `urn:ngm:class:digital-asset-management`
 - [Digital Asset Market](concepts/digital-asset-market.md) — `urn:ngm:class:digital-asset-market`
@@ -2389,6 +2542,7 @@ concept_count: 9276
 - [Digital Asset Trading](concepts/digital-asset-trading.md) — `urn:ngm:class:digital-asset-trading`
 - [Digital Asset Workflow](concepts/digital-asset-workflow.md) — `urn:ngm:class:digital-asset-workflow`
 - [Digital Avatar](concepts/digital-avatar.md) — `urn:ngm:class:digital-avatar`
+- [Digital Cash](concepts/digital-cash.md) — `urn:ngm:class:digital-cash`
 - [Digital Certificate](concepts/digital-certificate.md) — `urn:ngm:class:digital-certificate`
 - [Digital Cinema](concepts/digital-cinema.md) — `urn:ngm:class:digital-cinema`
 - [Digital Citizens' Assembly](concepts/digital-citizens-assembly.md) — `urn:ngm:class:digital-citizens-assembly`
@@ -2404,7 +2558,9 @@ concept_count: 9276
 - [Digital Content Provenance Marking](concepts/digital-content-provenance-marking.md) — `urn:ngm:class:digital-content-provenance-marking`
 - [Digital Curation Platform](concepts/digital-curation-platform.md) — `urn:ngm:class:digital-curation-platform`
 - [Digital Currency](concepts/digital-currency.md) — `urn:ngm:class:digital-currency`
+- [Digital Customs](concepts/digital-customs.md) — `urn:ngm:class:digital-customs`
 - [Digital Democracy](concepts/digital-democracy.md) — `urn:ngm:class:digital-democracy`
+- [Digital Display Layer](concepts/digital-display-layer.md) — `urn:ngm:class:digital-display-layer`
 - [Digital Divide](concepts/digital-divide.md) — `urn:ngm:class:digital-divide`
 - [Digital Dualism](concepts/digital-dualism.md) — `urn:ngm:class:digital-dualism`
 - [Digital Economy](concepts/digital-economy.md) — `urn:ngm:class:digital-economy`
@@ -2412,9 +2568,11 @@ concept_count: 9276
 - [Digital Entertainment](concepts/digital-entertainment.md) — `urn:ngm:class:digital-entertainment`
 - [Digital Ethics](concepts/digital-ethics.md) — `urn:ngm:class:digital-ethics`
 - [Digital Euro](concepts/digital-euro.md) — `urn:ngm:class:digital-euro`
+- [Digital Evidence](concepts/digital-evidence.md) — `urn:ngm:class:digital-evidence`
 - [Digital Evidence Chain of Custody](concepts/digital-evidence-chain-of-custody.md) — `urn:ngm:class:digital-evidence-chain-of-custody`
 - [Digital Experience](concepts/digital-experience.md) — `urn:ngm:class:digital-experience`
 - [Digital Fabrication](concepts/digital-fabrication.md) — `urn:ngm:class:digital-fabrication`
+- [Digital Fingerprint](concepts/digital-fingerprint.md) — `urn:ngm:class:digital-fingerprint`
 - [Digital Forensics](concepts/digital-forensics.md) — `urn:ngm:class:digital-forensics`
 - [Digital Gaming](concepts/digital-gaming.md) — `urn:ngm:class:digital-gaming`
 - [Digital Gold](concepts/digital-gold.md) — `urn:ngm:class:digital-gold`
@@ -2427,6 +2585,7 @@ concept_count: 9276
 - [Digital Human Technology](concepts/digital-human-technology.md) — `urn:ngm:class:digital-human-technology`
 - [Digital Humans](concepts/digital-humans.md) — `urn:ngm:class:digital-humans`
 - [Digital Identity](concepts/digital-identity.md) — `urn:ngm:class:digital-identity`
+- [Digital Identity Creation](concepts/digital-identity-creation.md) — `urn:ngm:class:digital-identity-creation`
 - [Digital Identity Framework](concepts/digital-identity-framework.md) — `urn:ngm:class:digital-identity-framework`
 - [Digital Identity Management](concepts/digital-identity-management.md) — `urn:ngm:class:digital-identity-management`
 - [Digital Identity Standards](concepts/digital-identity-standards.md) — `urn:ngm:class:digital-identity-standards`
@@ -2438,6 +2597,8 @@ concept_count: 9276
 - [Digital Marketing](concepts/digital-marketing.md) — `urn:ngm:class:digital-marketing`
 - [Digital Marketplace](concepts/digital-marketplace.md) — `urn:ngm:class:digital-marketplace`
 - [Digital Markets Act](concepts/digital-markets-act.md) — `urn:ngm:class:digital-markets-act`
+- [Digital Media Authentication](concepts/digital-media-authentication.md) — `urn:ngm:class:digital-media-authentication`
+- [Digital Metadata](concepts/digital-metadata.md) — `urn:ngm:class:digital-metadata`
 - [Digital Model](concepts/digital-model.md) — `urn:ngm:class:digital-model`
 - [Digital Modeling](concepts/digital-modeling.md) — `urn:ngm:class:digital-modeling`
 - [Digital Objects](concepts/digital-objects.md) — `urn:ngm:class:digital-objects`
@@ -2447,6 +2608,7 @@ concept_count: 9276
 - [Digital Payment System](concepts/digital-payment-system.md) — `urn:ngm:class:digital-payment-system`
 - [Digital Payments](concepts/digital-payments.md) — `urn:ngm:class:digital-payments`
 - [Digital Performance Capture](concepts/digital-performance-capture.md) — `urn:ngm:class:digital-performance-capture`
+- [Digital Personalisation](concepts/digital-personalization.md) — `urn:ngm:class:digital-personalization`
 - [Digital Platform](concepts/digital-platform.md) — `urn:ngm:class:digital-platform`
 - [Digital Pound](concepts/digital-pound.md) — `urn:ngm:class:digital-pound`
 - [Digital Preservation](concepts/digital-preservation.md) — `urn:ngm:class:digital-preservation`
@@ -2463,6 +2625,7 @@ concept_count: 9276
 - [Digital Safety](concepts/digital-safety.md) — `urn:ngm:class:digital-safety`
 - [Digital Securities](concepts/digital-securities.md) — `urn:ngm:class:digital-securities`
 - [Digital Security](concepts/digital-security.md) — `urn:ngm:class:digital-security`
+- [Digital Service](concepts/digital-service.md) — `urn:ngm:class:digital-service`
 - [Digital Services Act](concepts/digital-services-act.md) — `urn:ngm:class:digital-services-act`
 - [Digital Signal Processing](concepts/digital-signal-processing.md) — `urn:ngm:class:digital-signal-processing`
 - [Digital Signal Processor](concepts/digital-signal-processor.md) — `urn:ngm:class:digital-signal-processor`
@@ -2478,6 +2641,7 @@ concept_count: 9276
 - [Digital Taxonomy Registry](concepts/digital-taxonomy-registry.md) — `urn:ngm:class:digital-taxonomy-registry`
 - [Digital Technology](concepts/digital-technology.md) — `urn:ngm:class:digital-technology`
 - [Digital Technology Access Equity](concepts/digital-technology-access-equity.md) — `urn:ngm:class:digital-technology-access-equity`
+- [Digital Technology Policy](concepts/digital-technology-policy.md) — `urn:ngm:class:digital-technology-policy`
 - [Digital Terrain Model](concepts/digital-terrain-model.md) — `urn:ngm:class:digital-terrain-model`
 - [Digital Trade Platform](concepts/digital-trade-platform.md) — `urn:ngm:class:digital-trade-platform`
 - [Digital Transformation](concepts/digital-transformation.md) — `urn:ngm:class:digital-transformation`
@@ -2500,6 +2664,8 @@ concept_count: 9276
 - [Digital Watermarking](concepts/digital-watermarking.md) — `urn:ngm:class:digital-watermarking`
 - [Digital Well-Being Index](concepts/digital-well-being-index.md) — `urn:ngm:class:digital-well-being-index`
 - [Digital Workplace Platform](concepts/digital-workplace-platform.md) — `urn:ngm:class:digital-workplace-platform`
+- [Digital Workplace Technology](concepts/digital-workplace-technology.md) — `urn:ngm:class:digital-workplace-technology`
+- [Digital Workspace](concepts/digital-workspace.md) — `urn:ngm:class:digital-workspace`
 - [Dijkstra Algorithm](concepts/dijkstra-algorithm.md) — `urn:ngm:class:dijkstra-algorithm`
 - [Dike](concepts/dike.md) — `urn:ngm:class:dike`
 - [Dilution of Precision](concepts/dilution-of-precision.md) — `urn:ngm:class:dilution-of-precision`
@@ -2539,13 +2705,19 @@ concept_count: 9276
 - [Dispute Resolution](concepts/dispute-resolution.md) — `urn:ngm:class:dispute-resolution`
 - [Disruptive Technology](concepts/disruptive-technology.md) — `urn:ngm:class:disruptive-technology`
 - [Distance Metric](concepts/distance-metric.md) — `urn:ngm:class:distance-metric`
+- [Distributed Agreement](concepts/distributed-agreement.md) — `urn:ngm:class:distributed-agreement`
+- [Distributed Algorithm](concepts/distributed-algorithm.md) — `urn:ngm:class:distributed-algorithm`
 - [Distributed Architecture](concepts/distributed-architecture.md) — `urn:ngm:class:distributed-architecture`
+- [Distributed Artificial Intelligence](concepts/distributed-artificial-intelligence.md) — `urn:ngm:class:distributed-artificial-intelligence`
 - [Distributed Authentication Architecture](concepts/distributed-authentication-architecture.md) — `urn:ngm:class:distributed-authentication-architecture`
 - [Distributed Collaboration](concepts/distributed-collaboration.md) — `urn:ngm:class:distributed-collaboration`
+- [Distributed Collaboration Enablers](concepts/distributed-collaboration-enablers.md) — `urn:ngm:class:distributed-collaboration-enablers`
+- [Distributed Collaboration Technology](concepts/distributed-collaboration-technology.md) — `urn:ngm:class:distributed-collaboration-technology`
 - [Distributed Communication](concepts/distributed-communication.md) — `urn:ngm:class:distributed-communication`
 - [Distributed Computing](concepts/distributed-computing.md) — `urn:ngm:class:distributed-computing`
 - [Distributed Consensus](concepts/distributed-consensus.md) — `urn:ngm:class:distributed-consensus`
 - [Distributed Data Structure](concepts/distributed-data-structure.md) — `urn:ngm:class:distributed-data-structure`
+- [Distributed Data Synchronisation](concepts/distributed-data-synchronisation.md) — `urn:ngm:class:distributed-data-synchronisation`
 - [Distributed Databases](concepts/distributed-databases.md) — `urn:ngm:class:distributed-databases`
 - [Distributed Decision Making](concepts/distributed-decision-making.md) — `urn:ngm:class:distributed-decision-making`
 - [Distributed File System](concepts/distributed-file-system.md) — `urn:ngm:class:distributed-file-system`
@@ -2555,11 +2727,15 @@ concept_count: 9276
 - [Distributed Inference](concepts/distributed-inference.md) — `urn:ngm:class:distributed-inference`
 - [Distributed Key Generation](concepts/distributed-key-generation.md) — `urn:ngm:class:distributed-key-generation`
 - [Distributed Ledger](concepts/distributed-ledger.md) — `urn:ngm:class:distributed-ledger`
+- [Distributed Ledger Application](concepts/distributed-ledger-application.md) — `urn:ngm:class:distributed-ledger-application`
+- [Distributed Ledger Native Token](concepts/distributed-ledger-native-token.md) — `urn:ngm:class:distributed-ledger-native-token`
 - [Distributed Logseq Knowledge Network](concepts/distributed-logseq-knowledge-network.md) — `urn:ngm:class:distributed-logseq-knowledge-network`
 - [Distributed Protocol](concepts/distributed-protocol.md) — `urn:ngm:class:distributed-protocol`
 - [Distributed Sensing](concepts/distributed-sensing.md) — `urn:ngm:class:distributed-sensing`
+- [Distributed Software Engineering](concepts/distributed-software-engineering.md) — `urn:ngm:class:distributed-software-engineering`
 - [Distributed Storage](concepts/distributed-storage.md) — `urn:ngm:class:distributed-storage`
 - [Distributed System](concepts/distributed-system.md) — `urn:ngm:class:distributed-system`
+- [Distributed Systems Protocol](concepts/distributed-systems-protocol.md) — `urn:ngm:class:distributed-systems-protocol`
 - [Distributed Systems Security](concepts/distributed-systems-security.md) — `urn:ngm:class:distributed-systems-security`
 - [Distributed Systems Theory](concepts/distributed-systems-theory.md) — `urn:ngm:class:distributed-systems-theory`
 - [Distributed Team Collaboration](concepts/distributed-team-collaboration.md) — `urn:ngm:class:distributed-team-collaboration`
@@ -2574,6 +2750,8 @@ concept_count: 9276
 - [Distribution Requirements Planning](concepts/distribution-requirements-planning.md) — `urn:ngm:class:distribution-requirements-planning`
 - [Distribution Shift](concepts/distribution-shift.md) — `urn:ngm:class:distribution-shift`
 - [Distribution Strategy](concepts/distribution-strategy.md) — `urn:ngm:class:distribution-strategy`
+- [Distributional Similarity Metric](concepts/distributional-similarity-metric.md) — `urn:ngm:class:distributional-similarity-metric`
+- [Distributive Justice](concepts/distributive-justice.md) — `urn:ngm:class:distributive-justice`
 - [Distributor](concepts/distributor.md) — `urn:ngm:class:distributor`
 - [Disturbance Rejection](concepts/disturbance-rejection.md) — `urn:ngm:class:disturbance-rejection`
 - [Diversity, Non-Discrimination, and Fairness](concepts/diversity-non-discrimination-and-fairness.md) — `urn:ngm:class:diversity-non-discrimination-and-fairness`
@@ -2601,6 +2779,7 @@ concept_count: 9276
 - [Domain Model](concepts/domain-model.md) — `urn:ngm:class:domain-model`
 - [Domain Ontology](concepts/domain-ontology.md) — `urn:ngm:class:domain-ontology`
 - [Domain Randomisation](concepts/domain-randomisation.md) — `urn:ngm:class:domain-randomisation`
+- [Domain-Specific Language](concepts/domain-specific-language.md) — `urn:ngm:class:domain-specific-language`
 - [Domain-Specific LLMs](concepts/domain-specific-llms.md) — `urn:ngm:class:domain-specific-llms`
 - [Doppler Radar](concepts/doppler-radar.md) — `urn:ngm:class:doppler-radar`
 - [Dot Product](concepts/dot-product.md) — `urn:ngm:class:dot-product`
@@ -2617,12 +2796,14 @@ concept_count: 9276
 - [Drop Shipping](concepts/drop-shipping.md) — `urn:ngm:class:drop-shipping`
 - [Dropout](concepts/dropout.md) — `urn:ngm:class:dropout`
 - [Drought Monitoring](concepts/drought-monitoring.md) — `urn:ngm:class:drought-monitoring`
+- [DrQA](concepts/drqa.md) — `urn:ngm:class:drqa`
 - [Drug Discovery](concepts/drug-discovery.md) — `urn:ngm:class:drug-discovery`
 - [Dry Port](concepts/dry-port.md) — `urn:ngm:class:dry-port`
 - [DSCSA Compliance](concepts/dscsa-compliance.md) — `urn:ngm:class:dscsa-compliance`
 - [DSPy](concepts/dspy.md) — `urn:ngm:class:dspy`
 - [DTCC](concepts/dtcc.md) — `urn:ngm:class:dtcc`
 - [Dual Sourcing](concepts/dual-sourcing.md) — `urn:ngm:class:dual-sourcing`
+- [Dual-Use Research](concepts/dual-use-research.md) — `urn:ngm:class:dual-use-research`
 - [Dublin Core](concepts/dublin-core.md) — `urn:ngm:class:dublin-core`
 - [Dune Analytics](concepts/dune-analytics.md) — `urn:ngm:class:dune-analytics`
 - [Dutch Auction](concepts/dutch-auction.md) — `urn:ngm:class:dutch-auction`
@@ -2644,6 +2825,7 @@ concept_count: 9276
 - [E-Contract Arbitration](concepts/e-contract-arbitration.md) — `urn:ngm:class:e-contract-arbitration`
 - [eIDAS 2.0](concepts/e-idas-2-0.md) — `urn:ngm:class:e-idas-2-0`
 - [E-Waste](concepts/e-waste.md) — `urn:ngm:class:e-waste`
+- [E5 Embedding](concepts/e5-embedding.md) — `urn:ngm:class:e5-embedding`
 - [Early Stopping](concepts/early-stopping.md) — `urn:ngm:class:early-stopping`
 - [Earth-centred Earth-fixed Frame](concepts/earth-centred-earth-fixed-frame.md) — `urn:ngm:class:earth-centred-earth-fixed-frame`
 - [Earth-centred Inertial Frame](concepts/earth-centred-inertial-frame.md) — `urn:ngm:class:earth-centred-inertial-frame`
@@ -2704,6 +2886,7 @@ concept_count: 9276
 - [Economic Finality](concepts/economic-finality.md) — `urn:ngm:class:economic-finality`
 - [Economic Governance](concepts/economic-governance.md) — `urn:ngm:class:economic-governance`
 - [Economic Growth](concepts/economic-growth.md) — `urn:ngm:class:economic-growth`
+- [Economic Inequality](concepts/economic-inequality.md) — `urn:ngm:class:economic-inequality`
 - [Economic Layer](concepts/economic-layer.md) — `urn:ngm:class:economic-layer`
 - [Economic Mechanism](concepts/economic-mechanism.md) — `urn:ngm:class:economic-mechanism`
 - [Economic Model](concepts/economic-model.md) — `urn:ngm:class:economic-model`
@@ -2711,6 +2894,7 @@ concept_count: 9276
 - [Economic Order Quantity](concepts/economic-order-quantity.md) — `urn:ngm:class:economic-order-quantity`
 - [Economic Parameters](concepts/economic-parameters.md) — `urn:ngm:class:economic-parameters`
 - [Economic Participation](concepts/economic-participation.md) — `urn:ngm:class:economic-participation`
+- [Economic Philosophy](concepts/economic-philosophy.md) — `urn:ngm:class:economic-philosophy`
 - [Economic Security](concepts/economic-security.md) — `urn:ngm:class:economic-security`
 - [Economic Substance Test](concepts/economic-substance-test.md) — `urn:ngm:class:economic-substance-test`
 - [Economic Systems](concepts/economic-systems.md) — `urn:ngm:class:economic-systems`
@@ -2744,6 +2928,7 @@ concept_count: 9276
 - [Educational Credentials](concepts/educational-credentials.md) — `urn:ngm:class:educational-credentials`
 - [Educational Methodology](concepts/educational-methodology.md) — `urn:ngm:class:educational-methodology`
 - [Educational Narrative](concepts/educational-narrative.md) — `urn:ngm:class:educational-narrative`
+- [Educational Platform](concepts/educational-platform.md) — `urn:ngm:class:educational-platform`
 - [Effective Isotropic Radiated Power](concepts/effective-isotropic-radiated-power.md) — `urn:ngm:class:effective-isotropic-radiated-power`
 - [Efficiency AI](concepts/efficiency-ai.md) — `urn:ngm:class:efficiency-ai`
 - [Efficient Supply Chain](concepts/efficient-supply-chain.md) — `urn:ngm:class:efficient-supply-chain`
@@ -2766,12 +2951,15 @@ concept_count: 9276
 - [Electric Vehicle](concepts/electric-vehicle.md) — `urn:ngm:class:electric-vehicle`
 - [Electrical Power](concepts/electrical-power.md) — `urn:ngm:class:electrical-power`
 - [Electricity Consumption](concepts/electricity-consumption.md) — `urn:ngm:class:electricity-consumption`
+- [Electromagnetic Compatibility](concepts/electromagnetic-compatibility.md) — `urn:ngm:class:electromagnetic-compatibility`
 - [Electromagnetic Compatibility Testing](concepts/electromagnetic-compatibility-testing.md) — `urn:ngm:class:electromagnetic-compatibility-testing`
+- [Electromechanical Systems](concepts/electromechanical-systems.md) — `urn:ngm:class:electromechanical-systems`
 - [Electromyography](concepts/electromyography.md) — `urn:ngm:class:electromyography`
 - [Electronic Bill of Lading](concepts/electronic-bill-of-lading.md) — `urn:ngm:class:electronic-bill-of-lading`
 - [Electronic Data Interchange](concepts/electronic-data-interchange.md) — `urn:ngm:class:electronic-data-interchange`
 - [Electronic Design Automation](concepts/electronic-design-automation.md) — `urn:ngm:class:electronic-design-automation`
 - [Electronic Health Record](concepts/electronic-health-record.md) — `urn:ngm:class:electronic-health-record`
+- [Electronic Money Regulation](concepts/electronic-money-regulation.md) — `urn:ngm:class:electronic-money-regulation`
 - [Electronic Signature](concepts/electronic-signature.md) — `urn:ngm:class:electronic-signature`
 - [Electrospray Thruster](concepts/electrospray-thruster.md) — `urn:ngm:class:electrospray-thruster`
 - [Elements Project](concepts/elements-project.md) — `urn:ngm:class:elements-project`
@@ -2818,6 +3006,7 @@ concept_count: 9276
 - [Empirical Experimental Design](concepts/empirical-experimental-design.md) — `urn:ngm:class:empirical-experimental-design`
 - [Experiment Tracking](concepts/empirical-experimental-design-tracking.md) — `urn:ngm:class:empirical-experimental-design-tracking`
 - [Empirical Risk Minimisation](concepts/empirical-risk-minimisation.md) — `urn:ngm:class:empirical-risk-minimisation`
+- [Employee Experience System](concepts/employee-experience-system.md) — `urn:ngm:class:employee-experience-system`
 - [Employee Incentives](concepts/employee-incentives.md) — `urn:ngm:class:employee-incentives`
 - [Employment Contract Restructuring Analysis](concepts/employment-contract-restructuring-analysis.md) — `urn:ngm:class:employment-contract-restructuring-analysis`
 - [Employment Social Contract Under Automation](concepts/employment-social-contract-under-automation.md) — `urn:ngm:class:employment-social-contract-under-automation`
@@ -2841,7 +3030,9 @@ concept_count: 9276
 - [Energy Attribute Certificates](concepts/energy-attribute-certificates.md) — `urn:ngm:class:energy-attribute-certificates`
 - [Energy-Based Model](concepts/energy-based-model.md) — `urn:ngm:class:energy-based-model`
 - [Energy Consumption](concepts/energy-consumption.md) — `urn:ngm:class:energy-consumption`
+- [Energy Economics](concepts/energy-economics.md) — `urn:ngm:class:energy-economics`
 - [Energy Efficiency](concepts/energy-efficiency.md) — `urn:ngm:class:energy-efficiency`
+- [Energy Efficient Computing](concepts/energy-efficient-computing.md) — `urn:ngm:class:energy-efficient-computing`
 - [Energy Infrastructure](concepts/energy-infrastructure.md) — `urn:ngm:class:energy-infrastructure`
 - [Energy Management](concepts/energy-management.md) — `urn:ngm:class:energy-management`
 - [Energy Optimisation](concepts/energy-optimization.md) — `urn:ngm:class:energy-optimization`
@@ -2852,6 +3043,7 @@ concept_count: 9276
 - [Enforcement Mechanism](concepts/enforcement-mechanism.md) — `urn:ngm:class:enforcement-mechanism`
 - [Engagement Optimisation](concepts/engagement-optimisation.md) — `urn:ngm:class:engagement-optimisation`
 - [Engineer-to-Order](concepts/engineer-to-order.md) — `urn:ngm:class:engineer-to-order`
+- [Engineering Design](concepts/engineering-design.md) — `urn:ngm:class:engineering-design`
 - [Enhanced Due Diligence](concepts/enhanced-due-diligence.md) — `urn:ngm:class:enhanced-due-diligence`
 - [Enhanced Vegetation Index](concepts/enhanced-vegetation-index.md) — `urn:ngm:class:enhanced-vegetation-index`
 - [ENS](concepts/ens.md) — `urn:ngm:class:ens`
@@ -2867,6 +3059,7 @@ concept_count: 9276
 - [Enterprise Architecture](concepts/enterprise-architecture.md) — `urn:ngm:class:enterprise-architecture`
 - [Enterprise Automation](concepts/enterprise-automation.md) — `urn:ngm:class:enterprise-automation`
 - [Enterprise Blockchain](concepts/enterprise-blockchain.md) — `urn:ngm:class:enterprise-blockchain`
+- [Enterprise Blockchain Framework](concepts/enterprise-blockchain-framework.md) — `urn:ngm:class:enterprise-blockchain-framework`
 - [Enterprise Ethereum Alliance](concepts/enterprise-ethereum-alliance.md) — `urn:ngm:class:enterprise-ethereum-alliance`
 - [Enterprise Ethereum Alliance Specification](concepts/enterprise-ethereum-alliance-specification.md) — `urn:ngm:class:enterprise-ethereum-alliance-specification`
 - [Enterprise Integration](concepts/enterprise-integration.md) — `urn:ngm:class:enterprise-integration`
@@ -2876,13 +3069,16 @@ concept_count: 9276
 - [Enterprise Search](concepts/enterprise-search.md) — `urn:ngm:class:enterprise-search`
 - [Enterprise Service Bus](concepts/enterprise-service-bus.md) — `urn:ngm:class:enterprise-service-bus`
 - [Enterprise Smart Contracts](concepts/enterprise-smart-contracts.md) — `urn:ngm:class:enterprise-smart-contracts`
+- [Enterprise Software Infrastructure](concepts/enterprise-software-infrastructure.md) — `urn:ngm:class:enterprise-software-infrastructure`
 - [Enterprise Software Platform](concepts/enterprise-software-platform.md) — `urn:ngm:class:enterprise-software-platform`
 - [Enterprise Token Standards](concepts/enterprise-token-standards.md) — `urn:ngm:class:enterprise-token-standards`
 - [Enterprise Training](concepts/enterprise-training.md) — `urn:ngm:class:enterprise-training`
 - [Enterprise Workflow](concepts/enterprise-workflow.md) — `urn:ngm:class:enterprise-workflow`
+- [Entertainment Technology](concepts/entertainment-technology.md) — `urn:ngm:class:entertainment-technology`
 - [Entity](concepts/entity.md) — `urn:ngm:class:entity`
 - [Entity Linking](concepts/entity-linking.md) — `urn:ngm:class:entity-linking`
 - [Entity Resolution](concepts/entity-resolution.md) — `urn:ngm:class:entity-resolution`
+- [Entrepreneurship Research](concepts/entrepreneurship-research.md) — `urn:ngm:class:entrepreneurship-research`
 - [Entropy](concepts/entropy.md) — `urn:ngm:class:entropy`
 - [Entropy Coding](concepts/entropy-coding.md) — `urn:ngm:class:entropy-coding`
 - [Entropy Source](concepts/entropy-source.md) — `urn:ngm:class:entropy-source`
@@ -2894,15 +3090,18 @@ concept_count: 9276
 - [Environmental Asset Market](concepts/environmental-asset-market.md) — `urn:ngm:class:environmental-asset-market`
 - [Environmental Certificate](concepts/environmental-certificate.md) — `urn:ngm:class:environmental-certificate`
 - [Environmental Control and Life Support System](concepts/environmental-control-and-life-support-system.md) — `urn:ngm:class:environmental-control-and-life-support-system`
+- [Environmental Finance](concepts/environmental-finance.md) — `urn:ngm:class:environmental-finance`
 - [Environmental Impact Metric](concepts/environmental-impact-metric.md) — `urn:ngm:class:environmental-impact-metric`
 - [Environmental K P I](concepts/environmental-k-p-i.md) — `urn:ngm:class:environmental-k-p-i`
 - [Environmental Monitoring](concepts/environmental-monitoring.md) — `urn:ngm:class:environmental-monitoring`
+- [Environmental Policy](concepts/environmental-policy.md) — `urn:ngm:class:environmental-policy`
 - [Environmental Registry](concepts/environmental-registry.md) — `urn:ngm:class:environmental-registry`
 - [Environmental Sensing](concepts/environmental-sensing.md) — `urn:ngm:class:environmental-sensing`
 - [Environmental Sensor](concepts/environmental-sensor.md) — `urn:ngm:class:environmental-sensor`
 - [Environmental Standards](concepts/environmental-standards.md) — `urn:ngm:class:environmental-standards`
 - [Environmental Sustainability](concepts/environmental-sustainability.md) — `urn:ngm:class:environmental-sustainability`
 - [Environmental Sustainability Label](concepts/environmental-sustainability-label.md) — `urn:ngm:class:environmental-sustainability-label`
+- [Environmental Technology](concepts/environmental-technology.md) — `urn:ngm:class:environmental-technology`
 - [Environmental Trading](concepts/environmental-trading.md) — `urn:ngm:class:environmental-trading`
 - [Environmental Understanding](concepts/environmental-understanding.md) — `urn:ngm:class:environmental-understanding`
 - [Environmental Verification](concepts/environmental-verification.md) — `urn:ngm:class:environmental-verification`
@@ -2915,6 +3114,7 @@ concept_count: 9276
 - [Equalized Odds](concepts/equalized-odds.md) — `urn:ngm:class:equalized-odds`
 - [Equator](concepts/equator.md) — `urn:ngm:class:equator`
 - [Equatorial Coordinate System](concepts/equatorial-coordinate-system.md) — `urn:ngm:class:equatorial-coordinate-system`
+- [Equilibrium Condition](concepts/equilibrium-condition.md) — `urn:ngm:class:equilibrium-condition`
 - [Equitable Access](concepts/equitable-access.md) — `urn:ngm:class:equitable-access`
 - [Erasure Coding](concepts/erasure-coding.md) — `urn:ngm:class:erasure-coding`
 - [ERC-1155](concepts/erc-1155.md) — `urn:ngm:class:erc-1155`
@@ -3059,6 +3259,7 @@ concept_count: 9276
 - [Event Sourcing](concepts/event-sourcing.md) — `urn:ngm:class:event-sourcing`
 - [Event Streaming](concepts/event-streaming.md) — `urn:ngm:class:event-streaming`
 - [Eventual Consistency](concepts/eventual-consistency.md) — `urn:ngm:class:eventual-consistency`
+- [Eventually Consistent Data Structure](concepts/eventually-consistent-data-structure.md) — `urn:ngm:class:eventually-consistent-data-structure`
 - [Everledger](concepts/everledger.md) — `urn:ngm:class:everledger`
 - [Evidence-Based Design](concepts/evidence-based-design.md) — `urn:ngm:class:evidence-based-design`
 - [Evidence-Based Medicine](concepts/evidence-based-medicine.md) — `urn:ngm:class:evidence-based-medicine`
@@ -3073,6 +3274,7 @@ concept_count: 9276
 - [Exchange Mechanism](concepts/exchange-mechanism.md) — `urn:ngm:class:exchange-mechanism`
 - [Exchange Rate](concepts/exchange-rate.md) — `urn:ngm:class:exchange-rate`
 - [Exchange-Traded Fund](concepts/exchange-traded-fund.md) — `urn:ngm:class:exchange-traded-fund`
+- [Executable Code](concepts/executable-code.md) — `urn:ngm:class:executable-code`
 - [Execution Budget](concepts/execution-budget.md) — `urn:ngm:class:execution-budget`
 - [Execution Constraint](concepts/execution-constraint.md) — `urn:ngm:class:execution-constraint`
 - [Execution Context](concepts/execution-context.md) — `urn:ngm:class:execution-context`
@@ -3081,6 +3283,7 @@ concept_count: 9276
 - [Executive Sponsorship](concepts/executive-sponsorship.md) — `urn:ngm:class:executive-sponsorship`
 - [Existential AI Risk](concepts/existential-ai-risk.md) — `urn:ngm:class:existential-ai-risk`
 - [Existential Risk](concepts/existential-risk.md) — `urn:ngm:class:existential-risk`
+- [Existential Risk Research](concepts/existential-risk-research.md) — `urn:ngm:class:existential-risk-research`
 - [Exoplanet](concepts/exoplanet.md) — `urn:ngm:class:exoplanet`
 - [Exoplanet Direct Imaging](concepts/exoplanet-direct-imaging.md) — `urn:ngm:class:exoplanet-direct-imaging`
 - [Exoplanet Radial Velocity Method](concepts/exoplanet-radial-velocity-method.md) — `urn:ngm:class:exoplanet-radial-velocity-method`
@@ -3110,6 +3313,7 @@ concept_count: 9276
 - [Extended Kalman Filter](concepts/extended-kalman-filter.md) — `urn:ngm:class:extended-kalman-filter`
 - [Extended Producer Responsibility](concepts/extended-producer-responsibility.md) — `urn:ngm:class:extended-producer-responsibility`
 - [Extended Reality](concepts/extended-reality.md) — `urn:ngm:class:extended-reality`
+- [Extended Reality API](concepts/extended-reality-api.md) — `urn:ngm:class:extended-reality-api`
 - [Extended Reality (XR)](concepts/extended-reality-xr.md) — `urn:ngm:class:extended-reality-xr`
 - [External AI Harness](concepts/external-ai-harness.md) — `urn:ngm:class:external-ai-harness`
 - [Externally Owned Account](concepts/externally-owned-account.md) — `urn:ngm:class:externally-owned-account`
@@ -3121,6 +3325,7 @@ concept_count: 9276
 - [F2Pool](concepts/f-2-pool.md) — `urn:ngm:class:f-2-pool`
 - [F1 Score](concepts/f1-score.md) — `urn:ngm:class:f1-score`
 - [Face Detection](concepts/face-detection.md) — `urn:ngm:class:face-detection`
+- [Face Manipulation](concepts/face-manipulation.md) — `urn:ngm:class:face-manipulation`
 - [Face Recognition](concepts/face-recognition.md) — `urn:ngm:class:face-recognition`
 - [Face Swap](concepts/face-swap.md) — `urn:ngm:class:face-swap`
 - [Faceted Classification](concepts/faceted-classification.md) — `urn:ngm:class:faceted-classification`
@@ -3202,6 +3407,7 @@ concept_count: 9276
 - [Feedback Loop](concepts/feedback-loop.md) — `urn:ngm:class:feedback-loop`
 - [Feedback Mechanism](concepts/feedback-mechanism.md) — `urn:ngm:class:feedback-mechanism`
 - [Feedback Sensor](concepts/feedback-sensor.md) — `urn:ngm:class:feedback-sensor`
+- [Feedback System](concepts/feedback-system.md) — `urn:ngm:class:feedback-system`
 - [Feedforward Compensation](concepts/feedforward-compensation.md) — `urn:ngm:class:feedforward-compensation`
 - [Feedforward Control](concepts/feedforward-control.md) — `urn:ngm:class:feedforward-control`
 - [Feedforward Neural Network](concepts/feedforward-neural-network.md) — `urn:ngm:class:feedforward-neural-network`
@@ -3242,12 +3448,16 @@ concept_count: 9276
 - [Financial Infrastructure](concepts/financial-infrastructure.md) — `urn:ngm:class:financial-infrastructure`
 - [Financial Instruments](concepts/financial-instruments.md) — `urn:ngm:class:financial-instruments`
 - [Financial Intelligence](concepts/financial-intelligence.md) — `urn:ngm:class:financial-intelligence`
+- [Financial Management](concepts/financial-management.md) — `urn:ngm:class:financial-management`
 - [Financial Market Infrastructure](concepts/financial-market-infrastructure.md) — `urn:ngm:class:financial-market-infrastructure`
+- [Financial Mechanism](concepts/financial-mechanism.md) — `urn:ngm:class:financial-mechanism`
 - [Financial Modelling](concepts/financial-modelling.md) — `urn:ngm:class:financial-modelling`
 - [Financial Privacy](concepts/financial-privacy.md) — `urn:ngm:class:financial-privacy`
+- [Financial Protocol](concepts/financial-protocol.md) — `urn:ngm:class:financial-protocol`
 - [Financial Regulation](concepts/financial-regulation.md) — `urn:ngm:class:financial-regulation`
 - [Financial Reporting](concepts/financial-reporting.md) — `urn:ngm:class:financial-reporting`
 - [Financial Services](concepts/financial-services.md) — `urn:ngm:class:financial-services`
+- [Financial Services Technology](concepts/financial-services-technology.md) — `urn:ngm:class:financial-services-technology`
 - [Financial Sovereignty](concepts/financial-sovereignty.md) — `urn:ngm:class:financial-sovereignty`
 - [Financial Stability](concepts/financial-stability.md) — `urn:ngm:class:financial-stability`
 - [Financial Stability Board](concepts/financial-stability-board.md) — `urn:ngm:class:financial-stability-board`
@@ -3272,6 +3482,7 @@ concept_count: 9276
 - [First Party Data](concepts/first-party-data.md) — `urn:ngm:class:first-party-data`
 - [Fiscal Policy](concepts/fiscal-policy.md) — `urn:ngm:class:fiscal-policy`
 - [Fitting](concepts/fitting.md) — `urn:ngm:class:fitting`
+- [Fixed-Base Manipulator](concepts/fixed-base-manipulator.md) — `urn:ngm:class:fixed-base-manipulator`
 - [Fixed Supply Monetary Policy](concepts/fixed-supply-monetary-policy.md) — `urn:ngm:class:fixed-supply-monetary-policy`
 - [Fixed Supply Token](concepts/fixed-supply-token.md) — `urn:ngm:class:fixed-supply-token`
 - [Flash Attention](concepts/flash-attention.md) — `urn:ngm:class:flash-attention`
@@ -3291,6 +3502,7 @@ concept_count: 9276
 - [FLP Impossibility](concepts/flp-impossibility.md) — `urn:ngm:class:flp-impossibility`
 - [Fluid Dynamics](concepts/fluid-dynamics.md) — `urn:ngm:class:fluid-dynamics`
 - [Fluid Power Device](concepts/fluid-power-device.md) — `urn:ngm:class:fluid-power-device`
+- [Fluid Power System](concepts/fluid-power-system.md) — `urn:ngm:class:fluid-power-system`
 - [Fluid Simulation](concepts/fluid-simulation.md) — `urn:ngm:class:fluid-simulation`
 - [Flux.1](concepts/flux-1.md) — `urn:ngm:class:flux-1`
 - [Fog Computing](concepts/fog-computing.md) — `urn:ngm:class:fog-computing`
@@ -3299,6 +3511,7 @@ concept_count: 9276
 - [Food Supply Chain](concepts/food-supply-chain.md) — `urn:ngm:class:food-supply-chain`
 - [Fooocus](concepts/fooocus.md) — `urn:ngm:class:fooocus`
 - [Force Control](concepts/force-control.md) — `urn:ngm:class:force-control`
+- [Force Control System](concepts/force-control-system.md) — `urn:ngm:class:force-control-system`
 - [Force Feedback](concepts/force-feedback.md) — `urn:ngm:class:force-feedback`
 - [Force Sensor](concepts/force-sensor.md) — `urn:ngm:class:force-sensor`
 - [Force Torque Control](concepts/force-torque-control.md) — `urn:ngm:class:force-torque-control`
@@ -3331,6 +3544,8 @@ concept_count: 9276
 - [Forward Pass](concepts/forward-pass.md) — `urn:ngm:class:forward-pass`
 - [Forward Secrecy](concepts/forward-secrecy.md) — `urn:ngm:class:forward-secrecy`
 - [Foundation Model](concepts/foundation-model.md) — `urn:ngm:class:foundation-model`
+- [Foundation Model Capability](concepts/foundation-model-capability.md) — `urn:ngm:class:foundation-model-capability`
+- [Foundation Model Component](concepts/foundation-model-component.md) — `urn:ngm:class:foundation-model-component`
 - [Foundation Model Layer](concepts/foundation-model-layer.md) — `urn:ngm:class:foundation-model-layer`
 - [Foundry](concepts/foundry.md) — `urn:ngm:class:foundry`
 - [Fourier Analysis](concepts/fourier-analysis.md) — `urn:ngm:class:fourier-analysis`
@@ -3377,6 +3592,7 @@ concept_count: 9276
 - [Frontier Labs](concepts/frontier-labs.md) — `urn:ngm:class:frontier-labs`
 - [Frontier Model Evaluation](concepts/frontier-model-evaluation.md) — `urn:ngm:class:frontier-model-evaluation`
 - [Frontier Model Forum](concepts/frontier-model-forum.md) — `urn:ngm:class:frontier-model-forum`
+- [Frontier Model Governance](concepts/frontier-model-governance.md) — `urn:ngm:class:frontier-model-governance`
 - [Frontier Model Regulation](concepts/frontier-model-regulation.md) — `urn:ngm:class:frontier-model-regulation`
 - [Frontier Model Training](concepts/frontier-model-training.md) — `urn:ngm:class:frontier-model-training`
 - [Frozen Ground](concepts/frozen-ground.md) — `urn:ngm:class:frozen-ground`
@@ -3403,6 +3619,7 @@ concept_count: 9276
 - [Futarchy](concepts/futarchy.md) — `urn:ngm:class:futarchy`
 - [Future of Humanity Institute](concepts/future-of-humanity-institute.md) — `urn:ngm:class:future-of-humanity-institute`
 - [Future Of Work](concepts/future-of-work.md) — `urn:ngm:class:future-of-work`
+- [Futures Studies](concepts/futures-studies.md) — `urn:ngm:class:futures-studies`
 - [Fuzzy Logic](concepts/fuzzy-logic.md) — `urn:ngm:class:fuzzy-logic`
 - [gRPC](concepts/g-rpc.md) — `urn:ngm:class:g-rpc`
 - [G20](concepts/g20.md) — `urn:ngm:class:g20`
@@ -3436,6 +3653,7 @@ concept_count: 9276
 - [Gas Metering](concepts/gas-metering.md) — `urn:ngm:class:gas-metering`
 - [Gas Optimization](concepts/gas-optimization.md) — `urn:ngm:class:gas-optimization`
 - [Gas Price](concepts/gas-price.md) — `urn:ngm:class:gas-price`
+- [Gasless Governance](concepts/gasless-governance.md) — `urn:ngm:class:gasless-governance`
 - [Gasless Transaction](concepts/gasless-transaction.md) — `urn:ngm:class:gasless-transaction`
 - [Gasper Consensus](concepts/gasper-consensus.md) — `urn:ngm:class:gasper-consensus`
 - [Gauge Voting](concepts/gauge-voting.md) — `urn:ngm:class:gauge-voting`
@@ -3456,13 +3674,20 @@ concept_count: 9276
 - [GDPR Compliance](concepts/gdpr-compliance.md) — `urn:ngm:class:gdpr-compliance`
 - [GDPvala Benchmark](concepts/gdpvala-benchmark.md) — `urn:ngm:class:gdpvala-benchmark`
 - [Gemini Multimodal Language Model](concepts/gemini-multimodal-language-model.md) — `urn:ngm:class:gemini-multimodal-language-model`
+- [General Intelligence](concepts/general-intelligence.md) — `urn:ngm:class:general-intelligence`
 - [General Purpose AI Model](concepts/general-purpose-ai-model.md) — `urn:ngm:class:general-purpose-ai-model`
+- [General Purpose Technology](concepts/general-purpose-technology.md) — `urn:ngm:class:general-purpose-technology`
 - [Generalisation](concepts/generalisation.md) — `urn:ngm:class:generalisation`
+- [Generalisation Theory](concepts/generalisation-theory.md) — `urn:ngm:class:generalisation-theory`
 - [Generative Adversarial Network](concepts/generative-adversarial-network.md) — `urn:ngm:class:generative-adversarial-network`
 - [Generative AI](concepts/generative-ai.md) — `urn:ngm:class:generative-ai`
+- [Generative AI Application](concepts/generative-ai-application.md) — `urn:ngm:class:generative-ai-application`
 - [Generative AI Development Methodology](concepts/generative-ai-development-methodology.md) — `urn:ngm:class:generative-ai-development-methodology`
 - [Generative AI Engineering](concepts/generative-ai-engineering.md) — `urn:ngm:class:generative-ai-engineering`
+- [Generative AI Misuse](concepts/generative-ai-misuse.md) — `urn:ngm:class:generative-ai-misuse`
 - [Generative AI Near-Term Forecasts](concepts/generative-ai-near-term-forecasts.md) — `urn:ngm:class:generative-ai-near-term-forecasts`
+- [Generative AI Pipeline](concepts/generative-ai-pipeline.md) — `urn:ngm:class:generative-ai-pipeline`
+- [Generative AI Tool](concepts/generative-ai-tool.md) — `urn:ngm:class:generative-ai-tool`
 - [Generative Content](concepts/generative-content.md) — `urn:ngm:class:generative-content`
 - [Generative Design](concepts/generative-design.md) — `urn:ngm:class:generative-design`
 - [Generative Design Tool](concepts/generative-design-tool.md) — `urn:ngm:class:generative-design-tool`
@@ -3493,8 +3718,12 @@ concept_count: 9276
 - [Geomagnetic Field](concepts/geomagnetic-field.md) — `urn:ngm:class:geomagnetic-field`
 - [Geomagnetic Storm](concepts/geomagnetic-storm.md) — `urn:ngm:class:geomagnetic-storm`
 - [Geomagnetic Substorm](concepts/geomagnetic-substorm.md) — `urn:ngm:class:geomagnetic-substorm`
+- [Geometric Algorithm](concepts/geometric-algorithm.md) — `urn:ngm:class:geometric-algorithm`
 - [Geometric Calibration](concepts/geometric-calibration.md) — `urn:ngm:class:geometric-calibration`
+- [Geometric Camera Models](concepts/geometric-camera-models.md) — `urn:ngm:class:geometric-camera-models`
 - [Geometric Dilution of Precision](concepts/geometric-dilution-of-precision.md) — `urn:ngm:class:geometric-dilution-of-precision`
+- [Geometric Model](concepts/geometric-model.md) — `urn:ngm:class:geometric-model`
+- [Geometric Vision](concepts/geometric-vision.md) — `urn:ngm:class:geometric-vision`
 - [Geometry](concepts/geometry.md) — `urn:ngm:class:geometry`
 - [Geometry Processing](concepts/geometry-processing.md) — `urn:ngm:class:geometry-processing`
 - [Geometry Shader](concepts/geometry-shader.md) — `urn:ngm:class:geometry-shader`
@@ -3590,6 +3819,8 @@ concept_count: 9276
 - [GoQuorum](concepts/go-quorum.md) — `urn:ngm:class:go-quorum`
 - [Goal](concepts/goal.md) — `urn:ngm:class:goal`
 - [Goal Configuration](concepts/goal-configuration.md) — `urn:ngm:class:goal-configuration`
+- [Goal-Directed Behaviour](concepts/goal-directed-behavior.md) — `urn:ngm:class:goal-directed-behavior`
+- [Goal-Directed System](concepts/goal-directed-system.md) — `urn:ngm:class:goal-directed-system`
 - [Goal Specification](concepts/goal-specification.md) — `urn:ngm:class:goal-specification`
 - [Gold](concepts/gold.md) — `urn:ngm:class:gold`
 - [Gold Standard](concepts/gold-standard.md) — `urn:ngm:class:gold-standard`
@@ -3604,6 +3835,7 @@ concept_count: 9276
 - [GOV.UK One Login](concepts/gov-uk-one-login.md) — `urn:ngm:class:gov-uk-one-login`
 - [Governance](concepts/governance.md) — `urn:ngm:class:governance`
 - [Governance Architecture](concepts/governance-architecture.md) — `urn:ngm:class:governance-architecture`
+- [Governance Artifact](concepts/governance-artifact.md) — `urn:ngm:class:governance-artifact`
 - [Governance Attack](concepts/governance-attack.md) — `urn:ngm:class:governance-attack`
 - [Governance Board](concepts/governance-board.md) — `urn:ngm:class:governance-board`
 - [Governance Framework](concepts/governance-framework.md) — `urn:ngm:class:governance-framework`
@@ -3612,10 +3844,12 @@ concept_count: 9276
 - [Governance Ledger Event](concepts/governance-ledger-event.md) — `urn:ngm:class:governance-ledger-event`
 - [Governance Model](concepts/governance-model.md) — `urn:ngm:class:governance-model`
 - [Governance Proposal](concepts/governance-proposal.md) — `urn:ngm:class:governance-proposal`
+- [Governance Protocol](concepts/governance-protocol.md) — `urn:ngm:class:governance-protocol`
 - [Governance Risk Compliance](concepts/governance-risk-compliance.md) — `urn:ngm:class:governance-risk-compliance`
 - [Governance Structure](concepts/governance-structure.md) — `urn:ngm:class:governance-structure`
 - [Governance System](concepts/governance-system.md) — `urn:ngm:class:governance-system`
 - [Governance Token](concepts/governance-token.md) — `urn:ngm:class:governance-token`
+- [Governance Tooling](concepts/governance-tooling.md) — `urn:ngm:class:governance-tooling`
 - [Governance Voting](concepts/governance-voting.md) — `urn:ngm:class:governance-voting`
 - [Government AI Modernization](concepts/government-ai-modernization.md) — `urn:ngm:class:government-ai-modernization`
 - [Government Digital Identity](concepts/government-digital-identity.md) — `urn:ngm:class:government-digital-identity`
@@ -3651,11 +3885,13 @@ concept_count: 9276
 - [Gradient Compression](concepts/gradient-compression.md) — `urn:ngm:class:gradient-compression`
 - [Gradient Descent](concepts/gradient-descent.md) — `urn:ngm:class:gradient-descent`
 - [Gradient Synchronisation](concepts/gradient-synchronisation.md) — `urn:ngm:class:gradient-synchronisation`
+- [Gradio Application](concepts/gradio-application.md) — `urn:ngm:class:gradio-application`
 - [Gradle](concepts/gradle.md) — `urn:ngm:class:gradle`
 - [Grammar System](concepts/grammar-system.md) — `urn:ngm:class:grammar-system`
 - [Grant Programs](concepts/grant-programs.md) — `urn:ngm:class:grant-programs`
 - [Granular Consent Control](concepts/granular-consent-control.md) — `urn:ngm:class:granular-consent-control`
 - [Graph Algorithms](concepts/graph-algorithms.md) — `urn:ngm:class:graph-algorithms`
+- [Graph Analysis](concepts/graph-analysis.md) — `urn:ngm:class:graph-analysis`
 - [Graph Analytics](concepts/graph-analytics.md) — `urn:ngm:class:graph-analytics`
 - [Graph Attention Network](concepts/graph-attention-network.md) — `urn:ngm:class:graph-attention-network`
 - [Graph Classification](concepts/graph-classification.md) — `urn:ngm:class:graph-classification`
@@ -3670,6 +3906,7 @@ concept_count: 9276
 - [GraphRAG](concepts/graph-rag.md) — `urn:ngm:class:graph-rag`
 - [Graph Representation](concepts/graph-representation.md) — `urn:ngm:class:graph-representation`
 - [Graph Search](concepts/graph-search.md) — `urn:ngm:class:graph-search`
+- [Graph Search Algorithm](concepts/graph-search-algorithm.md) — `urn:ngm:class:graph-search-algorithm`
 - [Graph Theory](concepts/graph-theory.md) — `urn:ngm:class:graph-theory`
 - [Graphical Model](concepts/graphical-model.md) — `urn:ngm:class:graphical-model`
 - [Graphical User Interface](concepts/graphical-user-interface.md) — `urn:ngm:class:graphical-user-interface`
@@ -3683,11 +3920,13 @@ concept_count: 9276
 - [Gravity Assist](concepts/gravity-assist.md) — `urn:ngm:class:gravity-assist`
 - [Grc Platform](concepts/grc-platform.md) — `urn:ngm:class:grc-platform`
 - [Greedy Decoding](concepts/greedy-decoding.md) — `urn:ngm:class:greedy-decoding`
+- [Green AI](concepts/green-ai.md) — `urn:ngm:class:green-ai`
 - [Green Blockchain Initiatives](concepts/green-blockchain-initiatives.md) — `urn:ngm:class:green-blockchain-initiatives`
 - [Green Bond Market](concepts/green-bond-market.md) — `urn:ngm:class:green-bond-market`
 - [Green Computing](concepts/green-computing.md) — `urn:ngm:class:green-computing`
 - [Green Finance](concepts/green-finance.md) — `urn:ngm:class:green-finance`
 - [Green Hydrogen](concepts/green-hydrogen.md) — `urn:ngm:class:green-hydrogen`
+- [Green Infrastructure](concepts/green-infrastructure.md) — `urn:ngm:class:green-infrastructure`
 - [Green Mining Pool](concepts/green-mining-pool.md) — `urn:ngm:class:green-mining-pool`
 - [Greenhouse Gas Emissions](concepts/greenhouse-gas-emissions.md) — `urn:ngm:class:greenhouse-gas-emissions`
 - [Greenhouse Gas Inventory](concepts/greenhouse-gas-inventory.md) — `urn:ngm:class:greenhouse-gas-inventory`
@@ -3717,6 +3956,7 @@ concept_count: 9276
 - [Grounded Language Understanding](concepts/grounded-language-understanding.md) — `urn:ngm:class:grounded-language-understanding`
 - [Groundwater Level](concepts/groundwater-level.md) — `urn:ngm:class:groundwater-level`
 - [Group Chat Channel](concepts/group-chat-channel.md) — `urn:ngm:class:group-chat-channel`
+- [Group Facilitation Tools](concepts/group-facilitation-tools.md) — `urn:ngm:class:group-facilitation-tools`
 - [Group vs Individual Fairness](concepts/group-vs-individual-fairness.md) — `urn:ngm:class:group-vs-individual-fairness`
 - [Grouped Query Attention](concepts/grouped-query-attention.md) — `urn:ngm:class:grouped-query-attention`
 - [GS1 Standards](concepts/gs-1-standards.md) — `urn:ngm:class:gs-1-standards`
@@ -3759,6 +3999,7 @@ concept_count: 9276
 - [Hardware Description Language](concepts/hardware-description-language.md) — `urn:ngm:class:hardware-description-language`
 - [Hardware Design](concepts/hardware-design.md) — `urn:ngm:class:hardware-design`
 - [Hardware-in-the-Loop Testing](concepts/hardware-in-the-loop-testing.md) — `urn:ngm:class:hardware-in-the-loop-testing`
+- [Hardware Interface](concepts/hardware-interface.md) — `urn:ngm:class:hardware-interface`
 - [Hardware Layer](concepts/hardware-layer.md) — `urn:ngm:class:hardware-layer`
 - [Hardware Platform Agnostic](concepts/hardware-platform-agnostic.md) — `urn:ngm:class:hardware-platform-agnostic`
 - [Hardware Resources](concepts/hardware-resources.md) — `urn:ngm:class:hardware-resources`
@@ -3793,6 +4034,7 @@ concept_count: 9276
 - [Healthcare AI](concepts/healthcare-ai.md) — `urn:ngm:class:healthcare-ai`
 - [Healthcare Analytics](concepts/healthcare-analytics.md) — `urn:ngm:class:healthcare-analytics`
 - [Healthcare Application Classification](concepts/healthcare-application-classification.md) — `urn:ngm:class:healthcare-application-classification`
+- [Healthcare Data Standard](concepts/healthcare-data-standard.md) — `urn:ngm:class:healthcare-data-standard`
 - [Healthcare Records](concepts/healthcare-records.md) — `urn:ngm:class:healthcare-records`
 - [Healthcare Technology](concepts/healthcare-technology.md) — `urn:ngm:class:healthcare-technology`
 - [Healthcare Triage](concepts/healthcare-triage.md) — `urn:ngm:class:healthcare-triage`
@@ -3890,6 +4132,7 @@ concept_count: 9276
 - [Human-Authored Content](concepts/human-authored-content.md) — `urn:ngm:class:human-authored-content`
 - [Human Capital](concepts/human-capital.md) — `urn:ngm:class:human-capital`
 - [Human Capture & Recognition](concepts/human-capture-and-recognition.md) — `urn:ngm:class:human-capture-and-recognition`
+- [Human-Centred AI](concepts/human-centred-ai.md) — `urn:ngm:class:human-centred-ai`
 - [Human Centred Design](concepts/human-centred-design.md) — `urn:ngm:class:human-centred-design`
 - [Human Centred Values](concepts/human-centred-values.md) — `urn:ngm:class:human-centred-values`
 - [Human Computer Interaction](concepts/human-computer-interaction.md) — `urn:ngm:class:human-computer-interaction`
@@ -3916,8 +4159,10 @@ concept_count: 9276
 - [Humanity Attestation](concepts/humanity-attestation.md) — `urn:ngm:class:humanity-attestation`
 - [Humanoid Robot](concepts/humanoid-robot.md) — `urn:ngm:class:humanoid-robot`
 - [Humanoid Robotics](concepts/humanoid-robotics.md) — `urn:ngm:class:humanoid-robotics`
+- [Hybrid AI](concepts/hybrid-ai.md) — `urn:ngm:class:hybrid-ai`
 - [Hybrid Cloud](concepts/hybrid-cloud.md) — `urn:ngm:class:hybrid-cloud`
 - [Hybrid Consensus](concepts/hybrid-consensus.md) — `urn:ngm:class:hybrid-consensus`
+- [Hybrid Democracy](concepts/hybrid-democracy.md) — `urn:ngm:class:hybrid-democracy`
 - [Hybrid Robot](concepts/hybrid-robot.md) — `urn:ngm:class:hybrid-robot`
 - [Hybrid Search](concepts/hybrid-search.md) — `urn:ngm:class:hybrid-search`
 - [Hybrid Work](concepts/hybrid-work.md) — `urn:ngm:class:hybrid-work`
@@ -3975,6 +4220,7 @@ concept_count: 9276
 - [Idempotency](concepts/idempotency.md) — `urn:ngm:class:idempotency`
 - [Identification](concepts/identification.md) — `urn:ngm:class:identification`
 - [Identification System](concepts/identification-system.md) — `urn:ngm:class:identification-system`
+- [Identified Entity](concepts/identified-entity.md) — `urn:ngm:class:identified-entity`
 - [Identifier](concepts/identifier.md) — `urn:ngm:class:identifier`
 - [Identifier Layer](concepts/identifier-layer.md) — `urn:ngm:class:identifier-layer`
 - [Identity](concepts/identity.md) — `urn:ngm:class:identity`
@@ -3982,6 +4228,7 @@ concept_count: 9276
 - [Identity Attestation](concepts/identity-attestation.md) — `urn:ngm:class:identity-attestation`
 - [Identity Binding](concepts/identity-binding.md) — `urn:ngm:class:identity-binding`
 - [Identity Federation](concepts/identity-federation.md) — `urn:ngm:class:identity-federation`
+- [Identity Fraud](concepts/identity-fraud.md) — `urn:ngm:class:identity-fraud`
 - [Identity Graph](concepts/identity-graph.md) — `urn:ngm:class:identity-graph`
 - [Identity Layer](concepts/identity-layer.md) — `urn:ngm:class:identity-layer`
 - [Identity Management](concepts/identity-management.md) — `urn:ngm:class:identity-management`
@@ -3992,6 +4239,7 @@ concept_count: 9276
 - [Identity Service](concepts/identity-service.md) — `urn:ngm:class:identity-service`
 - [Identity Standards](concepts/identity-standards.md) — `urn:ngm:class:identity-standards`
 - [Identity System](concepts/identity-system.md) — `urn:ngm:class:identity-system`
+- [Identity Transfer](concepts/identity-transfer.md) — `urn:ngm:class:identity-transfer`
 - [Identity Verification](concepts/identity-verification.md) — `urn:ngm:class:identity-verification`
 - [IDnow](concepts/idnow.md) — `urn:ngm:class:idnow`
 - [IEC](concepts/iec.md) — `urn:ngm:class:iec`
@@ -4035,7 +4283,9 @@ concept_count: 9276
 - [IFRS S1](concepts/ifrs-s1.md) — `urn:ngm:class:ifrs-s1`
 - [IFRS S2](concepts/ifrs-s2.md) — `urn:ngm:class:ifrs-s2`
 - [ILO Core Labour Standards](concepts/ilo-core-labour-standards.md) — `urn:ngm:class:ilo-core-labour-standards`
+- [Image Analysis](concepts/image-analysis.md) — `urn:ngm:class:image-analysis`
 - [Image and Video Restoration](concepts/image-and-video-restoration.md) — `urn:ngm:class:image-and-video-restoration`
+- [Image Based Rendering](concepts/image-based-rendering.md) — `urn:ngm:class:image-based-rendering`
 - [Image Captioning](concepts/image-captioning.md) — `urn:ngm:class:image-captioning`
 - [Image Classification](concepts/image-classification.md) — `urn:ngm:class:image-classification`
 - [Image Co-registration](concepts/image-co-registration.md) — `urn:ngm:class:image-co-registration`
@@ -4047,8 +4297,10 @@ concept_count: 9276
 - [Image Preprocessing](concepts/image-preprocessing.md) — `urn:ngm:class:image-preprocessing`
 - [Image Processing](concepts/image-processing.md) — `urn:ngm:class:image-processing`
 - [Image Processing Software](concepts/image-processing-software.md) — `urn:ngm:class:image-processing-software`
+- [Image Quality Assessment](concepts/image-quality-assessment.md) — `urn:ngm:class:image-quality-assessment`
 - [Image Recognition](concepts/image-recognition.md) — `urn:ngm:class:image-recognition`
 - [Image Resampling](concepts/image-resampling.md) — `urn:ngm:class:image-resampling`
+- [Image Restoration](concepts/image-restoration.md) — `urn:ngm:class:image-restoration`
 - [Image Segmentation](concepts/image-segmentation.md) — `urn:ngm:class:image-segmentation`
 - [Image Sensor](concepts/image-sensor.md) — `urn:ngm:class:image-sensor`
 - [Image Synchronisation](concepts/image-synchronisation.md) — `urn:ngm:class:image-synchronisation`
@@ -4079,6 +4331,7 @@ concept_count: 9276
 - [Immersive Presence](concepts/immersive-presence.md) — `urn:ngm:class:immersive-presence`
 - [Immersive Storytelling](concepts/immersive-storytelling.md) — `urn:ngm:class:immersive-storytelling`
 - [Immersive Technology](concepts/immersive-technology.md) — `urn:ngm:class:immersive-technology`
+- [Immersive Technology Applications](concepts/immersive-technology-applications.md) — `urn:ngm:class:immersive-technology-applications`
 - [Immersive Technology Exhibition Event](concepts/immersive-technology-exhibition-event.md) — `urn:ngm:class:immersive-technology-exhibition-event`
 - [Immersive Workspaces](concepts/immersive-workspaces.md) — `urn:ngm:class:immersive-workspaces`
 - [Immutability](concepts/immutability.md) — `urn:ngm:class:immutability`
@@ -4130,19 +4383,24 @@ concept_count: 9276
 - [Indoor Navigation](concepts/indoor-navigation.md) — `urn:ngm:class:indoor-navigation`
 - [Inductive Bias](concepts/inductive-bias.md) — `urn:ngm:class:inductive-bias`
 - [IndustrialAutomation](concepts/industrial-automation.md) — `urn:ngm:class:industrial-automation`
+- [Industrial Competition](concepts/industrial-competition.md) — `urn:ngm:class:industrial-competition`
+- [Industrial Ecology](concepts/industrial-ecology.md) — `urn:ngm:class:industrial-ecology`
 - [Industrial Ethernet](concepts/industrial-ethernet.md) — `urn:ngm:class:industrial-ethernet`
 - [Industrial Inspection](concepts/industrial-inspection.md) — `urn:ngm:class:industrial-inspection`
 - [Industrial IoT](concepts/industrial-io-t.md) — `urn:ngm:class:industrial-io-t`
 - [Industrial Manipulation](concepts/industrial-manipulation.md) — `urn:ngm:class:industrial-manipulation`
 - [Industrial Metaverse](concepts/industrial-metaverse.md) — `urn:ngm:class:industrial-metaverse`
 - [Industrial Network](concepts/industrial-network.md) — `urn:ngm:class:industrial-network`
+- [Industrial Process](concepts/industrial-process.md) — `urn:ngm:class:industrial-process`
 - [Industrial Robot](concepts/industrial-robot.md) — `urn:ngm:class:industrial-robot`
 - [Industrial Robotics](concepts/industrial-robotics.md) — `urn:ngm:class:industrial-robotics`
+- [Industrial Safety](concepts/industrial-safety.md) — `urn:ngm:class:industrial-safety`
 - [Industrial Strategy](concepts/industrial-strategy.md) — `urn:ngm:class:industrial-strategy`
 - [Industrial Symbiosis](concepts/industrial-symbiosis.md) — `urn:ngm:class:industrial-symbiosis`
 - [Industry 4.0](concepts/industry-4-0.md) — `urn:ngm:class:industry-4-0`
 - [Industry Cloud Platforms](concepts/industry-cloud-platforms.md) — `urn:ngm:class:industry-cloud-platforms`
 - [Industry Consortium](concepts/industry-consortium.md) — `urn:ngm:class:industry-consortium`
+- [Industry Sector](concepts/industry-sector.md) — `urn:ngm:class:industry-sector`
 - [Inertia](concepts/inertia.md) — `urn:ngm:class:inertia`
 - [Inertia Tensor](concepts/inertia-tensor.md) — `urn:ngm:class:inertia-tensor`
 - [Inertial Measurement Unit](concepts/inertial-measurement-unit.md) — `urn:ngm:class:inertial-measurement-unit`
@@ -4172,16 +4430,22 @@ concept_count: 9276
 - [Information Asymmetry](concepts/information-asymmetry.md) — `urn:ngm:class:information-asymmetry`
 - [Information Extraction](concepts/information-extraction.md) — `urn:ngm:class:information-extraction`
 - [Information Governance](concepts/information-governance.md) — `urn:ngm:class:information-governance`
+- [Information Hiding](concepts/information-hiding.md) — `urn:ngm:class:information-hiding`
 - [Information Integrity](concepts/information-integrity.md) — `urn:ngm:class:information-integrity`
+- [Information Integrity Threat](concepts/information-integrity-threat.md) — `urn:ngm:class:information-integrity-threat`
 - [Information Management](concepts/information-management.md) — `urn:ngm:class:information-management`
 - [Information Protection](concepts/information-protection.md) — `urn:ngm:class:information-protection`
+- [Information Resource](concepts/information-resource.md) — `urn:ngm:class:information-resource`
 - [Information Retrieval](concepts/information-retrieval.md) — `urn:ngm:class:information-retrieval`
 - [Information Security](concepts/information-security.md) — `urn:ngm:class:information-security`
+- [Information Security Management](concepts/information-security-management.md) — `urn:ngm:class:information-security-management`
 - [Information Sharing](concepts/information-sharing.md) — `urn:ngm:class:information-sharing`
+- [Information Systems](concepts/information-systems.md) — `urn:ngm:class:information-systems`
 - [Information Theoretic Security](concepts/information-theoretic-security.md) — `urn:ngm:class:information-theoretic-security`
 - [Information Theory](concepts/information-theory.md) — `urn:ngm:class:information-theory`
 - [Informed Consent](concepts/informed-consent.md) — `urn:ngm:class:informed-consent`
 - [Informed decision-making](concepts/informed-decision-making.md) — `urn:ngm:class:informed-decision-making`
+- [Informed RRT-Star](concepts/informed-rrt-star.md) — `urn:ngm:class:informed-rrt-star`
 - [Informed Search](concepts/informed-search.md) — `urn:ngm:class:informed-search`
 - [Computing and Cloud](concepts/infra-computing-and-cloud.md) — `urn:ngm:class:infra-computing-and-cloud`
 - [Data Management (Infrastructure)](concepts/infra-data-management.md) — `urn:ngm:class:infra-data-management`
@@ -4206,7 +4470,9 @@ concept_count: 9276
 - [Inner Source](concepts/inner-source.md) — `urn:ngm:class:inner-source`
 - [Innovation](concepts/innovation.md) — `urn:ngm:class:innovation`
 - [Innovation Diffusion](concepts/innovation-diffusion.md) — `urn:ngm:class:innovation-diffusion`
+- [Innovation Economics](concepts/innovation-economics.md) — `urn:ngm:class:innovation-economics`
 - [Innovation Ecosystems](concepts/innovation-ecosystems.md) — `urn:ngm:class:innovation-ecosystems`
+- [Innovation Systems](concepts/innovation-systems.md) — `urn:ngm:class:innovation-systems`
 - [Inpainting](concepts/inpainting.md) — `urn:ngm:class:inpainting`
 - [Input](concepts/input.md) — `urn:ngm:class:input`
 - [Input State](concepts/input-state.md) — `urn:ngm:class:input-state`
@@ -4221,6 +4487,7 @@ concept_count: 9276
 - [Instant Settlement](concepts/instant-settlement.md) — `urn:ngm:class:instant-settlement`
 - [Instant value settlement](concepts/instant-value-settlement.md) — `urn:ngm:class:instant-value-settlement`
 - [Institutional Adoption](concepts/institutional-adoption.md) — `urn:ngm:class:institutional-adoption`
+- [Institutional Asset Management](concepts/institutional-asset-management.md) — `urn:ngm:class:institutional-asset-management`
 - [Institutional Custody](concepts/institutional-custody.md) — `urn:ngm:class:institutional-custody`
 - [Institutional Design](concepts/institutional-design.md) — `urn:ngm:class:institutional-design`
 - [Institutional Economics](concepts/institutional-economics.md) — `urn:ngm:class:institutional-economics`
@@ -4271,6 +4538,7 @@ concept_count: 9276
 - [Interaction Control](concepts/interaction-control.md) — `urn:ngm:class:interaction-control`
 - [Interaction Design](concepts/interaction-design.md) — `urn:ngm:class:interaction-design`
 - [Interaction Manager](concepts/interaction-manager.md) — `urn:ngm:class:interaction-manager`
+- [Interactive Computing](concepts/interactive-computing.md) — `urn:ngm:class:interactive-computing`
 - [Interactive Filmmaking](concepts/interactive-filmmaking.md) — `urn:ngm:class:interactive-filmmaking`
 - [Interactive Learning](concepts/interactive-learning.md) — `urn:ngm:class:interactive-learning`
 - [Interactive Media](concepts/interactive-media.md) — `urn:ngm:class:interactive-media`
@@ -4295,17 +4563,21 @@ concept_count: 9276
 - [Intergovernmental Trade Organisation](concepts/intergovernmental-trade-organisation.md) — `urn:ngm:class:intergovernmental-trade-organisation`
 - [Intermodal Transport](concepts/intermodal-transport.md) — `urn:ngm:class:intermodal-transport`
 - [Internal AI Harness](concepts/internal-ai-harness.md) — `urn:ngm:class:internal-ai-harness`
+- [Internal Control](concepts/internal-control.md) — `urn:ngm:class:internal-control`
+- [International Agreement](concepts/international-agreement.md) — `urn:ngm:class:international-agreement`
 - [International AI Cooperation](concepts/international-ai-cooperation.md) — `urn:ngm:class:international-ai-cooperation`
 - [International Atomic Time](concepts/international-atomic-time.md) — `urn:ngm:class:international-atomic-time`
 - [International Celestial Reference System](concepts/international-celestial-reference-system.md) — `urn:ngm:class:international-celestial-reference-system`
 - [International Chamber of Commerce](concepts/international-chamber-of-commerce.md) — `urn:ngm:class:international-chamber-of-commerce`
 - [International Cooperation](concepts/international-cooperation.md) — `urn:ngm:class:international-cooperation`
 - [International Financial Architecture](concepts/international-financial-architecture.md) — `urn:ngm:class:international-financial-architecture`
+- [International Law](concepts/international-law.md) — `urn:ngm:class:international-law`
 - [International Maritime Organization](concepts/international-maritime-organization.md) — `urn:ngm:class:international-maritime-organization`
 - [International Monetary Fund](concepts/international-monetary-fund.md) — `urn:ngm:class:international-monetary-fund`
 - [International Terrestrial Reference System](concepts/international-terrestrial-reference-system.md) — `urn:ngm:class:international-terrestrial-reference-system`
 - [International Trade](concepts/international-trade.md) — `urn:ngm:class:international-trade`
 - [International Trade and Customs](concepts/international-trade-and-customs.md) — `urn:ngm:class:international-trade-and-customs`
+- [Internet Bot](concepts/internet-bot.md) — `urn:ngm:class:internet-bot`
 - [Internet Connectivity](concepts/internet-connectivity.md) — `urn:ngm:class:internet-connectivity`
 - [Internet Governance](concepts/internet-governance.md) — `urn:ngm:class:internet-governance`
 - [Internet Infrastructure](concepts/internet-infrastructure.md) — `urn:ngm:class:internet-infrastructure`
@@ -4326,8 +4598,10 @@ concept_count: 9276
 - [Interpolation Method](concepts/interpolation-method.md) — `urn:ngm:class:interpolation-method`
 - [Interpretability](concepts/interpretability.md) — `urn:ngm:class:interpretability`
 - [Interpretable AI](concepts/interpretable-ai.md) — `urn:ngm:class:interpretable-ai`
+- [Interpretable Model](concepts/interpretable-model.md) — `urn:ngm:class:interpretable-model`
 - [Intersectional Fairness](concepts/intersectional-fairness.md) — `urn:ngm:class:intersectional-fairness`
 - [Interstellar Medium](concepts/interstellar-medium.md) — `urn:ngm:class:interstellar-medium`
+- [Intranet Evolution](concepts/intranet-evolution.md) — `urn:ngm:class:intranet-evolution`
 - [Intrinsic Interpretability](concepts/intrinsic-interpretability.md) — `urn:ngm:class:intrinsic-interpretability`
 - [Intrusion Detection](concepts/intrusion-detection.md) — `urn:ngm:class:intrusion-detection`
 - [Inventory Classification](concepts/inventory-classification.md) — `urn:ngm:class:inventory-classification`
@@ -4339,11 +4613,14 @@ concept_count: 9276
 - [Inventory Turnover](concepts/inventory-turnover.md) — `urn:ngm:class:inventory-turnover`
 - [Inventory Type](concepts/inventory-type.md) — `urn:ngm:class:inventory-type`
 - [Inverse Kinematics](concepts/inverse-kinematics.md) — `urn:ngm:class:inverse-kinematics`
+- [Inverse Problems](concepts/inverse-problems.md) — `urn:ngm:class:inverse-problems`
 - [Inverse Reinforcement Learning](concepts/inverse-reinforcement-learning.md) — `urn:ngm:class:inverse-reinforcement-learning`
+- [Inverse Rendering](concepts/inverse-rendering.md) — `urn:ngm:class:inverse-rendering`
 - [Inversion Layer](concepts/inversion-layer.md) — `urn:ngm:class:inversion-layer`
 - [Inverted Index](concepts/inverted-index.md) — `urn:ngm:class:inverted-index`
 - [Invertible Neural Network](concepts/invertible-neural-network.md) — `urn:ngm:class:invertible-neural-network`
 - [Investment Contract Analysis](concepts/investment-contract-analysis.md) — `urn:ngm:class:investment-contract-analysis`
+- [Investment Law](concepts/investment-law.md) — `urn:ngm:class:investment-law`
 - [Investment Management](concepts/investment-management.md) — `urn:ngm:class:investment-management`
 - [Investor Disclosure](concepts/investor-disclosure.md) — `urn:ngm:class:investor-disclosure`
 - [Investor Protection](concepts/investor-protection.md) — `urn:ngm:class:investor-protection`
@@ -4461,6 +4738,7 @@ concept_count: 9276
 - [Issue Tracking](concepts/issue-tracking.md) — `urn:ngm:class:issue-tracking`
 - [Itô Calculus](concepts/it-calculus.md) — `urn:ngm:class:it-calculus`
 - [Item Response Theory](concepts/item-response-theory.md) — `urn:ngm:class:item-response-theory`
+- [Iterative Algorithm](concepts/iterative-algorithm.md) — `urn:ngm:class:iterative-algorithm`
 - [Itil](concepts/itil.md) — `urn:ngm:class:itil`
 - [ITU](concepts/itu.md) — `urn:ngm:class:itu`
 - [Itu R](concepts/itu-r.md) — `urn:ngm:class:itu-r`
@@ -4569,9 +4847,11 @@ concept_count: 9276
 - [Knowledge Organization System](concepts/knowledge-organization-system.md) — `urn:ngm:class:knowledge-organization-system`
 - [Knowledge Preservation](concepts/knowledge-preservation.md) — `urn:ngm:class:knowledge-preservation`
 - [Knowledge Representation](concepts/knowledge-representation.md) — `urn:ngm:class:knowledge-representation`
+- [Knowledge Representation Artifact](concepts/knowledge-representation-artifact.md) — `urn:ngm:class:knowledge-representation-artifact`
 - [Knowledge Retrieval](concepts/knowledge-retrieval.md) — `urn:ngm:class:knowledge-retrieval`
 - [Knowledge Sharing](concepts/knowledge-sharing.md) — `urn:ngm:class:knowledge-sharing`
 - [Knowledge Transfer](concepts/knowledge-transfer.md) — `urn:ngm:class:knowledge-transfer`
+- [Knowledge Visualisation](concepts/knowledge-visualisation.md) — `urn:ngm:class:knowledge-visualisation`
 - [Knowledge Work Augmentation](concepts/knowledge-work-augmentation.md) — `urn:ngm:class:knowledge-work-augmentation`
 - [KOHYA Dreambooth and similar](concepts/kohya-dreambooth-and-similar.md) — `urn:ngm:class:kohya-dreambooth-and-similar`
 - [Kotlin](concepts/kotlin.md) — `urn:ngm:class:kotlin`
@@ -4596,6 +4876,7 @@ concept_count: 9276
 - [Labor Displacement](concepts/labor-displacement.md) — `urn:ngm:class:labor-displacement`
 - [Labor Statistics Revision](concepts/labor-statistics-revision.md) — `urn:ngm:class:labor-statistics-revision`
 - [Labour Economics](concepts/labour-economics.md) — `urn:ngm:class:labour-economics`
+- [Labour Market Policy](concepts/labour-market-policy.md) — `urn:ngm:class:labour-market-policy`
 - [Lagrange Point](concepts/lagrange-point.md) — `urn:ngm:class:lagrange-point`
 - [Lagrangian Mechanics](concepts/lagrangian-mechanics.md) — `urn:ngm:class:lagrangian-mechanics`
 - [Lakehouse Architecture](concepts/lakehouse-architecture.md) — `urn:ngm:class:lakehouse-architecture`
@@ -4615,8 +4896,10 @@ concept_count: 9276
 - [LangGraph](concepts/lang-graph.md) — `urn:ngm:class:lang-graph`
 - [Language Model](concepts/language-model.md) — `urn:ngm:class:language-model`
 - [Language Model Alignment](concepts/language-model-alignment.md) — `urn:ngm:class:language-model-alignment`
+- [Language Model Augmentation](concepts/language-model-augmentation.md) — `urn:ngm:class:language-model-augmentation`
 - [Language Modeling](concepts/language-modeling.md) — `urn:ngm:class:language-modeling`
 - [Language Preference](concepts/language-preference.md) — `urn:ngm:class:language-preference`
+- [Language Technology](concepts/language-technology.md) — `urn:ngm:class:language-technology`
 - [Language Translation](concepts/language-translation.md) — `urn:ngm:class:language-translation`
 - [Laplace Approximation](concepts/laplace-approximation.md) — `urn:ngm:class:laplace-approximation`
 - [Laplace Mechanism](concepts/laplace-mechanism.md) — `urn:ngm:class:laplace-mechanism`
@@ -4636,6 +4919,7 @@ concept_count: 9276
 - [Latency-Aware Edge AI](concepts/latency-aware-edge-ai.md) — `urn:ngm:class:latency-aware-edge-ai`
 - [Latency Management Protocol](concepts/latency-management-protocol.md) — `urn:ngm:class:latency-management-protocol`
 - [Latency Optimisation](concepts/latency-optimisation.md) — `urn:ngm:class:latency-optimisation`
+- [Latency-Sensitive Infrastructure](concepts/latency-sensitive-infrastructure.md) — `urn:ngm:class:latency-sensitive-infrastructure`
 - [Latency-Sensitive Workflows](concepts/latency-sensitive-workflows.md) — `urn:ngm:class:latency-sensitive-workflows`
 - [Latent Diffusion](concepts/latent-diffusion.md) — `urn:ngm:class:latent-diffusion`
 - [Latent Diffusion Model Training](concepts/latent-diffusion-model-training.md) — `urn:ngm:class:latent-diffusion-model-training`
@@ -4681,6 +4965,7 @@ concept_count: 9276
 - [Learning Rate](concepts/learning-rate.md) — `urn:ngm:class:learning-rate`
 - [Learning Rate Schedule](concepts/learning-rate-schedule.md) — `urn:ngm:class:learning-rate-schedule`
 - [Learning Resources](concepts/learning-resources.md) — `urn:ngm:class:learning-resources`
+- [Learning System](concepts/learning-system.md) — `urn:ngm:class:learning-system`
 - [Least Privilege](concepts/least-privilege.md) — `urn:ngm:class:least-privilege`
 - [Ledger](concepts/ledger.md) — `urn:ngm:class:ledger`
 - [Ledger Event](concepts/ledger-event.md) — `urn:ngm:class:ledger-event`
@@ -4690,15 +4975,19 @@ concept_count: 9276
 - [Legal Compliance](concepts/legal-compliance.md) — `urn:ngm:class:legal-compliance`
 - [Legal Entity Identifier](concepts/legal-entity-identifier.md) — `urn:ngm:class:legal-entity-identifier`
 - [Legal Entity Structure](concepts/legal-entity-structure.md) — `urn:ngm:class:legal-entity-structure`
+- [Legal Entity Wrappers](concepts/legal-entity-wrappers.md) — `urn:ngm:class:legal-entity-wrappers`
 - [Legal Evidence](concepts/legal-evidence.md) — `urn:ngm:class:legal-evidence`
 - [Legal Expertise](concepts/legal-expertise.md) — `urn:ngm:class:legal-expertise`
 - [Legal Framework](concepts/legal-framework.md) — `urn:ngm:class:legal-framework`
 - [Legal Research](concepts/legal-research.md) — `urn:ngm:class:legal-research`
+- [Legal Risk Management](concepts/legal-risk-management.md) — `urn:ngm:class:legal-risk-management`
 - [Legal System](concepts/legal-system.md) — `urn:ngm:class:legal-system`
+- [Legal Tender](concepts/legal-tender.md) — `urn:ngm:class:legal-tender`
 - [Legal Wrapper](concepts/legal-wrapper.md) — `urn:ngm:class:legal-wrapper`
 - [Legged Locomotion](concepts/legged-locomotion.md) — `urn:ngm:class:legged-locomotion`
 - [Legged Robot](concepts/legged-robot.md) — `urn:ngm:class:legged-robot`
 - [Legged Robotics](concepts/legged-robotics.md) — `urn:ngm:class:legged-robotics`
+- [Legislative Instrument](concepts/legislative-instrument.md) — `urn:ngm:class:legislative-instrument`
 - [Legitimacy](concepts/legitimacy.md) — `urn:ngm:class:legitimacy`
 - [Lender Of Last Resort](concepts/lender-of-last-resort.md) — `urn:ngm:class:lender-of-last-resort`
 - [Lending Protocol](concepts/lending-protocol.md) — `urn:ngm:class:lending-protocol`
@@ -4711,6 +5000,7 @@ concept_count: 9276
 - [Leveraged Trading](concepts/leveraged-trading.md) — `urn:ngm:class:leveraged-trading`
 - [LF Decentralized Trust](concepts/lf-decentralized-trust.md) — `urn:ngm:class:lf-decentralized-trust`
 - [Liability](concepts/liability.md) — `urn:ngm:class:liability`
+- [Liability Shield Mechanisms](concepts/liability-shield-mechanisms.md) — `urn:ngm:class:liability-shield-mechanisms`
 - [Liberal Radicalism](concepts/liberal-radicalism.md) — `urn:ngm:class:liberal-radicalism`
 - [Libertarian Political Economy Thesis](concepts/libertarian-political-economy-thesis.md) — `urn:ngm:class:libertarian-political-economy-thesis`
 - [libp2p](concepts/libp2p.md) — `urn:ngm:class:libp2p`
@@ -4734,15 +5024,18 @@ concept_count: 9276
 - [Light Node](concepts/light-node.md) — `urn:ngm:class:light-node`
 - [Light Parameters](concepts/light-parameters.md) — `urn:ngm:class:light-parameters`
 - [Light Time](concepts/light-time.md) — `urn:ngm:class:light-time`
+- [Light Transport](concepts/light-transport.md) — `urn:ngm:class:light-transport`
 - [Lightning](concepts/lightning.md) — `urn:ngm:class:lightning`
 - [Lightning and Similar L2](concepts/lightning-and-similar-l2.md) — `urn:ngm:class:lightning-and-similar-l2`
 - [Lightning Labs](concepts/lightning-labs.md) — `urn:ngm:class:lightning-labs`
 - [Lightning Network](concepts/lightning-network.md) — `urn:ngm:class:lightning-network`
+- [Lightning Network Extension](concepts/lightning-network-extension.md) — `urn:ngm:class:lightning-network-extension`
 - [Lightning Network Layer](concepts/lightning-network-layer.md) — `urn:ngm:class:lightning-network-layer`
 - [Lightning Service Provider](concepts/lightning-service-provider.md) — `urn:ngm:class:lightning-service-provider`
 - [Likelihood Function](concepts/likelihood-function.md) — `urn:ngm:class:likelihood-function`
 - [LIME](concepts/lime.md) — `urn:ngm:class:lime`
 - [Limit Order](concepts/limit-order.md) — `urn:ngm:class:limit-order`
+- [Limit Theorems](concepts/limit-theorems.md) — `urn:ngm:class:limit-theorems`
 - [Limited Risk AI](concepts/limited-risk-ai.md) — `urn:ngm:class:limited-risk-ai`
 - [Lindy Effect](concepts/lindy-effect.md) — `urn:ngm:class:lindy-effect`
 - [Line Balancing](concepts/line-balancing.md) — `urn:ngm:class:line-balancing`
@@ -4760,6 +5053,7 @@ concept_count: 9276
 - [Linked Data Consumption](concepts/linked-data-consumption.md) — `urn:ngm:class:linked-data-consumption`
 - [Linked Data Encoder](concepts/linked-data-encoder.md) — `urn:ngm:class:linked-data-encoder`
 - [Linked Data Platform](concepts/linked-data-platform.md) — `urn:ngm:class:linked-data-platform`
+- [Linked Data Platform Resource](concepts/linked-data-platform-resource.md) — `urn:ngm:class:linked-data-platform-resource`
 - [Linked Open Data](concepts/linked-open-data.md) — `urn:ngm:class:linked-open-data`
 - [Linux Foundation](concepts/linux-foundation.md) — `urn:ngm:class:linux-foundation`
 - [Linux Kernel](concepts/linux-kernel.md) — `urn:ngm:class:linux-kernel`
@@ -4789,9 +5083,13 @@ concept_count: 9276
 - [Liveness Detection](concepts/liveness-detection.md) — `urn:ngm:class:liveness-detection`
 - [Liverpool Smart Cities](concepts/liverpool-smart-cities.md) — `urn:ngm:class:liverpool-smart-cities`
 - [LLM Agents](concepts/llm-agents.md) — `urn:ngm:class:llm-agents`
+- [LLM Application](concepts/llm-application.md) — `urn:ngm:class:llm-application`
+- [LLM Application Engineering](concepts/llm-application-engineering.md) — `urn:ngm:class:llm-application-engineering`
 - [LLM Application Framework](concepts/llm-application-framework.md) — `urn:ngm:class:llm-application-framework`
+- [LLM Capability](concepts/llm-capability.md) — `urn:ngm:class:llm-capability`
 - [LLM Evaluation](concepts/llm-evaluation.md) — `urn:ngm:class:llm-evaluation`
 - [LLM Orchestration](concepts/llm-orchestration.md) — `urn:ngm:class:llm-orchestration`
+- [LLM-Powered Tool](concepts/llm-powered-tool.md) — `urn:ngm:class:llm-powered-tool`
 - [LLM Token Expenditure Index](concepts/llm-token-expenditure-index.md) — `urn:ngm:class:llm-token-expenditure-index`
 - [LND](concepts/lnd.md) — `urn:ngm:class:lnd`
 - [LNP-BP Standards Association](concepts/lnp-bp-standards-association.md) — `urn:ngm:class:lnp-bp-standards-association`
@@ -4803,6 +5101,7 @@ concept_count: 9276
 - [Local Area Network](concepts/local-area-network.md) — `urn:ngm:class:local-area-network`
 - [Local Explanation](concepts/local-explanation.md) — `urn:ngm:class:local-explanation`
 - [Local-First Software](concepts/local-first-software.md) — `urn:ngm:class:local-first-software`
+- [Local Image Generation Interface](concepts/local-image-generation-interface.md) — `urn:ngm:class:local-image-generation-interface`
 - [Local LLM Runtime Platform](concepts/local-llm-runtime-platform.md) — `urn:ngm:class:local-llm-runtime-platform`
 - [Local Model](concepts/local-model.md) — `urn:ngm:class:local-model`
 - [Local Planner](concepts/local-planner.md) — `urn:ngm:class:local-planner`
@@ -4915,12 +5214,15 @@ concept_count: 9276
 - [Magnetotail](concepts/magnetotail.md) — `urn:ngm:class:magnetotail`
 - [Main-sequence Star](concepts/main-sequence-star.md) — `urn:ngm:class:main-sequence-star`
 - [Mainframe Computing](concepts/mainframe-computing.md) — `urn:ngm:class:mainframe-computing`
+- [Maintenance Strategy](concepts/maintenance-strategy.md) — `urn:ngm:class:maintenance-strategy`
 - [Majority Voting](concepts/majority-voting.md) — `urn:ngm:class:majority-voting`
 - [Make-to-Order](concepts/make-to-order.md) — `urn:ngm:class:make-to-order`
 - [Make-to-Stock](concepts/make-to-stock.md) — `urn:ngm:class:make-to-stock`
 - [MakerDAO](concepts/maker-dao.md) — `urn:ngm:class:maker-dao`
 - [Making Available](concepts/making-available.md) — `urn:ngm:class:making-available`
 - [Malware](concepts/malware.md) — `urn:ngm:class:malware`
+- [Managed Service](concepts/managed-service.md) — `urn:ngm:class:managed-service`
+- [Management Science](concepts/management-science.md) — `urn:ngm:class:management-science`
 - [Manchester](concepts/manchester.md) — `urn:ngm:class:manchester`
 - [Manchester Tech Cluster](concepts/manchester-tech-cluster.md) — `urn:ngm:class:manchester-tech-cluster`
 - [Mango Markets](concepts/mango-markets.md) — `urn:ngm:class:mango-markets`
@@ -4934,6 +5236,7 @@ concept_count: 9276
 - [Manufacturing Automation](concepts/manufacturing-automation.md) — `urn:ngm:class:manufacturing-automation`
 - [Manufacturing Execution System](concepts/manufacturing-execution-system.md) — `urn:ngm:class:manufacturing-execution-system`
 - [Manufacturing Process](concepts/manufacturing-process.md) — `urn:ngm:class:manufacturing-process`
+- [Manufacturing Product](concepts/manufacturing-product.md) — `urn:ngm:class:manufacturing-product`
 - [Manufacturing Resource Planning](concepts/manufacturing-resource-planning.md) — `urn:ngm:class:manufacturing-resource-planning`
 - [Map Projection](concepts/map-projection.md) — `urn:ngm:class:map-projection`
 - [Maple Finance](concepts/maple-finance.md) — `urn:ngm:class:maple-finance`
@@ -4958,6 +5261,7 @@ concept_count: 9276
 - [Market Making](concepts/market-making.md) — `urn:ngm:class:market-making`
 - [Market Manipulation](concepts/market-manipulation.md) — `urn:ngm:class:market-manipulation`
 - [Market Microstructure](concepts/market-microstructure.md) — `urn:ngm:class:market-microstructure`
+- [Market Regulation](concepts/market-regulation.md) — `urn:ngm:class:market-regulation`
 - [Market Risk](concepts/market-risk.md) — `urn:ngm:class:market-risk`
 - [Market Surveillance](concepts/market-surveillance.md) — `urn:ngm:class:market-surveillance`
 - [Market Surveillance Authority](concepts/market-surveillance-authority.md) — `urn:ngm:class:market-surveillance-authority`
@@ -4965,6 +5269,7 @@ concept_count: 9276
 - [Marketplace Integration](concepts/marketplace-integration.md) — `urn:ngm:class:marketplace-integration`
 - [Markov Chain](concepts/markov-chain.md) — `urn:ngm:class:markov-chain`
 - [Markov Chain Monte Carlo](concepts/markov-chain-monte-carlo.md) — `urn:ngm:class:markov-chain-monte-carlo`
+- [Markov Chain Property](concepts/markov-chain-property.md) — `urn:ngm:class:markov-chain-property`
 - [Markov Decision Process](concepts/markov-decision-process.md) — `urn:ngm:class:markov-decision-process`
 - [Mars Orbit Environment](concepts/mars-orbit-environment.md) — `urn:ngm:class:mars-orbit-environment`
 - [Mars Orbit Radiation Environment](concepts/mars-orbit-radiation-environment.md) — `urn:ngm:class:mars-orbit-radiation-environment`
@@ -4991,19 +5296,26 @@ concept_count: 9276
 - [MaterialX](concepts/material-x.md) — `urn:ngm:class:material-x`
 - [Materiality Assessment](concepts/materiality-assessment.md) — `urn:ngm:class:materiality-assessment`
 - [Math Library](concepts/math-library.md) — `urn:ngm:class:math-library`
+- [Mathematical Analysis](concepts/mathematical-analysis.md) — `urn:ngm:class:mathematical-analysis`
+- [Mathematical Biology](concepts/mathematical-biology.md) — `urn:ngm:class:mathematical-biology`
 - [Mathematical Foundations](concepts/mathematical-foundations.md) — `urn:ngm:class:mathematical-foundations`
+- [Mathematical Function](concepts/mathematical-function.md) — `urn:ngm:class:mathematical-function`
 - [Mathematical Hard Problems](concepts/mathematical-hard-problems.md) — `urn:ngm:class:mathematical-hard-problems`
+- [Mathematical Identity](concepts/mathematical-identity.md) — `urn:ngm:class:mathematical-identity`
 - [Mathematical Logic](concepts/mathematical-logic.md) — `urn:ngm:class:mathematical-logic`
 - [Mathematical Model](concepts/mathematical-model.md) — `urn:ngm:class:mathematical-model`
+- [Mathematical Operation](concepts/mathematical-operation.md) — `urn:ngm:class:mathematical-operation`
 - [Mathematical Optimisation](concepts/mathematical-optimisation.md) — `urn:ngm:class:mathematical-optimisation`
 - [Mathematical Reasoning](concepts/mathematical-reasoning.md) — `urn:ngm:class:mathematical-reasoning`
 - [Mathematical Science](concepts/mathematical-science.md) — `urn:ngm:class:mathematical-science`
+- [Mathematical Statistics](concepts/mathematical-statistics.md) — `urn:ngm:class:mathematical-statistics`
 - [Mathematics](concepts/mathematics.md) — `urn:ngm:class:mathematics`
 - [Matplotlib Inline Visualisation Pattern](concepts/matplotlib-inline-visualisation-pattern.md) — `urn:ngm:class:matplotlib-inline-visualisation-pattern`
 - [Matrix Factorisation](concepts/matrix-factorisation.md) — `urn:ngm:class:matrix-factorisation`
 - [Matrix Multiplication](concepts/matrix-multiplication.md) — `urn:ngm:class:matrix-multiplication`
 - [Matrix Protocol](concepts/matrix-protocol.md) — `urn:ngm:class:matrix-protocol`
 - [Matter Protocol](concepts/matter-protocol.md) — `urn:ngm:class:matter-protocol`
+- [Maturity Model](concepts/maturity-model.md) — `urn:ngm:class:maturity-model`
 - [Maximum Likelihood Estimation](concepts/maximum-likelihood-estimation.md) — `urn:ngm:class:maximum-likelihood-estimation`
 - [Maximum Sequence Length](concepts/maximum-sequence-length.md) — `urn:ngm:class:maximum-sequence-length`
 - [Maximum Valid Data Value](concepts/maximum-valid-data-value.md) — `urn:ngm:class:maximum-valid-data-value`
@@ -5017,20 +5329,26 @@ concept_count: 9276
 - [Measure Theory](concepts/measure-theory.md) — `urn:ngm:class:measure-theory`
 - [Measurement Accuracy](concepts/measurement-accuracy.md) — `urn:ngm:class:measurement-accuracy`
 - [Measurement Bias](concepts/measurement-bias.md) — `urn:ngm:class:measurement-bias`
+- [Measurement Frameworks](concepts/measurement-frameworks.md) — `urn:ngm:class:measurement-frameworks`
 - [Measurement Instrument](concepts/measurement-instrument.md) — `urn:ngm:class:measurement-instrument`
 - [Measurement Methodology](concepts/measurement-methodology.md) — `urn:ngm:class:measurement-methodology`
 - [Measurement Offset](concepts/measurement-offset.md) — `urn:ngm:class:measurement-offset`
 - [Measurement Precision](concepts/measurement-precision.md) — `urn:ngm:class:measurement-precision`
 - [Measurement Scale Factor](concepts/measurement-scale-factor.md) — `urn:ngm:class:measurement-scale-factor`
 - [Measurement Scaling](concepts/measurement-scaling.md) — `urn:ngm:class:measurement-scaling`
+- [Measurement Theory](concepts/measurement-theory.md) — `urn:ngm:class:measurement-theory`
 - [Measurement Uncertainty](concepts/measurement-uncertainty.md) — `urn:ngm:class:measurement-uncertainty`
 - [Measurement Value](concepts/measurement-value.md) — `urn:ngm:class:measurement-value`
 - [Mecanum Wheel Robot](concepts/mecanum-wheel-robot.md) — `urn:ngm:class:mecanum-wheel-robot`
 - [Mechanical Component](concepts/mechanical-component.md) — `urn:ngm:class:mechanical-component`
 - [Mechanical Interface](concepts/mechanical-interface.md) — `urn:ngm:class:mechanical-interface`
 - [Mechanical Load](concepts/mechanical-load.md) — `urn:ngm:class:mechanical-load`
+- [Mechanical Transducer](concepts/mechanical-transducer.md) — `urn:ngm:class:mechanical-transducer`
 - [Mechanism Design](concepts/mechanism-design.md) — `urn:ngm:class:mechanism-design`
 - [Mechanistic Interpretability](concepts/mechanistic-interpretability.md) — `urn:ngm:class:mechanistic-interpretability`
+- [Mechatronic Component](concepts/mechatronic-component.md) — `urn:ngm:class:mechatronic-component`
+- [Mechatronic System](concepts/mechatronic-system.md) — `urn:ngm:class:mechatronic-system`
+- [Mechatronics](concepts/mechatronics.md) — `urn:ngm:class:mechatronics`
 - [MediLedger](concepts/medi-ledger.md) — `urn:ngm:class:medi-ledger`
 - [Media Authentication](concepts/media-authentication.md) — `urn:ngm:class:media-authentication`
 - [Media Authenticity](concepts/media-authenticity.md) — `urn:ngm:class:media-authenticity`
@@ -5038,6 +5356,7 @@ concept_count: 9276
 - [Media Library](concepts/media-library.md) — `urn:ngm:class:media-library`
 - [Media Production](concepts/media-production.md) — `urn:ngm:class:media-production`
 - [Media Richness Theory](concepts/media-richness-theory.md) — `urn:ngm:class:media-richness-theory`
+- [Media Security](concepts/media-security.md) — `urn:ngm:class:media-security`
 - [Media Theory](concepts/media-theory.md) — `urn:ngm:class:media-theory`
 - [Mediation](concepts/mediation.md) — `urn:ngm:class:mediation`
 - [Medical AI](concepts/medical-ai.md) — `urn:ngm:class:medical-ai`
@@ -5055,7 +5374,9 @@ concept_count: 9276
 - [Mediterranean Shipping Company](concepts/mediterranean-shipping-company.md) — `urn:ngm:class:mediterranean-shipping-company`
 - [Medium Earth Orbit](concepts/medium-earth-orbit.md) — `urn:ngm:class:medium-earth-orbit`
 - [Meeting AI Assistant](concepts/meeting-ai-assistant.md) — `urn:ngm:class:meeting-ai-assistant`
+- [Meeting Documentation](concepts/meeting-documentation.md) — `urn:ngm:class:meeting-documentation`
 - [Meeting Recording](concepts/meeting-recording.md) — `urn:ngm:class:meeting-recording`
+- [Meeting Support Tools](concepts/meeting-support-tools.md) — `urn:ngm:class:meeting-support-tools`
 - [Meeting Transcription](concepts/meeting-transcription.md) — `urn:ngm:class:meeting-transcription`
 - [Megatron-LM](concepts/megatron-lm.md) — `urn:ngm:class:megatron-lm`
 - [Mel-Spectrogram](concepts/mel-spectrogram.md) — `urn:ngm:class:mel-spectrogram`
@@ -5075,6 +5396,7 @@ concept_count: 9276
 - [Mental Health Monitoring](concepts/mental-health-monitoring.md) — `urn:ngm:class:mental-health-monitoring`
 - [Mental Model](concepts/mental-model.md) — `urn:ngm:class:mental-model`
 - [Mentions and Notifications](concepts/mentions-and-notifications.md) — `urn:ngm:class:mentions-and-notifications`
+- [Mergeable Data Type](concepts/mergeable-data-type.md) — `urn:ngm:class:mergeable-data-type`
 - [Meridian](concepts/meridian.md) — `urn:ngm:class:meridian`
 - [Merkle DAG](concepts/merkle-dag.md) — `urn:ngm:class:merkle-dag`
 - [Merkle-Damgard Construction](concepts/merkle-damgard-construction.md) — `urn:ngm:class:merkle-damgard-construction`
@@ -5196,6 +5518,7 @@ concept_count: 9276
 - [Mining Pool](concepts/mining-pool.md) — `urn:ngm:class:mining-pool`
 - [Mining Reward](concepts/mining-reward.md) — `urn:ngm:class:mining-reward`
 - [MiniZinc](concepts/minizinc.md) — `urn:ngm:class:minizinc`
+- [Minkowski Distance](concepts/minkowski-distance.md) — `urn:ngm:class:minkowski-distance`
 - [Mint-Burn Mechanism](concepts/mint-burn-mechanism.md) — `urn:ngm:class:mint-burn-mechanism`
 - [Minting](concepts/minting.md) — `urn:ngm:class:minting`
 - [Mipmap](concepts/mipmap.md) — `urn:ngm:class:mipmap`
@@ -5224,14 +5547,17 @@ concept_count: 9276
 - [MMLU](concepts/mmlu.md) — `urn:ngm:class:mmlu`
 - [MMPose](concepts/mmpose.md) — `urn:ngm:class:mmpose`
 - [Mob Programming](concepts/mob-programming.md) — `urn:ngm:class:mob-programming`
+- [Mobile Application](concepts/mobile-application.md) — `urn:ngm:class:mobile-application`
 - [Mobile Broadband](concepts/mobile-broadband.md) — `urn:ngm:class:mobile-broadband`
 - [Mobile Computing](concepts/mobile-computing.md) — `urn:ngm:class:mobile-computing`
 - [Mobile Edge Computing](concepts/mobile-edge-computing.md) — `urn:ngm:class:mobile-edge-computing`
 - [Mobile Manipulation](concepts/mobile-manipulation.md) — `urn:ngm:class:mobile-manipulation`
 - [Mobile Manipulator](concepts/mobile-manipulator.md) — `urn:ngm:class:mobile-manipulator`
 - [Mobile Robot](concepts/mobile-robot.md) — `urn:ngm:class:mobile-robot`
+- [Mobile Robot Navigation](concepts/mobile-robot-navigation.md) — `urn:ngm:class:mobile-robot-navigation`
 - [Mobile Robot Platform](concepts/mobile-robot-platform.md) — `urn:ngm:class:mobile-robot-platform`
 - [Mobile Robotics](concepts/mobile-robotics.md) — `urn:ngm:class:mobile-robotics`
+- [Modal Logic](concepts/modal-logic.md) — `urn:ngm:class:modal-logic`
 - [Modal Shift](concepts/modal-shift.md) — `urn:ngm:class:modal-shift`
 - [Modality-Specific Encoder](concepts/modality-specific-encoder.md) — `urn:ngm:class:modality-specific-encoder`
 - [Model](concepts/model.md) — `urn:ngm:class:model`
@@ -5301,7 +5627,10 @@ concept_count: 9276
 - [Momentum Management](concepts/momentum-management.md) — `urn:ngm:class:momentum-management`
 - [Momentum Wheel](concepts/momentum-wheel.md) — `urn:ngm:class:momentum-wheel`
 - [Monero](concepts/monero.md) — `urn:ngm:class:monero`
+- [Monetary Law](concepts/monetary-law.md) — `urn:ngm:class:monetary-law`
+- [Monetary Metal](concepts/monetary-metal.md) — `urn:ngm:class:monetary-metal`
 - [Monetary Policy](concepts/monetary-policy.md) — `urn:ngm:class:monetary-policy`
+- [Monetary Policy Framework](concepts/monetary-policy-framework.md) — `urn:ngm:class:monetary-policy-framework`
 - [Monetary Policy Implementation](concepts/monetary-policy-implementation.md) — `urn:ngm:class:monetary-policy-implementation`
 - [Monetary Policy Transmission](concepts/monetary-policy-transmission.md) — `urn:ngm:class:monetary-policy-transmission`
 - [Monetary Sovereignty](concepts/monetary-sovereignty.md) — `urn:ngm:class:monetary-sovereignty`
@@ -5317,6 +5646,7 @@ concept_count: 9276
 - [Monolithic Ai](concepts/monolithic-ai.md) — `urn:ngm:class:monolithic-ai`
 - [Monolithic Architecture](concepts/monolithic-architecture.md) — `urn:ngm:class:monolithic-architecture`
 - [Monopropellant Propulsion](concepts/monopropellant-propulsion.md) — `urn:ngm:class:monopropellant-propulsion`
+- [Monotone Data Structure](concepts/monotone-data-structure.md) — `urn:ngm:class:monotone-data-structure`
 - [Monte Carlo Integration](concepts/monte-carlo-integration.md) — `urn:ngm:class:monte-carlo-integration`
 - [Monte Carlo Localization](concepts/monte-carlo-localization.md) — `urn:ngm:class:monte-carlo-localization`
 - [Monte Carlo Methods](concepts/monte-carlo-methods.md) — `urn:ngm:class:monte-carlo-methods`
@@ -5326,8 +5656,10 @@ concept_count: 9276
 - [Motion Capture](concepts/motion-capture.md) — `urn:ngm:class:motion-capture`
 - [Motion Capture Rig](concepts/motion-capture-rig.md) — `urn:ngm:class:motion-capture-rig`
 - [Motion Control](concepts/motion-control.md) — `urn:ngm:class:motion-control`
+- [Motion Control Device](concepts/motion-control-device.md) — `urn:ngm:class:motion-control-device`
 - [Motion Estimation](concepts/motion-estimation.md) — `urn:ngm:class:motion-estimation`
 - [Motion Markers](concepts/motion-markers.md) — `urn:ngm:class:motion-markers`
+- [Motion Mathematics](concepts/motion-mathematics.md) — `urn:ngm:class:motion-mathematics`
 - [Motion Model](concepts/motion-model.md) — `urn:ngm:class:motion-model`
 - [Motion Planning](concepts/motion-planning.md) — `urn:ngm:class:motion-planning`
 - [Motion Solver Software](concepts/motion-solver-software.md) — `urn:ngm:class:motion-solver-software`
@@ -5374,7 +5706,10 @@ concept_count: 9276
 - [Multi-Model Orchestration](concepts/multi-model-orchestration.md) — `urn:ngm:class:multi-model-orchestration`
 - [Multi-Model Routing](concepts/multi-model-routing.md) — `urn:ngm:class:multi-model-routing`
 - [Multi Objective Optimisation](concepts/multi-objective-optimisation.md) — `urn:ngm:class:multi-objective-optimisation`
+- [Multi-Organisation Database](concepts/multi-organisation-database.md) — `urn:ngm:class:multi-organisation-database`
+- [Multi-Party Agreement](concepts/multi-party-agreement.md) — `urn:ngm:class:multi-party-agreement`
 - [Multi-Party Computation](concepts/multi-party-computation.md) — `urn:ngm:class:multi-party-computation`
+- [Multi-Party Database](concepts/multi-party-database.md) — `urn:ngm:class:multi-party-database`
 - [Multi Party Royalties](concepts/multi-party-royalties.md) — `urn:ngm:class:multi-party-royalties`
 - [Multi Party Transactions](concepts/multi-party-transactions.md) — `urn:ngm:class:multi-party-transactions`
 - [Multi-Robot Coordination](concepts/multi-robot-coordination.md) — `urn:ngm:class:multi-robot-coordination`
@@ -5441,6 +5776,7 @@ concept_count: 9276
 - [National Competitiveness](concepts/national-competitiveness.md) — `urn:ngm:class:national-competitiveness`
 - [National Income](concepts/national-income.md) — `urn:ngm:class:national-income`
 - [National Security](concepts/national-security.md) — `urn:ngm:class:national-security`
+- [National Security Capability](concepts/national-security-capability.md) — `urn:ngm:class:national-security-capability`
 - [National Sovereign AI Procurement Initiative](concepts/national-sovereign-ai-procurement-initiative.md) — `urn:ngm:class:national-sovereign-ai-procurement-initiative`
 - [Native Audio Generation](concepts/native-audio-generation.md) — `urn:ngm:class:native-audio-generation`
 - [Native Token](concepts/native-token.md) — `urn:ngm:class:native-token`
@@ -5503,6 +5839,9 @@ concept_count: 9276
 - [Network Theory](concepts/network-theory.md) — `urn:ngm:class:network-theory`
 - [Network Topology](concepts/network-topology.md) — `urn:ngm:class:network-topology`
 - [Network Transport](concepts/network-transport.md) — `urn:ngm:class:network-transport`
+- [Networked Embedded Systems](concepts/networked-embedded-systems.md) — `urn:ngm:class:networked-embedded-systems`
+- [Networked Resource](concepts/networked-resource.md) — `urn:ngm:class:networked-resource`
+- [Networked Systems](concepts/networked-systems.md) — `urn:ngm:class:networked-systems`
 - [Networking](concepts/networking.md) — `urn:ngm:class:networking`
 - [Networking Layer](concepts/networking-layer.md) — `urn:ngm:class:networking-layer`
 - [Networking Standard](concepts/networking-standard.md) — `urn:ngm:class:networking-standard`
@@ -5512,6 +5851,7 @@ concept_count: 9276
 - [Neural Architecture Search](concepts/neural-architecture-search.md) — `urn:ngm:class:neural-architecture-search`
 - [Neural Audio Codec](concepts/neural-audio-codec.md) — `urn:ngm:class:neural-audio-codec`
 - [Neural Audio Enhancement](concepts/neural-audio-enhancement.md) — `urn:ngm:class:neural-audio-enhancement`
+- [Neural Image Processing](concepts/neural-image-processing.md) — `urn:ngm:class:neural-image-processing`
 - [Neural Information Retrieval](concepts/neural-information-retrieval.md) — `urn:ngm:class:neural-information-retrieval`
 - [Neural Interface](concepts/neural-interface.md) — `urn:ngm:class:neural-interface`
 - [Neural Machine Translation](concepts/neural-machine-translation.md) — `urn:ngm:class:neural-machine-translation`
@@ -5533,12 +5873,14 @@ concept_count: 9276
 - [Neuroimaging](concepts/neuroimaging.md) — `urn:ngm:class:neuroimaging`
 - [Neuromorphic Chip](concepts/neuromorphic-chip.md) — `urn:ngm:class:neuromorphic-chip`
 - [Neuromorphic Computing](concepts/neuromorphic-computing.md) — `urn:ngm:class:neuromorphic-computing`
+- [Neuroprosthetic System](concepts/neuroprosthetic-system.md) — `urn:ngm:class:neuroprosthetic-system`
 - [Neuroscience](concepts/neuroscience.md) — `urn:ngm:class:neuroscience`
 - [Neutron Star](concepts/neutron-star.md) — `urn:ngm:class:neutron-star`
 - [Newcastle](concepts/newcastle.md) — `urn:ngm:class:newcastle`
 - [Newcastle AI & Health Innovation](concepts/newcastle-ai-and-health-innovation.md) — `urn:ngm:class:newcastle-ai-and-health-innovation`
 - [Newsvendor Model](concepts/newsvendor-model.md) — `urn:ngm:class:newsvendor-model`
 - [Newton-Euler Dynamics](concepts/newton-euler-dynamics.md) — `urn:ngm:class:newton-euler-dynamics`
+- [Next Generation Mobile](concepts/next-generation-mobile.md) — `urn:ngm:class:next-generation-mobile`
 - [Next Token Prediction](concepts/next-token-prediction.md) — `urn:ngm:class:next-token-prediction`
 - [NFT](concepts/nft.md) — `urn:ngm:class:nft`
 - [NFT Marketplace](concepts/nft-marketplace.md) — `urn:ngm:class:nft-marketplace`
@@ -5569,6 +5911,7 @@ concept_count: 9276
 - [NIST SP 800-63](concepts/nist-sp-800-63.md) — `urn:ngm:class:nist-sp-800-63`
 - [NLPTask](concepts/nlptask.md) — `urn:ngm:class:nlptask`
 - [No-Code AI Development](concepts/no-code-ai-development.md) — `urn:ngm:class:no-code-ai-development`
+- [No-Code Platform](concepts/no-code-platform.md) — `urn:ngm:class:no-code-platform`
 - [Nodal Precession](concepts/nodal-precession.md) — `urn:ngm:class:nodal-precession`
 - [Node](concepts/node.md) — `urn:ngm:class:node`
 - [Node-Based Diffusion Pipeline Interface](concepts/node-based-diffusion-pipeline-interface.md) — `urn:ngm:class:node-based-diffusion-pipeline-interface`
@@ -5597,15 +5940,21 @@ concept_count: 9276
 - [Non-Custodial Wallet](concepts/non-custodial-wallet.md) — `urn:ngm:class:non-custodial-wallet`
 - [Non-Destructive Editing](concepts/non-destructive-editing.md) — `urn:ngm:class:non-destructive-editing`
 - [Non-Discrimination](concepts/non-discrimination.md) — `urn:ngm:class:non-discrimination`
+- [Non-Financial Reporting](concepts/non-financial-reporting.md) — `urn:ngm:class:non-financial-reporting`
+- [Non-Functional Requirement](concepts/non-functional-requirement.md) — `urn:ngm:class:non-functional-requirement`
 - [Non Genesis Block](concepts/non-genesis-block.md) — `urn:ngm:class:non-genesis-block`
 - [Non Interactive Proof](concepts/non-interactive-proof.md) — `urn:ngm:class:non-interactive-proof`
 - [Non Linear Narrative](concepts/non-linear-narrative.md) — `urn:ngm:class:non-linear-narrative`
 - [Non Linear Storytelling](concepts/non-linear-storytelling.md) — `urn:ngm:class:non-linear-storytelling`
 - [Non Maximum Suppression](concepts/non-maximum-suppression.md) — `urn:ngm:class:non-maximum-suppression`
+- [Non-Monotonic Reasoning](concepts/non-monotonic-reasoning.md) — `urn:ngm:class:non-monotonic-reasoning`
 - [Non Player Character](concepts/non-player-character.md) — `urn:ngm:class:non-player-character`
+- [Non-Reductive Property](concepts/non-reductive-property.md) — `urn:ngm:class:non-reductive-property`
 - [Non-Repudiation](concepts/non-repudiation.md) — `urn:ngm:class:non-repudiation`
 - [Non Volatile Memory](concepts/non-volatile-memory.md) — `urn:ngm:class:non-volatile-memory`
 - [Nonce](concepts/nonce.md) — `urn:ngm:class:nonce`
+- [Nonholonomic Robot](concepts/nonholonomic-robot.md) — `urn:ngm:class:nonholonomic-robot`
+- [Nonparametric Filter](concepts/nonparametric-filter.md) — `urn:ngm:class:nonparametric-filter`
 - [Nonverbal Communication](concepts/nonverbal-communication.md) — `urn:ngm:class:nonverbal-communication`
 - [Normal Map](concepts/normal-map.md) — `urn:ngm:class:normal-map`
 - [Normal Mapping](concepts/normal-mapping.md) — `urn:ngm:class:normal-mapping`
@@ -5614,6 +5963,7 @@ concept_count: 9276
 - [Normalised Difference Water Index](concepts/normalised-difference-water-index.md) — `urn:ngm:class:normalised-difference-water-index`
 - [Normalising Flow](concepts/normalising-flow.md) — `urn:ngm:class:normalising-flow`
 - [Normalized Data State](concepts/normalized-data-state.md) — `urn:ngm:class:normalized-data-state`
+- [Normative Framework](concepts/normative-framework.md) — `urn:ngm:class:normative-framework`
 - [North England Innovation Corridor](concepts/north-england-innovation-corridor.md) — `urn:ngm:class:north-england-innovation-corridor`
 - [Northern Powerhouse](concepts/northern-powerhouse.md) — `urn:ngm:class:northern-powerhouse`
 - [NoSQL Database](concepts/nosql-database.md) — `urn:ngm:class:nosql-database`
@@ -5682,6 +6032,7 @@ concept_count: 9276
 - [Ofcom](concepts/ofcom.md) — `urn:ngm:class:ofcom`
 - [OFDM](concepts/ofdm.md) — `urn:ngm:class:ofdm`
 - [Off Chain Governance](concepts/off-chain-governance.md) — `urn:ngm:class:off-chain-governance`
+- [Off-Chain Protocol](concepts/off-chain-protocol.md) — `urn:ngm:class:off-chain-protocol`
 - [Off-Chain Scaling](concepts/off-chain-scaling.md) — `urn:ngm:class:off-chain-scaling`
 - [Off-nadir Angle](concepts/off-nadir-angle.md) — `urn:ngm:class:off-nadir-angle`
 - [Offline Operation](concepts/offline-operation.md) — `urn:ngm:class:offline-operation`
@@ -5723,6 +6074,7 @@ concept_count: 9276
 - [Onfido](concepts/onfido.md) — `urn:ngm:class:onfido`
 - [Onion Routing](concepts/onion-routing.md) — `urn:ngm:class:onion-routing`
 - [Online Certificate Status Protocol](concepts/online-certificate-status-protocol.md) — `urn:ngm:class:online-certificate-status-protocol`
+- [Online Harm](concepts/online-harm.md) — `urn:ngm:class:online-harm`
 - [Online Identity](concepts/online-identity.md) — `urn:ngm:class:online-identity`
 - [Online Learning](concepts/online-learning.md) — `urn:ngm:class:online-learning`
 - [Online Safety](concepts/online-safety.md) — `urn:ngm:class:online-safety`
@@ -5784,6 +6136,7 @@ concept_count: 9276
 - [Open-Source Intelligence](concepts/open-source-intelligence.md) — `urn:ngm:class:open-source-intelligence`
 - [Open Source Licence](concepts/open-source-licence.md) — `urn:ngm:class:open-source-licence`
 - [Open-Source LLMs](concepts/open-source-llms.md) — `urn:ngm:class:open-source-llms`
+- [Open Source ML Framework](concepts/open-source-ml-framework.md) — `urn:ngm:class:open-source-ml-framework`
 - [Open Source Monetization](concepts/open-source-monetization.md) — `urn:ngm:class:open-source-monetization`
 - [Open Source Social Immersive Space](concepts/open-source-social-immersive-space.md) — `urn:ngm:class:open-source-social-immersive-space`
 - [Open Source Software](concepts/open-source-software.md) — `urn:ngm:class:open-source-software`
@@ -5816,6 +6169,7 @@ concept_count: 9276
 - [OpenReview](concepts/openreview.md) — `urn:ngm:class:openreview`
 - [OpenVINO](concepts/openvino.md) — `urn:ngm:class:openvino`
 - [Operating System](concepts/operating-system.md) — `urn:ngm:class:operating-system`
+- [Operational AI](concepts/operational-ai.md) — `urn:ngm:class:operational-ai`
 - [Operational Efficiency](concepts/operational-efficiency.md) — `urn:ngm:class:operational-efficiency`
 - [Operational Layer](concepts/operational-layer.md) — `urn:ngm:class:operational-layer`
 - [Operational Resilience](concepts/operational-resilience.md) — `urn:ngm:class:operational-resilience`
@@ -5831,6 +6185,8 @@ concept_count: 9276
 - [Optical Flow](concepts/optical-flow.md) — `urn:ngm:class:optical-flow`
 - [Optical Instrument](concepts/optical-instrument.md) — `urn:ngm:class:optical-instrument`
 - [Optical Remote Sensing](concepts/optical-remote-sensing.md) — `urn:ngm:class:optical-remote-sensing`
+- [Optical Representation](concepts/optical-representation.md) — `urn:ngm:class:optical-representation`
+- [Optical See-Through HMD](concepts/optical-see-through-hmd.md) — `urn:ngm:class:optical-see-through-hmd`
 - [Optical Sensor Array](concepts/optical-sensor-array.md) — `urn:ngm:class:optical-sensor-array`
 - [Optical Sensors](concepts/optical-sensors.md) — `urn:ngm:class:optical-sensors`
 - [Optical Space Communication](concepts/optical-space-communication.md) — `urn:ngm:class:optical-space-communication`
@@ -5882,12 +6238,17 @@ concept_count: 9276
 - [Ordinals](concepts/ordinals.md) — `urn:ngm:class:ordinals`
 - [Ordinary Differential Equation](concepts/ordinary-differential-equation.md) — `urn:ngm:class:ordinary-differential-equation`
 - [Organisational Agent](concepts/organisational-agent.md) — `urn:ngm:class:organisational-agent`
+- [Organisational Framework](concepts/organisational-framework.md) — `urn:ngm:class:organisational-framework`
+- [Organisational Governance](concepts/organisational-governance.md) — `urn:ngm:class:organisational-governance`
 - [Organisational Layer](concepts/organisational-layer.md) — `urn:ngm:class:organisational-layer`
 - [Organisational Learning](concepts/organisational-learning.md) — `urn:ngm:class:organisational-learning`
+- [Organisational Pattern](concepts/organisational-pattern.md) — `urn:ngm:class:organisational-pattern`
 - [Organisational Resilience](concepts/organisational-resilience.md) — `urn:ngm:class:organisational-resilience`
+- [Organisational Software](concepts/organisational-software.md) — `urn:ngm:class:organisational-software`
 - [Organisational Theory](concepts/organisational-theory.md) — `urn:ngm:class:organisational-theory`
 - [Organizational Change](concepts/organizational-change.md) — `urn:ngm:class:organizational-change`
 - [Origin Server](concepts/origin-server.md) — `urn:ngm:class:origin-server`
+- [ORQA](concepts/orqa.md) — `urn:ngm:class:orqa`
 - [Orthometric Height](concepts/orthometric-height.md) — `urn:ngm:class:orthometric-height`
 - [Orthorectification](concepts/orthorectification.md) — `urn:ngm:class:orthorectification`
 - [OSI Model](concepts/osi-model.md) — `urn:ngm:class:osi-model`
@@ -5912,6 +6273,7 @@ concept_count: 9276
 - [OWL Class Hierarchy](concepts/owl-class-hierarchy.md) — `urn:ngm:class:owl-class-hierarchy`
 - [Ownership and Freedom Distributed](concepts/ownership-and-freedom-distributed.md) — `urn:ngm:class:ownership-and-freedom-distributed`
 - [Ownership Record](concepts/ownership-record.md) — `urn:ngm:class:ownership-record`
+- [Ownership System](concepts/ownership-system.md) — `urn:ngm:class:ownership-system`
 - [Ownership Token](concepts/ownership-token.md) — `urn:ngm:class:ownership-token`
 - [Ownership Transfer](concepts/ownership-transfer.md) — `urn:ngm:class:ownership-transfer`
 - [Oxford Internet Institute](concepts/oxford-internet-institute.md) — `urn:ngm:class:oxford-internet-institute`
@@ -5923,6 +6285,7 @@ concept_count: 9276
 - [Packet Switching](concepts/packet-switching.md) — `urn:ngm:class:packet-switching`
 - [Paged Attention](concepts/paged-attention.md) — `urn:ngm:class:paged-attention`
 - [PageRank](concepts/pagerank.md) — `urn:ngm:class:pagerank`
+- [Pair Programming](concepts/pair-programming.md) — `urn:ngm:class:pair-programming`
 - [Pairwise Comparison](concepts/pairwise-comparison.md) — `urn:ngm:class:pairwise-comparison`
 - [Pairwise QF](concepts/pairwise-qf.md) — `urn:ngm:class:pairwise-qf`
 - [Pan-sharpening](concepts/pan-sharpening.md) — `urn:ngm:class:pan-sharpening`
@@ -5951,6 +6314,7 @@ concept_count: 9276
 - [Parametric Modeling](concepts/parametric-design-methodology-modeling.md) — `urn:ngm:class:parametric-design-methodology-modeling`
 - [Parametric Insurance](concepts/parametric-insurance.md) — `urn:ngm:class:parametric-insurance`
 - [Parametric Knowledge](concepts/parametric-knowledge.md) — `urn:ngm:class:parametric-knowledge`
+- [Parametric Model](concepts/parametric-model.md) — `urn:ngm:class:parametric-model`
 - [Parcel Carrier](concepts/parcel-carrier.md) — `urn:ngm:class:parcel-carrier`
 - [Parcel Locker](concepts/parcel-locker.md) — `urn:ngm:class:parcel-locker`
 - [Parental Controls](concepts/parental-controls.md) — `urn:ngm:class:parental-controls`
@@ -5975,6 +6339,7 @@ concept_count: 9276
 - [Pas 2060](concepts/pas-2060.md) — `urn:ngm:class:pas-2060`
 - [Passive Earth Observation Sensor](concepts/passive-earth-observation-sensor.md) — `urn:ngm:class:passive-earth-observation-sensor`
 - [Passive Income](concepts/passive-income.md) — `urn:ngm:class:passive-income`
+- [Passive Index Product](concepts/passive-index-product.md) — `urn:ngm:class:passive-index-product`
 - [Passive Remote Sensing](concepts/passive-remote-sensing.md) — `urn:ngm:class:passive-remote-sensing`
 - [Passive Thermal Control](concepts/passive-thermal-control.md) — `urn:ngm:class:passive-thermal-control`
 - [Passkey](concepts/passkey.md) — `urn:ngm:class:passkey`
@@ -6004,6 +6369,7 @@ concept_count: 9276
 - [Payment Channel Network](concepts/payment-channel-network.md) — `urn:ngm:class:payment-channel-network`
 - [Payment Gateway](concepts/payment-gateway.md) — `urn:ngm:class:payment-gateway`
 - [Payment Infrastructure](concepts/payment-infrastructure.md) — `urn:ngm:class:payment-infrastructure`
+- [Payment Instrument](concepts/payment-instrument.md) — `urn:ngm:class:payment-instrument`
 - [Payment Intent](concepts/payment-intent.md) — `urn:ngm:class:payment-intent`
 - [Payment Network](concepts/payment-network.md) — `urn:ngm:class:payment-network`
 - [Payment Preimage](concepts/payment-preimage.md) — `urn:ngm:class:payment-preimage`
@@ -6013,7 +6379,10 @@ concept_count: 9276
 - [Payment Routing](concepts/payment-routing.md) — `urn:ngm:class:payment-routing`
 - [Payment Settlement](concepts/payment-settlement.md) — `urn:ngm:class:payment-settlement`
 - [Payment System](concepts/payment-system.md) — `urn:ngm:class:payment-system`
+- [Payment System Standard](concepts/payment-system-standard.md) — `urn:ngm:class:payment-system-standard`
+- [Payment Systems Regulation](concepts/payment-systems-regulation.md) — `urn:ngm:class:payment-systems-regulation`
 - [Payment Token](concepts/payment-token.md) — `urn:ngm:class:payment-token`
+- [Payment Transparency Standard](concepts/payment-transparency-standard.md) — `urn:ngm:class:payment-transparency-standard`
 - [PBFT](concepts/pbft.md) — `urn:ngm:class:pbft`
 - [PCI-DSS](concepts/pci-dss.md) — `urn:ngm:class:pci-dss`
 - [PDDL](concepts/pddl.md) — `urn:ngm:class:pddl`
@@ -6023,6 +6392,7 @@ concept_count: 9276
 - [Peer Review](concepts/peer-review.md) — `urn:ngm:class:peer-review`
 - [Peer-to-Peer Energy Trading](concepts/peer-to-peer-energy-trading.md) — `urn:ngm:class:peer-to-peer-energy-trading`
 - [Peer-to-Peer Network](concepts/peer-to-peer-network.md) — `urn:ngm:class:peer-to-peer-network`
+- [Peer-to-Peer Network Protocol](concepts/peer-to-peer-network-protocol.md) — `urn:ngm:class:peer-to-peer-network-protocol`
 - [Peer To Peer Payment](concepts/peer-to-peer-payment.md) — `urn:ngm:class:peer-to-peer-payment`
 - [Peer-to-Peer Trading](concepts/peer-to-peer-trading.md) — `urn:ngm:class:peer-to-peer-trading`
 - [Peerto Peer Protocol](concepts/peerto-peer-protocol.md) — `urn:ngm:class:peerto-peer-protocol`
@@ -6036,6 +6406,8 @@ concept_count: 9276
 - [Perception Layer](concepts/perception-layer.md) — `urn:ngm:class:perception-layer`
 - [Perception Module](concepts/perception-module.md) — `urn:ngm:class:perception-module`
 - [Perception System](concepts/perception-system.md) — `urn:ngm:class:perception-system`
+- [Perception Transducer](concepts/perception-transducer.md) — `urn:ngm:class:perception-transducer`
+- [Perceptual Computing](concepts/perceptual-computing.md) — `urn:ngm:class:perceptual-computing`
 - [Perceptual Experience](concepts/perceptual-experience.md) — `urn:ngm:class:perceptual-experience`
 - [performance](concepts/performance.md) — `urn:ngm:class:performance`
 - [Performance Benchmarks](concepts/performance-benchmarks.md) — `urn:ngm:class:performance-benchmarks`
@@ -6050,12 +6422,15 @@ concept_count: 9276
 - [Perimeter Security](concepts/perimeter-security.md) — `urn:ngm:class:perimeter-security`
 - [Periodic Review Policy](concepts/periodic-review-policy.md) — `urn:ngm:class:periodic-review-policy`
 - [Permissioned Blockchain](concepts/permissioned-blockchain.md) — `urn:ngm:class:permissioned-blockchain`
+- [Permissioned Compute Artefact](concepts/permissioned-compute-artefact.md) — `urn:ngm:class:permissioned-compute-artefact`
 - [Permissioned Network](concepts/permissioned-network.md) — `urn:ngm:class:permissioned-network`
+- [Permissionless Asset](concepts/permissionless-asset.md) — `urn:ngm:class:permissionless-asset`
 - [Permissionless Blockchain](concepts/permissionless-blockchain.md) — `urn:ngm:class:permissionless-blockchain`
 - [Permissionless Innovation](concepts/permissionless-innovation.md) — `urn:ngm:class:permissionless-innovation`
 - [Permissionless Lending](concepts/permissionless-lending.md) — `urn:ngm:class:permissionless-lending`
 - [Permissionless Network](concepts/permissionless-network.md) — `urn:ngm:class:permissionless-network`
 - [Permissionless Participation](concepts/permissionless-participation.md) — `urn:ngm:class:permissionless-participation`
+- [Permissionless Protocol](concepts/permissionless-protocol.md) — `urn:ngm:class:permissionless-protocol`
 - [Permissionless Trading](concepts/permissionless-trading.md) — `urn:ngm:class:permissionless-trading`
 - [Perpetual Futures](concepts/perpetual-futures.md) — `urn:ngm:class:perpetual-futures`
 - [Perplexity AI Search Platform](concepts/perplexity-ai-search-platform.md) — `urn:ngm:class:perplexity-ai-search-platform`
@@ -6063,6 +6438,7 @@ concept_count: 9276
 - [Persistence Layer](concepts/persistence-layer.md) — `urn:ngm:class:persistence-layer`
 - [Persistent AR Placement](concepts/persistent-ar-placement.md) — `urn:ngm:class:persistent-ar-placement`
 - [Persistent Content Anchoring](concepts/persistent-content-anchoring.md) — `urn:ngm:class:persistent-content-anchoring`
+- [Persistent Data Store](concepts/persistent-data-store.md) — `urn:ngm:class:persistent-data-store`
 - [Persistent Identifier](concepts/persistent-identifier.md) — `urn:ngm:class:persistent-identifier`
 - [Persistent Memory](concepts/persistent-memory.md) — `urn:ngm:class:persistent-memory`
 - [Persistent Research Agent](concepts/persistent-research-agent.md) — `urn:ngm:class:persistent-research-agent`
@@ -6102,17 +6478,21 @@ concept_count: 9276
 - [Physical Network Hardware](concepts/physical-network-hardware.md) — `urn:ngm:class:physical-network-hardware`
 - [Physical Presence](concepts/physical-presence.md) — `urn:ngm:class:physical-presence`
 - [Physical Security](concepts/physical-security.md) — `urn:ngm:class:physical-security`
+- [Physical System](concepts/physical-system.md) — `urn:ngm:class:physical-system`
 - [Physical Virtual Registration](concepts/physical-virtual-registration.md) — `urn:ngm:class:physical-virtual-registration`
 - [Physically Based Rendering](concepts/physically-based-rendering.md) — `urn:ngm:class:physically-based-rendering`
 - [Physics-Based Animation](concepts/physics-based-animation.md) — `urn:ngm:class:physics-based-animation`
 - [Physics Engine](concepts/physics-engine.md) — `urn:ngm:class:physics-engine`
 - [Physics-Informed Neural Network](concepts/physics-informed-neural-network.md) — `urn:ngm:class:physics-informed-neural-network`
 - [Physics Material](concepts/physics-material.md) — `urn:ngm:class:physics-material`
+- [Physics Modelling](concepts/physics-modelling.md) — `urn:ngm:class:physics-modelling`
 - [Physics Simulation](concepts/physics-simulation.md) — `urn:ngm:class:physics-simulation`
 - [Physics Simulation Engine](concepts/physics-simulation-engine.md) — `urn:ngm:class:physics-simulation-engine`
+- [Physics Simulator](concepts/physics-simulator.md) — `urn:ngm:class:physics-simulator`
 - [Physiological Signal Processing](concepts/physiological-signal-processing.md) — `urn:ngm:class:physiological-signal-processing`
 - [Pick and Place](concepts/pick-and-place.md) — `urn:ngm:class:pick-and-place`
 - [PID Control](concepts/pid-control.md) — `urn:ngm:class:pid-control`
+- [PID Control Component](concepts/pid-control-component.md) — `urn:ngm:class:pid-control-component`
 - [Pid Controller](concepts/pid-controller.md) — `urn:ngm:class:pid-controller`
 - [Piezometer](concepts/piezometer.md) — `urn:ngm:class:piezometer`
 - [Pinecone](concepts/pinecone.md) — `urn:ngm:class:pinecone`
@@ -6155,9 +6535,11 @@ concept_count: 9276
 - [Plasmasphere](concepts/plasmasphere.md) — `urn:ngm:class:plasmasphere`
 - [Platform Accountability](concepts/platform-accountability.md) — `urn:ngm:class:platform-accountability`
 - [Platform As A Service](concepts/platform-as-a-service.md) — `urn:ngm:class:platform-as-a-service`
+- [Platform Decay](concepts/platform-decay.md) — `urn:ngm:class:platform-decay`
 - [Platform Economy](concepts/platform-economy.md) — `urn:ngm:class:platform-economy`
 - [Platform Engineering](concepts/platform-engineering.md) — `urn:ngm:class:platform-engineering`
 - [Platform Governance](concepts/platform-governance.md) — `urn:ngm:class:platform-governance`
+- [Platform Governance System](concepts/platform-governance-system.md) — `urn:ngm:class:platform-governance-system`
 - [Platform Independence](concepts/platform-independence.md) — `urn:ngm:class:platform-independence`
 - [Platform Layer](concepts/platform-layer.md) — `urn:ngm:class:platform-layer`
 - [Platform Middleware](concepts/platform-middleware.md) — `urn:ngm:class:platform-middleware`
@@ -6198,7 +6580,9 @@ concept_count: 9276
 - [Policy Framework](concepts/policy-framework.md) — `urn:ngm:class:policy-framework`
 - [Policy Gradient Methods](concepts/policy-gradient-methods.md) — `urn:ngm:class:policy-gradient-methods`
 - [Policy Information Point](concepts/policy-information-point.md) — `urn:ngm:class:policy-information-point`
+- [Policy Instrument](concepts/policy-instrument.md) — `urn:ngm:class:policy-instrument`
 - [Policy Layer](concepts/policy-layer.md) — `urn:ngm:class:policy-layer`
+- [Policy Learning](concepts/policy-learning.md) — `urn:ngm:class:policy-learning`
 - [Policy Optimisation](concepts/policy-optimisation.md) — `urn:ngm:class:policy-optimisation`
 - [Policy Simulation](concepts/policy-simulation.md) — `urn:ngm:class:policy-simulation`
 - [Policy Update Magnitude](concepts/policy-update-magnitude.md) — `urn:ngm:class:policy-update-magnitude`
@@ -6216,11 +6600,13 @@ concept_count: 9276
 - [Polynomial Commitment](concepts/polynomial-commitment.md) — `urn:ngm:class:polynomial-commitment`
 - [Polynomial Interpolation](concepts/polynomial-interpolation.md) — `urn:ngm:class:polynomial-interpolation`
 - [Pool Share](concepts/pool-share.md) — `urn:ngm:class:pool-share`
+- [Pooled Investment Vehicle](concepts/pooled-investment-vehicle.md) — `urn:ngm:class:pooled-investment-vehicle`
 - [Pooling Layer](concepts/pooling-layer.md) — `urn:ngm:class:pooling-layer`
 - [Population Health Management](concepts/population-health-management.md) — `urn:ngm:class:population-health-management`
 - [Port Congestion](concepts/port-congestion.md) — `urn:ngm:class:port-congestion`
 - [Portability](concepts/portability.md) — `urn:ngm:class:portability`
 - [Portable Document Format Standard](concepts/portable-document-format-standard.md) — `urn:ngm:class:portable-document-format-standard`
+- [Portable Execution Environment](concepts/portable-execution-environment.md) — `urn:ngm:class:portable-execution-environment`
 - [Portable Identity](concepts/portable-identity.md) — `urn:ngm:class:portable-identity`
 - [Portal System](concepts/portal-system.md) — `urn:ngm:class:portal-system`
 - [Portfolio Management](concepts/portfolio-management.md) — `urn:ngm:class:portfolio-management`
@@ -6264,6 +6650,7 @@ concept_count: 9276
 - [Power Usage Effectiveness](concepts/power-usage-effectiveness.md) — `urn:ngm:class:power-usage-effectiveness`
 - [Practitioner Learning Roadmap Backlog](concepts/practitioner-learning-roadmap-backlog.md) — `urn:ngm:class:practitioner-learning-roadmap-backlog`
 - [Practitioner Workflow Optimisation Heuristics](concepts/practitioner-workflow-optimisation-heuristics.md) — `urn:ngm:class:practitioner-workflow-optimisation-heuristics`
+- [Pragmatics](concepts/pragmatics.md) — `urn:ngm:class:pragmatics`
 - [Pre-deployment Evaluation](concepts/pre-deployment-evaluation.md) — `urn:ngm:class:pre-deployment-evaluation`
 - [Pre Production](concepts/pre-production.md) — `urn:ngm:class:pre-production`
 - [Pre Trained Language Model](concepts/pre-trained-language-model.md) — `urn:ngm:class:pre-trained-language-model`
@@ -6279,7 +6666,9 @@ concept_count: 9276
 - [Predicate Logic](concepts/predicate-logic.md) — `urn:ngm:class:predicate-logic`
 - [Prediction Markets](concepts/prediction-markets.md) — `urn:ngm:class:prediction-markets`
 - [Predictive Analytics](concepts/predictive-analytics.md) — `urn:ngm:class:predictive-analytics`
+- [Predictive Control](concepts/predictive-control.md) — `urn:ngm:class:predictive-control`
 - [Predictive Maintenance](concepts/predictive-maintenance.md) — `urn:ngm:class:predictive-maintenance`
+- [Predictive Model](concepts/predictive-model.md) — `urn:ngm:class:predictive-model`
 - [Predictive Modelling](concepts/predictive-modelling.md) — `urn:ngm:class:predictive-modelling`
 - [Predictive Personalization](concepts/predictive-personalization.md) — `urn:ngm:class:predictive-personalization`
 - [Predictive Processing](concepts/predictive-processing.md) — `urn:ngm:class:predictive-processing`
@@ -6298,6 +6687,7 @@ concept_count: 9276
 - [Presentation: Conclusion](concepts/presentation-concluding-synthesis-slide.md) — `urn:ngm:class:presentation-concluding-synthesis-slide`
 - [Presentation Exchange](concepts/presentation-exchange.md) — `urn:ngm:class:presentation-exchange`
 - [Presentation Layer](concepts/presentation-layer.md) — `urn:ngm:class:presentation-layer`
+- [Preservation Standards](concepts/preservation-standards.md) — `urn:ngm:class:preservation-standards`
 - [Pressure Sensor](concepts/pressure-sensor.md) — `urn:ngm:class:pressure-sensor`
 - [Pretrained Weights](concepts/pretrained-weights.md) — `urn:ngm:class:pretrained-weights`
 - [Pretraining](concepts/pretraining.md) — `urn:ngm:class:pretraining`
@@ -6347,8 +6737,10 @@ concept_count: 9276
 - [Privacy-Preserving Machine Learning](concepts/privacy-preserving-machine-learning.md) — `urn:ngm:class:privacy-preserving-machine-learning`
 - [Privacy-Preserving Protocol](concepts/privacy-preserving-protocol.md) — `urn:ngm:class:privacy-preserving-protocol`
 - [Privacy Protection](concepts/privacy-protection.md) — `urn:ngm:class:privacy-protection`
+- [Privacy Protocol](concepts/privacy-protocol.md) — `urn:ngm:class:privacy-protocol`
 - [Privacy Regulation](concepts/privacy-regulation.md) — `urn:ngm:class:privacy-regulation`
 - [Privacy Requirements](concepts/privacy-requirements.md) — `urn:ngm:class:privacy-requirements`
+- [Privacy Technology](concepts/privacy-technology.md) — `urn:ngm:class:privacy-technology`
 - [Privacy Utility Tradeoffs](concepts/privacy-utility-tradeoffs.md) — `urn:ngm:class:privacy-utility-tradeoffs`
 - [Private 5G Network](concepts/private-5g-network.md) — `urn:ngm:class:private-5g-network`
 - [Private Blockchain](concepts/private-blockchain.md) — `urn:ngm:class:private-blockchain`
@@ -6360,13 +6752,16 @@ concept_count: 9276
 - [Privilege Escalation](concepts/privilege-escalation.md) — `urn:ngm:class:privilege-escalation`
 - [Privileged Access Management](concepts/privileged-access-management.md) — `urn:ngm:class:privileged-access-management`
 - [Pro-Worker AI](concepts/pro-worker-ai.md) — `urn:ngm:class:pro-worker-ai`
+- [Probabilistic Filter](concepts/probabilistic-filter.md) — `urn:ngm:class:probabilistic-filter`
 - [Probabilistic Finality](concepts/probabilistic-finality.md) — `urn:ngm:class:probabilistic-finality`
 - [Probabilistic Forecasting](concepts/probabilistic-forecasting.md) — `urn:ngm:class:probabilistic-forecasting`
 - [Probabilistic Inference](concepts/probabilistic-inference.md) — `urn:ngm:class:probabilistic-inference`
+- [Probabilistic Machine Learning](concepts/probabilistic-machine-learning.md) — `urn:ngm:class:probabilistic-machine-learning`
 - [Probabilistic Model](concepts/probabilistic-model.md) — `urn:ngm:class:probabilistic-model`
 - [Probabilistic Modelling](concepts/probabilistic-modelling.md) — `urn:ngm:class:probabilistic-modelling`
 - [Probabilistic Programming](concepts/probabilistic-programming.md) — `urn:ngm:class:probabilistic-programming`
 - [Probabilistic Reasoning](concepts/probabilistic-reasoning.md) — `urn:ngm:class:probabilistic-reasoning`
+- [Probabilistic Relevance Model](concepts/probabilistic-relevance-model.md) — `urn:ngm:class:probabilistic-relevance-model`
 - [Probabilistic Risk Assessment](concepts/probabilistic-risk-assessment.md) — `urn:ngm:class:probabilistic-risk-assessment`
 - [Probabilistic Roadmap](concepts/probabilistic-roadmap.md) — `urn:ngm:class:probabilistic-roadmap`
 - [Probabilistic Robotics](concepts/probabilistic-robotics.md) — `urn:ngm:class:probabilistic-robotics`
@@ -6403,6 +6798,7 @@ concept_count: 9276
 - [Product Management](concepts/product-management.md) — `urn:ngm:class:product-management`
 - [Product Provenance](concepts/product-provenance.md) — `urn:ngm:class:product-provenance`
 - [Product Recall Management](concepts/product-recall-management.md) — `urn:ngm:class:product-recall-management`
+- [Product Regulation](concepts/product-regulation.md) — `urn:ngm:class:product-regulation`
 - [Product Serialisation](concepts/product-serialisation.md) — `urn:ngm:class:product-serialisation`
 - [Product Take-Back Scheme](concepts/product-take-back-scheme.md) — `urn:ngm:class:product-take-back-scheme`
 - [Product Validation](concepts/product-validation.md) — `urn:ngm:class:product-validation`
@@ -6416,6 +6812,7 @@ concept_count: 9276
 - [Production Scheduling](concepts/production-scheduling.md) — `urn:ngm:class:production-scheduling`
 - [Production Strategy](concepts/production-strategy.md) — `urn:ngm:class:production-strategy`
 - [Production System Type](concepts/production-system-type.md) — `urn:ngm:class:production-system-type`
+- [Professional Qualification](concepts/professional-qualification.md) — `urn:ngm:class:professional-qualification`
 - [Profile Management](concepts/profile-management.md) — `urn:ngm:class:profile-management`
 - [Profiling](concepts/profiling.md) — `urn:ngm:class:profiling`
 - [Profinet](concepts/profinet.md) — `urn:ngm:class:profinet`
@@ -6428,6 +6825,7 @@ concept_count: 9276
 - [Programmatic Advertising](concepts/programmatic-advertising.md) — `urn:ngm:class:programmatic-advertising`
 - [Programming Language](concepts/programming-language.md) — `urn:ngm:class:programming-language`
 - [Programming Paradigm](concepts/programming-paradigm.md) — `urn:ngm:class:programming-paradigm`
+- [Progressive Delivery](concepts/progressive-delivery.md) — `urn:ngm:class:progressive-delivery`
 - [Progressive Disclosure Harnesses](concepts/progressive-disclosure-harnesses.md) — `urn:ngm:class:progressive-disclosure-harnesses`
 - [Progressive Download](concepts/progressive-download.md) — `urn:ngm:class:progressive-download`
 - [Progressive Web App](concepts/progressive-web-app.md) — `urn:ngm:class:progressive-web-app`
@@ -6498,11 +6896,14 @@ concept_count: 9276
 - [Proteus Effect](concepts/proteus-effect.md) — `urn:ngm:class:proteus-effect`
 - [Proto-Danksharding](concepts/proto-danksharding.md) — `urn:ngm:class:proto-danksharding`
 - [Protocol](concepts/protocol.md) — `urn:ngm:class:protocol`
+- [Protocol Architecture](concepts/protocol-architecture.md) — `urn:ngm:class:protocol-architecture`
 - [Protocol Buffer](concepts/protocol-buffer.md) — `urn:ngm:class:protocol-buffer`
 - [Protocol Compatibility](concepts/protocol-compatibility.md) — `urn:ngm:class:protocol-compatibility`
 - [Protocol Design](concepts/protocol-design.md) — `urn:ngm:class:protocol-design`
 - [Protocol Development](concepts/protocol-development.md) — `urn:ngm:class:protocol-development`
+- [Protocol Economics](concepts/protocol-economics.md) — `urn:ngm:class:protocol-economics`
 - [Protocol Governance](concepts/protocol-governance.md) — `urn:ngm:class:protocol-governance`
+- [Protocol Implementation](concepts/protocol-implementation.md) — `urn:ngm:class:protocol-implementation`
 - [Protocol Layer](concepts/protocol-layer.md) — `urn:ngm:class:protocol-layer`
 - [Protocol-Owned Liquidity](concepts/protocol-owned-liquidity.md) — `urn:ngm:class:protocol-owned-liquidity`
 - [Protocol Specification](concepts/protocol-specification.md) — `urn:ngm:class:protocol-specification`
@@ -6544,11 +6945,13 @@ concept_count: 9276
 - [Public Health](concepts/public-health.md) — `urn:ngm:class:public-health`
 - [Public Key](concepts/public-key.md) — `urn:ngm:class:public-key`
 - [Public-Key Cryptography](concepts/public-key-cryptography.md) — `urn:ngm:class:public-key-cryptography`
+- [Public-Key Cryptosystem](concepts/public-key-cryptosystem.md) — `urn:ngm:class:public-key-cryptosystem`
 - [Public Key Infrastructure](concepts/public-key-infrastructure.md) — `urn:ngm:class:public-key-infrastructure`
 - [Public Perception of AI](concepts/public-perception-of-ai.md) — `urn:ngm:class:public-perception-of-ai`
 - [Public Policy](concepts/public-policy.md) — `urn:ngm:class:public-policy`
 - [Public Trust In Ai](concepts/public-trust-in-ai.md) — `urn:ngm:class:public-trust-in-ai`
 - [Public Wealth Fund](concepts/public-wealth-fund.md) — `urn:ngm:class:public-wealth-fund`
+- [Publish-Subscribe Framework](concepts/publish-subscribe-framework.md) — `urn:ngm:class:publish-subscribe-framework`
 - [Publish-Subscribe Pattern](concepts/publish-subscribe-pattern.md) — `urn:ngm:class:publish-subscribe-pattern`
 - [Pull Request](concepts/pull-request.md) — `urn:ngm:class:pull-request`
 - [Pulsar](concepts/pulsar.md) — `urn:ngm:class:pulsar`
@@ -6569,6 +6972,7 @@ concept_count: 9276
 - [Python Runtime](concepts/python-runtime.md) — `urn:ngm:class:python-runtime`
 - [Python Sample1](concepts/python-sample1.md) — `urn:ngm:class:python-sample1`
 - [Python Sample2](concepts/python-sample2.md) — `urn:ngm:class:python-sample2`
+- [PyTorch Ecosystem Project](concepts/pytorch-ecosystem-project.md) — `urn:ngm:class:pytorch-ecosystem-project`
 - [Q Learning](concepts/q-learning.md) — `urn:ngm:class:q-learning`
 - [QBFT](concepts/qbft.md) — `urn:ngm:class:qbft`
 - [QinetiQ](concepts/qinetiq.md) — `urn:ngm:class:qinetiq`
@@ -6583,9 +6987,11 @@ concept_count: 9276
 - [Qualified Custodian](concepts/qualified-custodian.md) — `urn:ngm:class:qualified-custodian`
 - [Qualified Electronic Signature](concepts/qualified-electronic-signature.md) — `urn:ngm:class:qualified-electronic-signature`
 - [Quality Assurance](concepts/quality-assurance.md) — `urn:ngm:class:quality-assurance`
+- [Quality Attribute](concepts/quality-attribute.md) — `urn:ngm:class:quality-attribute`
 - [Quality Control](concepts/quality-control.md) — `urn:ngm:class:quality-control`
 - [Quality Estimation](concepts/quality-estimation.md) — `urn:ngm:class:quality-estimation`
 - [Quality Mask](concepts/quality-mask.md) — `urn:ngm:class:quality-mask`
+- [Quality of Experience](concepts/quality-of-experience.md) — `urn:ngm:class:quality-of-experience`
 - [Quality Of Service](concepts/quality-of-service.md) — `urn:ngm:class:quality-of-service`
 - [Quality Screening](concepts/quality-screening.md) — `urn:ngm:class:quality-screening`
 - [Quality Standard](concepts/quality-standard.md) — `urn:ngm:class:quality-standard`
@@ -6618,6 +7024,7 @@ concept_count: 9276
 - [Query Strategy](concepts/query-strategy.md) — `urn:ngm:class:query-strategy`
 - [Query Vector](concepts/query-vector.md) — `urn:ngm:class:query-vector`
 - [Question Answering](concepts/question-answering.md) — `urn:ngm:class:question-answering`
+- [Question Answering System](concepts/question-answering-system.md) — `urn:ngm:class:question-answering-system`
 - [QUIC](concepts/quic.md) — `urn:ngm:class:quic`
 - [Quorum](concepts/quorum.md) — `urn:ngm:class:quorum`
 - [Quorum Blockchain](concepts/quorum-blockchain.md) — `urn:ngm:class:quorum-blockchain`
@@ -6632,6 +7039,7 @@ concept_count: 9276
 - [Radar Instrument](concepts/radar-instrument.md) — `urn:ngm:class:radar-instrument`
 - [Radar Layover](concepts/radar-layover.md) — `urn:ngm:class:radar-layover`
 - [Radar Shadow](concepts/radar-shadow.md) — `urn:ngm:class:radar-shadow`
+- [Radiance Field](concepts/radiance-field.md) — `urn:ngm:class:radiance-field`
 - [Radiation Belt](concepts/radiation-belt.md) — `urn:ngm:class:radiation-belt`
 - [Radiation Dosimetry](concepts/radiation-dosimetry.md) — `urn:ngm:class:radiation-dosimetry`
 - [Radiation Hardness Assurance](concepts/radiation-hardness-assurance.md) — `urn:ngm:class:radiation-hardness-assurance`
@@ -6680,6 +7088,7 @@ concept_count: 9276
 - [Rasterization](concepts/rasterization.md) — `urn:ngm:class:rasterization`
 - [Rate Limiting](concepts/rate-limiting.md) — `urn:ngm:class:rate-limiting`
 - [Rational Agent](concepts/rational-agent.md) — `urn:ngm:class:rational-agent`
+- [Rational Agent Model](concepts/rational-agent-model.md) — `urn:ngm:class:rational-agent-model`
 - [Raw Data](concepts/raw-data.md) — `urn:ngm:class:raw-data`
 - [Raw Materials Inventory](concepts/raw-materials-inventory.md) — `urn:ngm:class:raw-materials-inventory`
 - [Ray Marching](concepts/ray-marching.md) — `urn:ngm:class:ray-marching`
@@ -6763,6 +7172,7 @@ concept_count: 9276
 - [Real Time](concepts/real-time.md) — `urn:ngm:class:real-time`
 - [Real-Time 3D Graphics](concepts/real-time-3d-graphics.md) — `urn:ngm:class:real-time-3d-graphics`
 - [Real-Time AI](concepts/real-time-ai.md) — `urn:ngm:class:real-time-ai`
+- [Real-Time Algorithm](concepts/real-time-algorithm.md) — `urn:ngm:class:real-time-algorithm`
 - [Real-Time Analytics](concepts/real-time-analytics.md) — `urn:ngm:class:real-time-analytics`
 - [Real-Time Animation](concepts/real-time-animation.md) — `urn:ngm:class:real-time-animation`
 - [Real-Time Captioning](concepts/real-time-captioning.md) — `urn:ngm:class:real-time-captioning`
@@ -6797,6 +7207,7 @@ concept_count: 9276
 - [Real-Time Synchronisation](concepts/real-time-synchronisation.md) — `urn:ngm:class:real-time-synchronisation`
 - [Real-time Transcription](concepts/real-time-transcription.md) — `urn:ngm:class:real-time-transcription`
 - [Real-time Translation](concepts/real-time-translation.md) — `urn:ngm:class:real-time-translation`
+- [Real-time Transport Optimisation](concepts/real-time-transport-optimisation.md) — `urn:ngm:class:real-time-transport-optimisation`
 - [Real-Time Transportation Visibility Platform](concepts/real-time-transportation-visibility-platform.md) — `urn:ngm:class:real-time-transportation-visibility-platform`
 - [Real-Time VFX](concepts/real-time-vfx.md) — `urn:ngm:class:real-time-vfx`
 - [Real World Asset](concepts/real-world-asset.md) — `urn:ngm:class:real-world-asset`
@@ -6806,6 +7217,7 @@ concept_count: 9276
 - [Reality Capture Workflow](concepts/reality-capture-workflow.md) — `urn:ngm:class:reality-capture-workflow`
 - [Reality.eth](concepts/reality-eth.md) — `urn:ngm:class:reality-eth`
 - [Reality Virtuality Continuum](concepts/reality-virtuality-continuum.md) — `urn:ngm:class:reality-virtuality-continuum`
+- [REALM](concepts/realm.md) — `urn:ngm:class:realm`
 - [Reanalysis](concepts/reanalysis.md) — `urn:ngm:class:reanalysis`
 - [Reanalyzed Data State](concepts/reanalyzed-data-state.md) — `urn:ngm:class:reanalyzed-data-state`
 - [Reasoning](concepts/reasoning.md) — `urn:ngm:class:reasoning`
@@ -6827,6 +7239,7 @@ concept_count: 9276
 - [Records Management](concepts/records-management.md) — `urn:ngm:class:records-management`
 - [Rectified Flow](concepts/rectified-flow.md) — `urn:ngm:class:rectified-flow`
 - [Recurrent Neural Network](concepts/recurrent-neural-network.md) — `urn:ngm:class:recurrent-neural-network`
+- [Recursive Estimator](concepts/recursive-estimator.md) — `urn:ngm:class:recursive-estimator`
 - [Recursive Self-Improvement](concepts/recursive-self-improvement.md) — `urn:ngm:class:recursive-self-improvement`
 - [Red Dwarf](concepts/red-dwarf.md) — `urn:ngm:class:red-dwarf`
 - [Red Giant](concepts/red-giant.md) — `urn:ngm:class:red-giant`
@@ -6858,6 +7271,7 @@ concept_count: 9276
 - [Refresh Token](concepts/refresh-token.md) — `urn:ngm:class:refresh-token`
 - [Regenerative Finance](concepts/regenerative-finance.md) — `urn:ngm:class:regenerative-finance`
 - [Regenerative Payload](concepts/regenerative-payload.md) — `urn:ngm:class:regenerative-payload`
+- [Regional AI Regulation](concepts/regional-ai-regulation.md) — `urn:ngm:class:regional-ai-regulation`
 - [Regolith](concepts/regolith.md) — `urn:ngm:class:regolith`
 - [Regression](concepts/regression.md) — `urn:ngm:class:regression`
 - [Regression Testing](concepts/regression-testing.md) — `urn:ngm:class:regression-testing`
@@ -6865,6 +7279,8 @@ concept_count: 9276
 - [Regridding](concepts/regridding.md) — `urn:ngm:class:regridding`
 - [Regular Expression](concepts/regular-expression.md) — `urn:ngm:class:regular-expression`
 - [Regularisation](concepts/regularisation.md) — `urn:ngm:class:regularisation`
+- [Regulated Data Processor](concepts/regulated-data-processor.md) — `urn:ngm:class:regulated-data-processor`
+- [Regulated Investment Company](concepts/regulated-investment-company.md) — `urn:ngm:class:regulated-investment-company`
 - [Regulation](concepts/regulation.md) — `urn:ngm:class:regulation`
 - [Regulation D](concepts/regulation-d.md) — `urn:ngm:class:regulation-d`
 - [Regulatory Approval](concepts/regulatory-approval.md) — `urn:ngm:class:regulatory-approval`
@@ -6875,6 +7291,7 @@ concept_count: 9276
 - [Regulatory Compliance](concepts/regulatory-compliance.md) — `urn:ngm:class:regulatory-compliance`
 - [Regulatory Enforcement](concepts/regulatory-enforcement.md) — `urn:ngm:class:regulatory-enforcement`
 - [Regulatory Framework](concepts/regulatory-framework.md) — `urn:ngm:class:regulatory-framework`
+- [Regulatory Governance](concepts/regulatory-governance.md) — `urn:ngm:class:regulatory-governance`
 - [Regulatory Layer](concepts/regulatory-layer.md) — `urn:ngm:class:regulatory-layer`
 - [Regulatory Licence](concepts/regulatory-licence.md) — `urn:ngm:class:regulatory-licence`
 - [Regulatory Reporting](concepts/regulatory-reporting.md) — `urn:ngm:class:regulatory-reporting`
@@ -6897,6 +7314,7 @@ concept_count: 9276
 - [Relative Spacecraft Navigation](concepts/relative-spacecraft-navigation.md) — `urn:ngm:class:relative-spacecraft-navigation`
 - [Relay Network](concepts/relay-network.md) — `urn:ngm:class:relay-network`
 - [Relayer](concepts/relayer.md) — `urn:ngm:class:relayer`
+- [Release Engineering](concepts/release-engineering.md) — `urn:ngm:class:release-engineering`
 - [Relevance Ranking](concepts/relevance-ranking.md) — `urn:ngm:class:relevance-ranking`
 - [Reliability](concepts/reliability.md) — `urn:ngm:class:reliability`
 - [Reliability Engineering](concepts/reliability-engineering.md) — `urn:ngm:class:reliability-engineering`
@@ -6908,6 +7326,7 @@ concept_count: 9276
 - [Remote Attestation](concepts/remote-attestation.md) — `urn:ngm:class:remote-attestation`
 - [Remote Collaboration](concepts/remote-collaboration.md) — `urn:ngm:class:remote-collaboration`
 - [Remote Communication](concepts/remote-communication.md) — `urn:ngm:class:remote-communication`
+- [Remote Desktop Technology](concepts/remote-desktop-technology.md) — `urn:ngm:class:remote-desktop-technology`
 - [Remote Education](concepts/remote-education.md) — `urn:ngm:class:remote-education`
 - [Remote Pair Programming](concepts/remote-pair-programming.md) — `urn:ngm:class:remote-pair-programming`
 - [Remote Procedure Call](concepts/remote-procedure-call.md) — `urn:ngm:class:remote-procedure-call`
@@ -6919,13 +7338,16 @@ concept_count: 9276
 - [Remote Surgery](concepts/remote-surgery.md) — `urn:ngm:class:remote-surgery`
 - [Remote Work](concepts/remote-work.md) — `urn:ngm:class:remote-work`
 - [Remote Work Infrastructure](concepts/remote-work-infrastructure.md) — `urn:ngm:class:remote-work-infrastructure`
+- [Remote Work Technology](concepts/remote-work-technology.md) — `urn:ngm:class:remote-work-technology`
 - [Remotely Operated Vehicle (ROV)](concepts/remotely-operated-vehicle-rov.md) — `urn:ngm:class:remotely-operated-vehicle-rov`
 - [Render Farm](concepts/render-farm.md) — `urn:ngm:class:render-farm`
 - [Render Target](concepts/render-target.md) — `urn:ngm:class:render-target`
 - [Renderer](concepts/renderer.md) — `urn:ngm:class:renderer`
 - [Rendering](concepts/rendering.md) — `urn:ngm:class:rendering`
 - [Rendering Engine](concepts/rendering-engine.md) — `urn:ngm:class:rendering-engine`
+- [Rendering Interface](concepts/rendering-interface.md) — `urn:ngm:class:rendering-interface`
 - [Rendering Pipeline](concepts/rendering-pipeline.md) — `urn:ngm:class:rendering-pipeline`
+- [Rendering Standard](concepts/rendering-standard.md) — `urn:ngm:class:rendering-standard`
 - [Rendering Technique](concepts/rendering-technique.md) — `urn:ngm:class:rendering-technique`
 - [Renewable Energy](concepts/renewable-energy.md) — `urn:ngm:class:renewable-energy`
 - [Renewable Energy Certificates](concepts/renewable-energy-certificates.md) — `urn:ngm:class:renewable-energy-certificates`
@@ -6935,11 +7357,13 @@ concept_count: 9276
 - [Reorder Point Policy](concepts/reorder-point-policy.md) — `urn:ngm:class:reorder-point-policy`
 - [Reparameterisation Trick](concepts/reparameterisation-trick.md) — `urn:ngm:class:reparameterisation-trick`
 - [Repeat Ground Track](concepts/repeat-ground-track.md) — `urn:ngm:class:repeat-ground-track`
+- [Replicated Data Structure](concepts/replicated-data-structure.md) — `urn:ngm:class:replicated-data-structure`
 - [Replication](concepts/replication.md) — `urn:ngm:class:replication`
 - [Replication Protocol](concepts/replication-protocol.md) — `urn:ngm:class:replication-protocol`
 - [Reporting Mechanisms](concepts/reporting-mechanisms.md) — `urn:ngm:class:reporting-mechanisms`
 - [Repository-Scale Refactoring](concepts/repository-scale-refactoring.md) — `urn:ngm:class:repository-scale-refactoring`
 - [Representation Learning](concepts/representation-learning.md) — `urn:ngm:class:representation-learning`
+- [Representational Harm](concepts/representational-harm.md) — `urn:ngm:class:representational-harm`
 - [Reproducibility](concepts/reproducibility.md) — `urn:ngm:class:reproducibility`
 - [Reproducible Builds](concepts/reproducible-builds.md) — `urn:ngm:class:reproducible-builds`
 - [Reproducible Research](concepts/reproducible-research.md) — `urn:ngm:class:reproducible-research`
@@ -6952,6 +7376,7 @@ concept_count: 9276
 - [Request for Proposal](concepts/request-for-proposal.md) — `urn:ngm:class:request-for-proposal`
 - [Request for Quotation](concepts/request-for-quotation.md) — `urn:ngm:class:request-for-quotation`
 - [Request-Response Pattern](concepts/request-response-pattern.md) — `urn:ngm:class:request-response-pattern`
+- [Request Scheduling](concepts/request-scheduling.md) — `urn:ngm:class:request-scheduling`
 - [Requirements Engineering](concepts/requirements-engineering.md) — `urn:ngm:class:requirements-engineering`
 - [Reranking](concepts/reranking.md) — `urn:ngm:class:reranking`
 - [Resampling](concepts/resampling.md) — `urn:ngm:class:resampling`
@@ -6997,6 +7422,7 @@ concept_count: 9276
 - [Restricted Capability](concepts/restricted-capability.md) — `urn:ngm:class:restricted-capability`
 - [Restricted Three-body Problem](concepts/restricted-three-body-problem.md) — `urn:ngm:class:restricted-three-body-problem`
 - [Retail CBDC](concepts/retail-cbdc.md) — `urn:ngm:class:retail-cbdc`
+- [Retail Technology](concepts/retail-technology.md) — `urn:ngm:class:retail-technology`
 - [Retailer](concepts/retailer.md) — `urn:ngm:class:retailer`
 - [Retention Policy](concepts/retention-policy.md) — `urn:ngm:class:retention-policy`
 - [Retraining](concepts/retraining.md) — `urn:ngm:class:retraining`
@@ -7006,6 +7432,7 @@ concept_count: 9276
 - [Retry with Backoff](concepts/retry-with-backoff.md) — `urn:ngm:class:retry-with-backoff`
 - [Reusable Content Template Scaffolds](concepts/reusable-content-template-scaffolds.md) — `urn:ngm:class:reusable-content-template-scaffolds`
 - [Revenue Distribution](concepts/revenue-distribution.md) — `urn:ngm:class:revenue-distribution`
+- [Revenue Management](concepts/revenue-management.md) — `urn:ngm:class:revenue-management`
 - [Revenue Sharing](concepts/revenue-sharing.md) — `urn:ngm:class:revenue-sharing`
 - [Revenue Threshold](concepts/revenue-threshold.md) — `urn:ngm:class:revenue-threshold`
 - [Reverse Auction](concepts/reverse-auction.md) — `urn:ngm:class:reverse-auction`
@@ -7013,6 +7440,7 @@ concept_count: 9276
 - [Reverse Factoring](concepts/reverse-factoring.md) — `urn:ngm:class:reverse-factoring`
 - [Reverse Logistics](concepts/reverse-logistics.md) — `urn:ngm:class:reverse-logistics`
 - [Reverse Proxy](concepts/reverse-proxy.md) — `urn:ngm:class:reverse-proxy`
+- [Reversibility Condition](concepts/reversibility-condition.md) — `urn:ngm:class:reversibility-condition`
 - [Revisit Time](concepts/revisit-time.md) — `urn:ngm:class:revisit-time`
 - [Revocation Mechanism](concepts/revocation-mechanism.md) — `urn:ngm:class:revocation-mechanism`
 - [Revocation Registry](concepts/revocation-registry.md) — `urn:ngm:class:revocation-registry`
@@ -7090,6 +7518,7 @@ concept_count: 9276
 - [RobotLink](concepts/robot-link.md) — `urn:ngm:class:robot-link`
 - [Robot Localisation](concepts/robot-localisation.md) — `urn:ngm:class:robot-localisation`
 - [Robot Locomotion](concepts/robot-locomotion.md) — `urn:ngm:class:robot-locomotion`
+- [Robot Model](concepts/robot-model.md) — `urn:ngm:class:robot-model`
 - [Robot Navigation](concepts/robot-navigation.md) — `urn:ngm:class:robot-navigation`
 - [Robot Operating System](concepts/robot-operating-system.md) — `urn:ngm:class:robot-operating-system`
 - [Robot Programming](concepts/robot-programming.md) — `urn:ngm:class:robot-programming`
@@ -7100,17 +7529,21 @@ concept_count: 9276
 - [Robot Singularity](concepts/robot-singularity.md) — `urn:ngm:class:robot-singularity`
 - [Robot Standard](concepts/robot-standard.md) — `urn:ngm:class:robot-standard`
 - [Robotaxi](concepts/robotaxi.md) — `urn:ngm:class:robotaxi`
+- [Robotic Actuator](concepts/robotic-actuator.md) — `urn:ngm:class:robotic-actuator`
 - [Robotic Arm](concepts/robotic-arm.md) — `urn:ngm:class:robotic-arm`
 - [Robotic Camera Virtual Production Integration](concepts/robotic-camera-virtual-production-integration.md) — `urn:ngm:class:robotic-camera-virtual-production-integration`
 - [Robotic Control](concepts/robotic-control.md) — `urn:ngm:class:robotic-control`
 - [Robotic Grasping](concepts/robotic-grasping.md) — `urn:ngm:class:robotic-grasping`
+- [Robotic Middleware](concepts/robotic-middleware.md) — `urn:ngm:class:robotic-middleware`
 - [Robotic Process Automation](concepts/robotic-process-automation.md) — `urn:ngm:class:robotic-process-automation`
+- [Robotic Subsystem](concepts/robotic-subsystem.md) — `urn:ngm:class:robotic-subsystem`
 - [Robotic System](concepts/robotic-system.md) — `urn:ngm:class:robotic-system`
 - [Robotic Telepresence](concepts/robotic-telepresence.md) — `urn:ngm:class:robotic-telepresence`
 - [Robotics](concepts/robotics.md) — `urn:ngm:class:robotics`
 - [Robotics Application](concepts/robotics-application.md) — `urn:ngm:class:robotics-application`
 - [Robotics Control](concepts/robotics-control.md) — `urn:ngm:class:robotics-control`
 - [RoboticsCoreConcepts](concepts/robotics-core-concepts.md) — `urn:ngm:class:robotics-core-concepts`
+- [Robotics Development Tool](concepts/robotics-development-tool.md) — `urn:ngm:class:robotics-development-tool`
 - [Robotics Perception](concepts/robotics-perception.md) — `urn:ngm:class:robotics-perception`
 - [Robotics Platform](concepts/robotics-platform.md) — `urn:ngm:class:robotics-platform`
 - [Robotics Process](concepts/robotics-process.md) — `urn:ngm:class:robotics-process`
@@ -7139,6 +7572,7 @@ concept_count: 9276
 - [ROS REP](concepts/ros-rep.md) — `urn:ngm:class:ros-rep`
 - [Rotary Encoder](concepts/rotary-encoder.md) — `urn:ngm:class:rotary-encoder`
 - [Rotary Position Embedding](concepts/rotary-position-embedding.md) — `urn:ngm:class:rotary-position-embedding`
+- [Rotating Machinery](concepts/rotating-machinery.md) — `urn:ngm:class:rotating-machinery`
 - [Rotation Matrix](concepts/rotation-matrix.md) — `urn:ngm:class:rotation-matrix`
 - [ROUGE](concepts/rouge.md) — `urn:ngm:class:rouge`
 - [Rough Consensus](concepts/rough-consensus.md) — `urn:ngm:class:rough-consensus`
@@ -7151,6 +7585,8 @@ concept_count: 9276
 - [Royalty Distribution](concepts/royalty-distribution.md) — `urn:ngm:class:royalty-distribution`
 - [Royalty Mechanism](concepts/royalty-mechanism.md) — `urn:ngm:class:royalty-mechanism`
 - [RRT Algorithm](concepts/rrt-algorithm.md) — `urn:ngm:class:rrt-algorithm`
+- [RRT-Connect](concepts/rrt-connect.md) — `urn:ngm:class:rrt-connect`
+- [RRT-Star](concepts/rrt-star.md) — `urn:ngm:class:rrt-star`
 - [Rsa](concepts/rsa.md) — `urn:ngm:class:rsa`
 - [Rsa Algorithm](concepts/rsa-algorithm.md) — `urn:ngm:class:rsa-algorithm`
 - [RSA Signature](concepts/rsa-signature.md) — `urn:ngm:class:rsa-signature`
@@ -7203,6 +7639,7 @@ concept_count: 9276
 - [Safety Monitoring](concepts/safety-monitoring.md) — `urn:ngm:class:safety-monitoring`
 - [Safety (OECD)](concepts/safety-oecd.md) — `urn:ngm:class:safety-oecd`
 - [Safety PLC](concepts/safety-plc.md) — `urn:ngm:class:safety-plc`
+- [Safety Regulation](concepts/safety-regulation.md) — `urn:ngm:class:safety-regulation`
 - [Safety Standard](concepts/safety-standard.md) — `urn:ngm:class:safety-standard`
 - [Safety Stock](concepts/safety-stock.md) — `urn:ngm:class:safety-stock`
 - [Safety System](concepts/safety-system.md) — `urn:ngm:class:safety-system`
@@ -7307,6 +7744,7 @@ concept_count: 9276
 - [Scientific Discovery Acceleration](concepts/scientific-discovery-acceleration.md) — `urn:ngm:class:scientific-discovery-acceleration`
 - [Scientific Machine Learning](concepts/scientific-machine-learning.md) — `urn:ngm:class:scientific-machine-learning`
 - [Scientific Method](concepts/scientific-method.md) — `urn:ngm:class:scientific-method`
+- [Scientific Publication Venue](concepts/scientific-publication-venue.md) — `urn:ngm:class:scientific-publication-venue`
 - [Scientific Research](concepts/scientific-research.md) — `urn:ngm:class:scientific-research`
 - [Scientific Simulation](concepts/scientific-simulation.md) — `urn:ngm:class:scientific-simulation`
 - [Scientific Visualisation](concepts/scientific-visualisation.md) — `urn:ngm:class:scientific-visualisation`
@@ -7375,6 +7813,7 @@ concept_count: 9276
 - [Securities Exchange Act 1934](concepts/securities-exchange-act-1934.md) — `urn:ngm:class:securities-exchange-act-1934`
 - [Securities Law](concepts/securities-law.md) — `urn:ngm:class:securities-law`
 - [Securities Regulation](concepts/securities-regulation.md) — `urn:ngm:class:securities-regulation`
+- [Securities Representation Format](concepts/securities-representation-format.md) — `urn:ngm:class:securities-representation-format`
 - [Securities Settlement](concepts/securities-settlement.md) — `urn:ngm:class:securities-settlement`
 - [Securitize](concepts/securitize.md) — `urn:ngm:class:securitize`
 - [Security](concepts/security.md) — `urn:ngm:class:security`
@@ -7393,7 +7832,9 @@ concept_count: 9276
 - [Security Operations](concepts/security-operations.md) — `urn:ngm:class:security-operations`
 - [Security Operations Centre](concepts/security-operations-centre.md) — `urn:ngm:class:security-operations-centre`
 - [Security Policy](concepts/security-policy.md) — `urn:ngm:class:security-policy`
+- [Security Property](concepts/security-property.md) — `urn:ngm:class:security-property`
 - [Security Protocol](concepts/security-protocol.md) — `urn:ngm:class:security-protocol`
+- [Security Record](concepts/security-record.md) — `urn:ngm:class:security-record`
 - [Security Scanning](concepts/security-scanning.md) — `urn:ngm:class:security-scanning`
 - [Security Services](concepts/security-services.md) — `urn:ngm:class:security-services`
 - [Security Standards](concepts/security-standards.md) — `urn:ngm:class:security-standards`
@@ -7415,12 +7856,16 @@ concept_count: 9276
 - [Self-Liquidation](concepts/self-liquidation.md) — `urn:ngm:class:self-liquidation`
 - [Self-Organisation](concepts/self-organisation.md) — `urn:ngm:class:self-organisation`
 - [Self-Organised Criticality](concepts/self-organised-criticality.md) — `urn:ngm:class:self-organised-criticality`
+- [Self-Organising Systems](concepts/self-organising-systems.md) — `urn:ngm:class:self-organising-systems`
+- [Self-Paced Learning](concepts/self-paced-learning.md) — `urn:ngm:class:self-paced-learning`
 - [Self Presence](concepts/self-presence.md) — `urn:ngm:class:self-presence`
 - [Self-Reflection](concepts/self-reflection.md) — `urn:ngm:class:self-reflection`
 - [Self-Regulation](concepts/self-regulation.md) — `urn:ngm:class:self-regulation`
 - [Self Service Analytics](concepts/self-service-analytics.md) — `urn:ngm:class:self-service-analytics`
 - [Self-Service Portal](concepts/self-service-portal.md) — `urn:ngm:class:self-service-portal`
+- [Self-Sovereign Identifier](concepts/self-sovereign-identifier.md) — `urn:ngm:class:self-sovereign-identifier`
 - [Self Sovereign Identity](concepts/self-sovereign-identity.md) — `urn:ngm:class:self-sovereign-identity`
+- [Self-Sovereign Identity Component](concepts/self-sovereign-identity-component.md) — `urn:ngm:class:self-sovereign-identity-component`
 - [Self-Supervised Learning](concepts/self-supervised-learning.md) — `urn:ngm:class:self-supervised-learning`
 - [Self Training](concepts/self-training.md) — `urn:ngm:class:self-training`
 - [Selfish Mining](concepts/selfish-mining.md) — `urn:ngm:class:selfish-mining`
@@ -7432,6 +7877,7 @@ concept_count: 9276
 - [Semantic Parsing](concepts/semantic-parsing.md) — `urn:ngm:class:semantic-parsing`
 - [Semantic Reasoning](concepts/semantic-reasoning.md) — `urn:ngm:class:semantic-reasoning`
 - [Semantic Reasoning Engine](concepts/semantic-reasoning-engine.md) — `urn:ngm:class:semantic-reasoning-engine`
+- [Semantic Representation](concepts/semantic-representation.md) — `urn:ngm:class:semantic-representation`
 - [Semantic Role Labelling](concepts/semantic-role-labelling.md) — `urn:ngm:class:semantic-role-labelling`
 - [Semantic Search](concepts/semantic-search.md) — `urn:ngm:class:semantic-search`
 - [Semantic Segmentation](concepts/semantic-segmentation.md) — `urn:ngm:class:semantic-segmentation`
@@ -7481,6 +7927,7 @@ concept_count: 9276
 - [Sequence Model](concepts/sequence-model.md) — `urn:ngm:class:sequence-model`
 - [Sequence To Sequence Learning](concepts/sequence-to-sequence-learning.md) — `urn:ngm:class:sequence-to-sequence-learning`
 - [Sequencer](concepts/sequencer.md) — `urn:ngm:class:sequencer`
+- [Sequential Data Processing](concepts/sequential-data-processing.md) — `urn:ngm:class:sequential-data-processing`
 - [Sequential Decision Making](concepts/sequential-decision-making.md) — `urn:ngm:class:sequential-decision-making`
 - [Sequential Monte Carlo](concepts/sequential-monte-carlo.md) — `urn:ngm:class:sequential-monte-carlo`
 - [Serial Shipping Container Code](concepts/serial-shipping-container-code.md) — `urn:ngm:class:serial-shipping-container-code`
@@ -7509,6 +7956,7 @@ concept_count: 9276
 - [Servo Drive](concepts/servo-drive.md) — `urn:ngm:class:servo-drive`
 - [Servo Motor](concepts/servo-motor.md) — `urn:ngm:class:servo-motor`
 - [Servo Valve](concepts/servo-valve.md) — `urn:ngm:class:servo-valve`
+- [Servosystem](concepts/servosystem.md) — `urn:ngm:class:servosystem`
 - [Session Initiation Protocol](concepts/session-initiation-protocol.md) — `urn:ngm:class:session-initiation-protocol`
 - [Session Key](concepts/session-key.md) — `urn:ngm:class:session-key`
 - [Session Management](concepts/session-management.md) — `urn:ngm:class:session-management`
@@ -7563,8 +8011,10 @@ concept_count: 9276
 - [Signal Amplifier](concepts/signal-amplifier.md) — `urn:ngm:class:signal-amplifier`
 - [Signal Conditioning](concepts/signal-conditioning.md) — `urn:ngm:class:signal-conditioning`
 - [Signal Processing](concepts/signal-processing.md) — `urn:ngm:class:signal-processing`
+- [Signal Processing Hardware](concepts/signal-processing-hardware.md) — `urn:ngm:class:signal-processing-hardware`
 - [Signal Processing Unit](concepts/signal-processing-unit.md) — `urn:ngm:class:signal-processing-unit`
 - [Signal Protocol](concepts/signal-protocol.md) — `urn:ngm:class:signal-protocol`
+- [Signal Recovery](concepts/signal-recovery.md) — `urn:ngm:class:signal-recovery`
 - [Signal-to-noise Ratio](concepts/signal-to-noise-ratio.md) — `urn:ngm:class:signal-to-noise-ratio`
 - [Signaling Server](concepts/signaling-server.md) — `urn:ngm:class:signaling-server`
 - [Signature Aggregation](concepts/signature-aggregation.md) — `urn:ngm:class:signature-aggregation`
@@ -7632,10 +8082,13 @@ concept_count: 9276
 - [Smart Contract Deployment](concepts/smart-contract-deployment.md) — `urn:ngm:class:smart-contract-deployment`
 - [Smart Contract Enforcement](concepts/smart-contract-enforcement.md) — `urn:ngm:class:smart-contract-enforcement`
 - [Smart Contract Execution](concepts/smart-contract-execution.md) — `urn:ngm:class:smart-contract-execution`
+- [Smart Contract Framework](concepts/smart-contract-framework.md) — `urn:ngm:class:smart-contract-framework`
 - [Smart Contract Governance](concepts/smart-contract-governance.md) — `urn:ngm:class:smart-contract-governance`
 - [Smart Contract Layer](concepts/smart-contract-layer.md) — `urn:ngm:class:smart-contract-layer`
 - [Smart Contract Platform](concepts/smart-contract-platform.md) — `urn:ngm:class:smart-contract-platform`
+- [Smart Contract Protocol](concepts/smart-contract-protocol.md) — `urn:ngm:class:smart-contract-protocol`
 - [Smart Contract Security](concepts/smart-contract-security.md) — `urn:ngm:class:smart-contract-security`
+- [Smart Contract Specification](concepts/smart-contract-specification.md) — `urn:ngm:class:smart-contract-specification`
 - [Smart Grid](concepts/smart-grid.md) — `urn:ngm:class:smart-grid`
 - [Smart Home](concepts/smart-home.md) — `urn:ngm:class:smart-home`
 - [Smart Home Automation](concepts/smart-home-automation.md) — `urn:ngm:class:smart-home-automation`
@@ -7655,7 +8108,9 @@ concept_count: 9276
 - [SOAP](concepts/soap.md) — `urn:ngm:class:soap`
 - [SOAR](concepts/soar.md) — `urn:ngm:class:soar`
 - [Soc 2](concepts/soc-2.md) — `urn:ngm:class:soc-2`
+- [Social Choice Mechanism](concepts/social-choice-mechanism.md) — `urn:ngm:class:social-choice-mechanism`
 - [Social Choice Theory](concepts/social-choice-theory.md) — `urn:ngm:class:social-choice-theory`
+- [Social Computing](concepts/social-computing.md) — `urn:ngm:class:social-computing`
 - [Social Consensus](concepts/social-consensus.md) — `urn:ngm:class:social-consensus`
 - [Social Contract](concepts/social-contract.md) — `urn:ngm:class:social-contract`
 - [Social Engineering](concepts/social-engineering.md) — `urn:ngm:class:social-engineering`
@@ -7672,11 +8127,16 @@ concept_count: 9276
 - [Social Presence Theory](concepts/social-presence-theory.md) — `urn:ngm:class:social-presence-theory`
 - [Social Recovery](concepts/social-recovery.md) — `urn:ngm:class:social-recovery`
 - [Social Robotics](concepts/social-robotics.md) — `urn:ngm:class:social-robotics`
+- [Social Science](concepts/social-science.md) — `urn:ngm:class:social-science`
 - [Social Simulation](concepts/social-simulation.md) — `urn:ngm:class:social-simulation`
+- [Social Stratification](concepts/social-stratification.md) — `urn:ngm:class:social-stratification`
+- [Social Structure](concepts/social-structure.md) — `urn:ngm:class:social-structure`
 - [Social System](concepts/social-system.md) — `urn:ngm:class:social-system`
 - [Social Token Economy](concepts/social-token-economy.md) — `urn:ngm:class:social-token-economy`
 - [Social VR](concepts/social-vr.md) — `urn:ngm:class:social-vr`
 - [Societal and Environmental Wellbeing](concepts/societal-and-environmental-wellbeing.md) — `urn:ngm:class:societal-and-environmental-wellbeing`
+- [Socio-Technical Process](concepts/socio-technical-process.md) — `urn:ngm:class:socio-technical-process`
+- [Socio-Technical Transition](concepts/socio-technical-transition.md) — `urn:ngm:class:socio-technical-transition`
 - [Sociotechnical Analysis](concepts/sociotechnical-analysis.md) — `urn:ngm:class:sociotechnical-analysis`
 - [Sociotechnical Harm](concepts/sociotechnical-harm.md) — `urn:ngm:class:sociotechnical-harm`
 - [Sociotechnical Risk](concepts/sociotechnical-risk.md) — `urn:ngm:class:sociotechnical-risk`
@@ -7697,7 +8157,9 @@ concept_count: 9276
 - [Software Engineering](concepts/software-engineering.md) — `urn:ngm:class:software-engineering`
 - [Software Engineering Agents](concepts/software-engineering-agents.md) — `urn:ngm:class:software-engineering-agents`
 - [Software Engineering Automation](concepts/software-engineering-automation.md) — `urn:ngm:class:software-engineering-automation`
+- [Software Framework](concepts/software-framework.md) — `urn:ngm:class:software-framework`
 - [Software Infrastructure](concepts/software-infrastructure.md) — `urn:ngm:class:software-infrastructure`
+- [Software Layer](concepts/software-layer.md) — `urn:ngm:class:software-layer`
 - [Software Library](concepts/software-library.md) — `urn:ngm:class:software-library`
 - [Software Licence](concepts/software-licence.md) — `urn:ngm:class:software-licence`
 - [Software Moats](concepts/software-moats.md) — `urn:ngm:class:software-moats`
@@ -7705,6 +8167,7 @@ concept_count: 9276
 - [Software Supply Chain](concepts/software-supply-chain.md) — `urn:ngm:class:software-supply-chain`
 - [Software System](concepts/software-system.md) — `urn:ngm:class:software-system`
 - [Software Testing](concepts/software-testing.md) — `urn:ngm:class:software-testing`
+- [Software Vendor](concepts/software-vendor.md) — `urn:ngm:class:software-vendor`
 - [Soil Moisture Retrieval](concepts/soil-moisture-retrieval.md) — `urn:ngm:class:soil-moisture-retrieval`
 - [Solana](concepts/solana.md) — `urn:ngm:class:solana`
 - [Solar Active Region](concepts/solar-active-region.md) — `urn:ngm:class:solar-active-region`
@@ -7736,8 +8199,10 @@ concept_count: 9276
 - [Sourcing Event](concepts/sourcing-event.md) — `urn:ngm:class:sourcing-event`
 - [Sourcing Strategy](concepts/sourcing-strategy.md) — `urn:ngm:class:sourcing-strategy`
 - [Sovereign AI](concepts/sovereign-ai.md) — `urn:ngm:class:sovereign-ai`
+- [Sovereign Entity](concepts/sovereign-entity.md) — `urn:ngm:class:sovereign-entity`
 - [Sovereign Keyset](concepts/sovereign-keyset.md) — `urn:ngm:class:sovereign-keyset`
 - [Sovereign Mesh](concepts/sovereign-mesh.md) — `urn:ngm:class:sovereign-mesh`
+- [Sovereign Money](concepts/sovereign-money.md) — `urn:ngm:class:sovereign-money`
 - [Space Biology](concepts/space-biology.md) — `urn:ngm:class:space-biology`
 - [Space Data Centers](concepts/space-data-centers.md) — `urn:ngm:class:space-data-centers`
 - [Space Environment](concepts/space-environment.md) — `urn:ngm:class:space-environment`
@@ -7867,6 +8332,7 @@ concept_count: 9276
 - [Spatial Presence](concepts/spatial-presence.md) — `urn:ngm:class:spatial-presence`
 - [Spatial Queries](concepts/spatial-queries.md) — `urn:ngm:class:spatial-queries`
 - [Spatial Reference System](concepts/spatial-reference-system.md) — `urn:ngm:class:spatial-reference-system`
+- [Spatial Representation](concepts/spatial-representation.md) — `urn:ngm:class:spatial-representation`
 - [Spatial Resolution](concepts/spatial-resolution.md) — `urn:ngm:class:spatial-resolution`
 - [Spatial Tracking](concepts/spatial-tracking.md) — `urn:ngm:class:spatial-tracking`
 - [Spatial User Interfaces](concepts/spatial-user-interfaces.md) — `urn:ngm:class:spatial-user-interfaces`
@@ -7927,6 +8393,7 @@ concept_count: 9276
 - [Stability AI](concepts/stability-ai.md) — `urn:ngm:class:stability-ai`
 - [Stability Analysis](concepts/stability-analysis.md) — `urn:ngm:class:stability-analysis`
 - [Stable Diffusion](concepts/stable-diffusion.md) — `urn:ngm:class:stable-diffusion`
+- [Stable Diffusion Frontend](concepts/stable-diffusion-frontend.md) — `urn:ngm:class:stable-diffusion-frontend`
 - [Stable Swap Invariant](concepts/stable-swap-invariant.md) — `urn:ngm:class:stable-swap-invariant`
 - [Stablecoin](concepts/stablecoin.md) — `urn:ngm:class:stablecoin`
 - [Stablecoin Regulation](concepts/stablecoin-regulation.md) — `urn:ngm:class:stablecoin-regulation`
@@ -7943,6 +8410,7 @@ concept_count: 9276
 - [Stakeholder Engagement in AI](concepts/stakeholder-engagement-in-ai.md) — `urn:ngm:class:stakeholder-engagement-in-ai`
 - [Stakeholder Mapping](concepts/stakeholder-mapping.md) — `urn:ngm:class:stakeholder-mapping`
 - [Stakeholder Participation](concepts/stakeholder-participation.md) — `urn:ngm:class:stakeholder-participation`
+- [Stakeholder Reporting](concepts/stakeholder-reporting.md) — `urn:ngm:class:stakeholder-reporting`
 - [Stakeholder Trust](concepts/stakeholder-trust.md) — `urn:ngm:class:stakeholder-trust`
 - [Staking](concepts/staking.md) — `urn:ngm:class:staking`
 - [Staking Reward](concepts/staking-reward.md) — `urn:ngm:class:staking-reward`
@@ -7950,6 +8418,8 @@ concept_count: 9276
 - [Standard Format Support](concepts/standard-format-support.md) — `urn:ngm:class:standard-format-support`
 - [Standard Prompting](concepts/standard-prompting.md) — `urn:ngm:class:standard-prompting`
 - [Standardisation](concepts/standardisation.md) — `urn:ngm:class:standardisation`
+- [Standardisation Domain Concept](concepts/standardisation-domain-concept.md) — `urn:ngm:class:standardisation-domain-concept`
+- [Standardisation Framework](concepts/standardisation-framework.md) — `urn:ngm:class:standardisation-framework`
 - [Standardization Bodies](concepts/standardization-bodies.md) — `urn:ngm:class:standardization-bodies`
 - [Standardized Asset Classification](concepts/standardized-asset-classification.md) — `urn:ngm:class:standardized-asset-classification`
 - [Standardized Formats](concepts/standardized-formats.md) — `urn:ngm:class:standardized-formats`
@@ -7972,6 +8442,8 @@ concept_count: 9276
 - [State Change](concepts/state-change.md) — `urn:ngm:class:state-change`
 - [State Channel](concepts/state-channel.md) — `urn:ngm:class:state-channel`
 - [State Estimation](concepts/state-estimation.md) — `urn:ngm:class:state-estimation`
+- [State Estimation Component](concepts/state-estimation-component.md) — `urn:ngm:class:state-estimation-component`
+- [State Law](concepts/state-law.md) — `urn:ngm:class:state-law`
 - [State Machine](concepts/state-machine.md) — `urn:ngm:class:state-machine`
 - [State Machine Replication](concepts/state-machine-replication.md) — `urn:ngm:class:state-machine-replication`
 - [State Management](concepts/state-management.md) — `urn:ngm:class:state-management`
@@ -7985,6 +8457,7 @@ concept_count: 9276
 - [State Space Representation](concepts/state-space-representation.md) — `urn:ngm:class:state-space-representation`
 - [State Space Search](concepts/state-space-search.md) — `urn:ngm:class:state-space-search`
 - [State Space Sequence Models](concepts/state-space-sequence-models.md) — `urn:ngm:class:state-space-sequence-models`
+- [State-Sponsored Activity](concepts/state-sponsored-activity.md) — `urn:ngm:class:state-sponsored-activity`
 - [State Synchronisation](concepts/state-synchronisation.md) — `urn:ngm:class:state-synchronisation`
 - [State Transition Function](concepts/state-transition-function.md) — `urn:ngm:class:state-transition-function`
 - [Stateless Architecture](concepts/stateless-architecture.md) — `urn:ngm:class:stateless-architecture`
@@ -7993,6 +8466,7 @@ concept_count: 9276
 - [Static Inference Pipeline](concepts/static-inference-pipeline.md) — `urn:ngm:class:static-inference-pipeline`
 - [Station Keeping](concepts/station-keeping.md) — `urn:ngm:class:station-keeping`
 - [Statistical Analysis](concepts/statistical-analysis.md) — `urn:ngm:class:statistical-analysis`
+- [Statistical Computing](concepts/statistical-computing.md) — `urn:ngm:class:statistical-computing`
 - [Statistical Decision Theory](concepts/statistical-decision-theory.md) — `urn:ngm:class:statistical-decision-theory`
 - [Statistical Hypothesis Testing](concepts/statistical-hypothesis-testing.md) — `urn:ngm:class:statistical-hypothesis-testing`
 - [Statistical Inference](concepts/statistical-inference.md) — `urn:ngm:class:statistical-inference`
@@ -8000,8 +8474,10 @@ concept_count: 9276
 - [Statistical Mechanics](concepts/statistical-mechanics.md) — `urn:ngm:class:statistical-mechanics`
 - [Statistical Model](concepts/statistical-model.md) — `urn:ngm:class:statistical-model`
 - [Statistical Modelling](concepts/statistical-modelling.md) — `urn:ngm:class:statistical-modelling`
+- [Statistical Object](concepts/statistical-object.md) — `urn:ngm:class:statistical-object`
 - [Statistical Process Control](concepts/statistical-process-control.md) — `urn:ngm:class:statistical-process-control`
 - [Statistical Testing](concepts/statistical-testing.md) — `urn:ngm:class:statistical-testing`
+- [Statistical Theory](concepts/statistical-theory.md) — `urn:ngm:class:statistical-theory`
 - [Statistics](concepts/statistics.md) — `urn:ngm:class:statistics`
 - [Stdio Transport](concepts/stdio-transport.md) — `urn:ngm:class:stdio-transport`
 - [Stealth Address](concepts/stealth-address.md) — `urn:ngm:class:stealth-address`
@@ -8028,6 +8504,7 @@ concept_count: 9276
 - [Stochastic Gradient Descent](concepts/stochastic-gradient-descent.md) — `urn:ngm:class:stochastic-gradient-descent`
 - [Stochastic Optimisation](concepts/stochastic-optimisation.md) — `urn:ngm:class:stochastic-optimisation`
 - [Stochastic Process](concepts/stochastic-process.md) — `urn:ngm:class:stochastic-process`
+- [Stochastic Process Condition](concepts/stochastic-process-condition.md) — `urn:ngm:class:stochastic-process-condition`
 - [Stockout](concepts/stockout.md) — `urn:ngm:class:stockout`
 - [Storage Architecture](concepts/storage-architecture.md) — `urn:ngm:class:storage-architecture`
 - [Storage Engine](concepts/storage-engine.md) — `urn:ngm:class:storage-engine`
@@ -8052,6 +8529,7 @@ concept_count: 9276
 - [Stream Cipher](concepts/stream-cipher.md) — `urn:ngm:class:stream-cipher`
 - [Stream Processing](concepts/stream-processing.md) — `urn:ngm:class:stream-processing`
 - [Streaming Payment](concepts/streaming-payment.md) — `urn:ngm:class:streaming-payment`
+- [Streaming Protocols](concepts/streaming-protocols.md) — `urn:ngm:class:streaming-protocols`
 - [Stress Testing](concepts/stress-testing.md) — `urn:ngm:class:stress-testing`
 - [Strict Encoding](concepts/strict-encoding.md) — `urn:ngm:class:strict-encoding`
 - [Strict Types](concepts/strict-types.md) — `urn:ngm:class:strict-types`
@@ -8065,6 +8543,7 @@ concept_count: 9276
 - [Structured Data](concepts/structured-data.md) — `urn:ngm:class:structured-data`
 - [Structured Light](concepts/structured-light.md) — `urn:ngm:class:structured-light`
 - [Structured Output](concepts/structured-output.md) — `urn:ngm:class:structured-output`
+- [Structured Prediction](concepts/structured-prediction.md) — `urn:ngm:class:structured-prediction`
 - [Structurizr DSL](concepts/structurizr-dsl.md) — `urn:ngm:class:structurizr-dsl`
 - [STUN and TURN](concepts/stun-and-turn.md) — `urn:ngm:class:stun-and-turn`
 - [Style Transfer](concepts/style-transfer.md) — `urn:ngm:class:style-transfer`
@@ -8179,6 +8658,7 @@ concept_count: 9276
 - [Surveillance Capitalism](concepts/surveillance-capitalism.md) — `urn:ngm:class:surveillance-capitalism`
 - [Suspicious Activity Report](concepts/suspicious-activity-report.md) — `urn:ngm:class:suspicious-activity-report`
 - [Sustainability](concepts/sustainability.md) — `urn:ngm:class:sustainability`
+- [Sustainability Disclosure](concepts/sustainability-disclosure.md) — `urn:ngm:class:sustainability-disclosure`
 - [Sustainability Framework](concepts/sustainability-framework.md) — `urn:ngm:class:sustainability-framework`
 - [SustainabilityReporting](concepts/sustainability-reporting.md) — `urn:ngm:class:sustainability-reporting`
 - [Sustainability Tool](concepts/sustainability-tool.md) — `urn:ngm:class:sustainability-tool`
@@ -8211,6 +8691,8 @@ concept_count: 9276
 - [Synchronisation](concepts/synchronisation.md) — `urn:ngm:class:synchronisation`
 - [Synchronization Protocol](concepts/synchronization-protocol.md) — `urn:ngm:class:synchronization-protocol`
 - [Synchronous Collaboration](concepts/synchronous-collaboration.md) — `urn:ngm:class:synchronous-collaboration`
+- [Synchronous Collaboration Infrastructure](concepts/synchronous-collaboration-infrastructure.md) — `urn:ngm:class:synchronous-collaboration-infrastructure`
+- [Synchronous Collaboration Tools](concepts/synchronous-collaboration-tools.md) — `urn:ngm:class:synchronous-collaboration-tools`
 - [Synchronous Communication](concepts/synchronous-communication.md) — `urn:ngm:class:synchronous-communication`
 - [Synchronous Execution](concepts/synchronous-execution.md) — `urn:ngm:class:synchronous-execution`
 - [Syntactic Interoperability](concepts/syntactic-interoperability.md) — `urn:ngm:class:syntactic-interoperability`
@@ -8228,14 +8710,18 @@ concept_count: 9276
 - [System Dynamics](concepts/system-dynamics.md) — `urn:ngm:class:system-dynamics`
 - [System Identification](concepts/system-identification.md) — `urn:ngm:class:system-identification`
 - [System Integration](concepts/system-integration.md) — `urn:ngm:class:system-integration`
+- [System Mechanism](concepts/system-mechanism.md) — `urn:ngm:class:system-mechanism`
 - [System-on-Chip](concepts/system-on-chip.md) — `urn:ngm:class:system-on-chip`
 - [System Prompt](concepts/system-prompt.md) — `urn:ngm:class:system-prompt`
 - [System Software](concepts/system-software.md) — `urn:ngm:class:system-software`
+- [System Tier](concepts/system-tier.md) — `urn:ngm:class:system-tier`
 - [Systemic Risk](concepts/systemic-risk.md) — `urn:ngm:class:systemic-risk`
 - [Systemic Risk Management](concepts/systemic-risk-management.md) — `urn:ngm:class:systemic-risk-management`
+- [Systems Analysis](concepts/systems-analysis.md) — `urn:ngm:class:systems-analysis`
 - [Systems Biology](concepts/systems-biology.md) — `urn:ngm:class:systems-biology`
 - [Systems Design](concepts/systems-design.md) — `urn:ngm:class:systems-design`
 - [Systems Engineering](concepts/systems-engineering.md) — `urn:ngm:class:systems-engineering`
+- [Systems Engineering for AI](concepts/systems-engineering-for-ai.md) — `urn:ngm:class:systems-engineering-for-ai`
 - [Systems Theory](concepts/systems-theory.md) — `urn:ngm:class:systems-theory`
 - [Systems Thinking](concepts/systems-thinking.md) — `urn:ngm:class:systems-thinking`
 - [Systolic Array](concepts/systolic-array.md) — `urn:ngm:class:systolic-array`
@@ -8252,6 +8738,7 @@ concept_count: 9276
 - [Tamper Evidence](concepts/tamper-evidence.md) — `urn:ngm:class:tamper-evidence`
 - [Tamper-Evident Storage](concepts/tamper-evident-storage.md) — `urn:ngm:class:tamper-evident-storage`
 - [Tamper Resistance](concepts/tamper-resistance.md) — `urn:ngm:class:tamper-resistance`
+- [Tangible Asset](concepts/tangible-asset.md) — `urn:ngm:class:tangible-asset`
 - [Taproot](concepts/taproot.md) — `urn:ngm:class:taproot`
 - [Taproot Assets](concepts/taproot-assets.md) — `urn:ngm:class:taproot-assets`
 - [Target Tracking](concepts/target-tracking.md) — `urn:ngm:class:target-tracking`
@@ -8268,6 +8755,7 @@ concept_count: 9276
 - [Task Execution](concepts/task-execution.md) — `urn:ngm:class:task-execution`
 - [Task Node](concepts/task-node.md) — `urn:ngm:class:task-node`
 - [Task-Oriented Dialogue](concepts/task-oriented-dialogue.md) — `urn:ngm:class:task-oriented-dialogue`
+- [Task-Oriented Dialogue Systems](concepts/task-oriented-dialogue-systems.md) — `urn:ngm:class:task-oriented-dialogue-systems`
 - [Task Planning](concepts/task-planning.md) — `urn:ngm:class:task-planning`
 - [Task Scheduling](concepts/task-scheduling.md) — `urn:ngm:class:task-scheduling`
 - [Task Space Control](concepts/task-space-control.md) — `urn:ngm:class:task-space-control`
@@ -8294,13 +8782,17 @@ concept_count: 9276
 - [Technological Leadership](concepts/technological-leadership.md) — `urn:ngm:class:technological-leadership`
 - [Technology Acceptance Model](concepts/technology-acceptance-model.md) — `urn:ngm:class:technology-acceptance-model`
 - [Technology Adoption](concepts/technology-adoption.md) — `urn:ngm:class:technology-adoption`
+- [Technology Company](concepts/technology-company.md) — `urn:ngm:class:technology-company`
 - [Technology Diffusion](concepts/technology-diffusion.md) — `urn:ngm:class:technology-diffusion`
 - [Technology Disruption Dynamics](concepts/technology-disruption-dynamics.md) — `urn:ngm:class:technology-disruption-dynamics`
 - [Technology Ecosystem](concepts/technology-ecosystem.md) — `urn:ngm:class:technology-ecosystem`
+- [Technology History](concepts/technology-history.md) — `urn:ngm:class:technology-history`
+- [Technology Industry](concepts/technology-industry.md) — `urn:ngm:class:technology-industry`
 - [Infrastructure Architecture](concepts/technology-infrastructure-domain-architecture.md) — `urn:ngm:class:technology-infrastructure-domain-architecture`
 - [Infrastructure Component](concepts/technology-infrastructure-domain-component.md) — `urn:ngm:class:technology-infrastructure-domain-component`
 - [Infrastructure Inspection](concepts/technology-infrastructure-domain-inspection.md) — `urn:ngm:class:technology-infrastructure-domain-inspection`
 - [Infrastructure Layer](concepts/technology-infrastructure-domain-layer.md) — `urn:ngm:class:technology-infrastructure-domain-layer`
+- [Technology Management](concepts/technology-management.md) — `urn:ngm:class:technology-management`
 - [Technology Policy](concepts/technology-policy.md) — `urn:ngm:class:technology-policy`
 - [Technology Power Structure Visualisation](concepts/technology-power-structure-visualisation.md) — `urn:ngm:class:technology-power-structure-visualisation`
 - [Technology Programme Delivery Planning](concepts/technology-programme-delivery-planning.md) — `urn:ngm:class:technology-programme-delivery-planning`
@@ -8335,6 +8827,7 @@ concept_count: 9276
 - [Teleoperated Robot](concepts/teleoperated-robot.md) — `urn:ngm:class:teleoperated-robot`
 - [Teleoperation](concepts/teleoperation.md) — `urn:ngm:class:teleoperation`
 - [Telepresence](concepts/telepresence.md) — `urn:ngm:class:telepresence`
+- [Telepresence Technology](concepts/telepresence-technology.md) — `urn:ngm:class:telepresence-technology`
 - [Telescope](concepts/telescope.md) — `urn:ngm:class:telescope`
 - [Telethermometer](concepts/telethermometer.md) — `urn:ngm:class:telethermometer`
 - [Temperature Sensor](concepts/temperature-sensor.md) — `urn:ngm:class:temperature-sensor`
@@ -8380,12 +8873,14 @@ concept_count: 9276
 - [Testing Process](concepts/testing-process.md) — `urn:ngm:class:testing-process`
 - [Testnet](concepts/testnet.md) — `urn:ngm:class:testnet`
 - [Tether](concepts/tether.md) — `urn:ngm:class:tether`
+- [Text-Based Authoring](concepts/text-based-authoring.md) — `urn:ngm:class:text-based-authoring`
 - [Text Classification](concepts/text-classification.md) — `urn:ngm:class:text-classification`
 - [Text Embeddings](concepts/text-embeddings.md) — `urn:ngm:class:text-embeddings`
 - [Text Encoder](concepts/text-encoder.md) — `urn:ngm:class:text-encoder`
 - [Text Generation](concepts/text-generation.md) — `urn:ngm:class:text-generation`
 - [Text Mining](concepts/text-mining.md) — `urn:ngm:class:text-mining`
 - [Text Preprocessing](concepts/text-preprocessing.md) — `urn:ngm:class:text-preprocessing`
+- [Text Segmentation](concepts/text-segmentation.md) — `urn:ngm:class:text-segmentation`
 - [Text Summarisation](concepts/text-summarisation.md) — `urn:ngm:class:text-summarisation`
 - [Text-to-3D](concepts/text-to-3-d.md) — `urn:ngm:class:text-to-3-d`
 - [Text-to-Image](concepts/text-to-image.md) — `urn:ngm:class:text-to-image`
@@ -8500,6 +8995,7 @@ concept_count: 9276
 - [Token Standard](concepts/token-standard.md) — `urn:ngm:class:token-standard`
 - [Token Swapping](concepts/token-swapping.md) — `urn:ngm:class:token-swapping`
 - [Token Transfer](concepts/token-transfer.md) — `urn:ngm:class:token-transfer`
+- [Token-Weighted Governance](concepts/token-weighted-governance.md) — `urn:ngm:class:token-weighted-governance`
 - [Token-Weighted Voting](concepts/token-weighted-voting.md) — `urn:ngm:class:token-weighted-voting`
 - [Tokenised Real World Asset Transfer](concepts/tokenised-real-world-asset-transfer.md) — `urn:ngm:class:tokenised-real-world-asset-transfer`
 - [Tokenised Securities](concepts/tokenised-securities.md) — `urn:ngm:class:tokenised-securities`
@@ -8527,6 +9023,7 @@ concept_count: 9276
 - [Torque](concepts/torque.md) — `urn:ngm:class:torque`
 - [Torque Control](concepts/torque-control.md) — `urn:ngm:class:torque-control`
 - [Torque Sensor](concepts/torque-sensor.md) — `urn:ngm:class:torque-sensor`
+- [Tort Law](concepts/tort-law.md) — `urn:ngm:class:tort-law`
 - [Total Cost of Ownership](concepts/total-cost-of-ownership.md) — `urn:ngm:class:total-cost-of-ownership`
 - [Total Ionising Dose](concepts/total-ionising-dose.md) — `urn:ngm:class:total-ionising-dose`
 - [Total Landed Cost](concepts/total-landed-cost.md) — `urn:ngm:class:total-landed-cost`
@@ -8559,6 +9056,7 @@ concept_count: 9276
 - [Trade Measure](concepts/trade-measure.md) — `urn:ngm:class:trade-measure`
 - [Trade Payment Method](concepts/trade-payment-method.md) — `urn:ngm:class:trade-payment-method`
 - [Trade Term](concepts/trade-term.md) — `urn:ngm:class:trade-term`
+- [Trading Venue](concepts/trading-venue.md) — `urn:ngm:class:trading-venue`
 - [Traditional Banking](concepts/traditional-banking.md) — `urn:ngm:class:traditional-banking`
 - [Traditional Classroom Instruction](concepts/traditional-classroom-instruction.md) — `urn:ngm:class:traditional-classroom-instruction`
 - [Traditional Corporation](concepts/traditional-corporation.md) — `urn:ngm:class:traditional-corporation`
@@ -8567,6 +9065,7 @@ concept_count: 9276
 - [Traditional Securities](concepts/traditional-securities.md) — `urn:ngm:class:traditional-securities`
 - [Traffic Management](concepts/traffic-management.md) — `urn:ngm:class:traffic-management`
 - [Traffic Shaping](concepts/traffic-shaping.md) — `urn:ngm:class:traffic-shaping`
+- [Trainable Layer](concepts/trainable-layer.md) — `urn:ngm:class:trainable-layer`
 - [Trained Data State](concepts/trained-data-state.md) — `urn:ngm:class:trained-data-state`
 - [Training and fine tuning](concepts/training-and-fine-tuning.md) — `urn:ngm:class:training-and-fine-tuning`
 - [Training Corpus](concepts/training-corpus.md) — `urn:ngm:class:training-corpus`
@@ -8617,6 +9116,7 @@ concept_count: 9276
 - [Transformative AI](concepts/transformative-ai.md) — `urn:ngm:class:transformative-ai`
 - [Transformer Architecture](concepts/transformer-architecture.md) — `urn:ngm:class:transformer-architecture`
 - [Transformers Library](concepts/transformers-library.md) — `urn:ngm:class:transformers-library`
+- [Transhumanism](concepts/transhumanism.md) — `urn:ngm:class:transhumanism`
 - [Translation](concepts/translation.md) — `urn:ngm:class:translation`
 - [Transmission Delay](concepts/transmission-delay.md) — `urn:ngm:class:transmission-delay`
 - [Transmission Network](concepts/transmission-network.md) — `urn:ngm:class:transmission-network`
@@ -8640,6 +9140,7 @@ concept_count: 9276
 - [Trapdoor Function](concepts/trapdoor-function.md) — `urn:ngm:class:trapdoor-function`
 - [Travel Rule](concepts/travel-rule.md) — `urn:ngm:class:travel-rule`
 - [Travel Rule Protocol](concepts/travel-rule-protocol.md) — `urn:ngm:class:travel-rule-protocol`
+- [Treasury Allocation Mechanism](concepts/treasury-allocation-mechanism.md) — `urn:ngm:class:treasury-allocation-mechanism`
 - [Treasury Analytics](concepts/treasury-analytics.md) — `urn:ngm:class:treasury-analytics`
 - [Treasury Diversification](concepts/treasury-diversification.md) — `urn:ngm:class:treasury-diversification`
 - [Treasury Management](concepts/treasury-management.md) — `urn:ngm:class:treasury-management`
@@ -8675,11 +9176,14 @@ concept_count: 9276
 - [Trust Mechanism](concepts/trust-mechanism.md) — `urn:ngm:class:trust-mechanism`
 - [Trust Minimisation](concepts/trust-minimisation.md) — `urn:ngm:class:trust-minimisation`
 - [Trust Model](concepts/trust-model.md) — `urn:ngm:class:trust-model`
+- [Trust Networks](concepts/trust-networks.md) — `urn:ngm:class:trust-networks`
 - [Trust Over IP Foundation](concepts/trust-over-ip-foundation.md) — `urn:ngm:class:trust-over-ip-foundation`
 - [Trust over IP Stack](concepts/trust-over-ip-stack.md) — `urn:ngm:class:trust-over-ip-stack`
 - [Trust Registry](concepts/trust-registry.md) — `urn:ngm:class:trust-registry`
 - [Trust Score Metric](concepts/trust-score-metric.md) — `urn:ngm:class:trust-score-metric`
+- [Trust Service](concepts/trust-service.md) — `urn:ngm:class:trust-service`
 - [Trust Service Provider](concepts/trust-service-provider.md) — `urn:ngm:class:trust-service-provider`
+- [Trusted Computing](concepts/trusted-computing.md) — `urn:ngm:class:trusted-computing`
 - [Trusted Execution Environment](concepts/trusted-execution-environment.md) — `urn:ngm:class:trusted-execution-environment`
 - [Trusted Execution PBFT](concepts/trusted-execution-pbft.md) — `urn:ngm:class:trusted-execution-pbft`
 - [Trusted Platform Module](concepts/trusted-platform-module.md) — `urn:ngm:class:trusted-platform-module`
@@ -8743,6 +9247,7 @@ concept_count: 9276
 - [Unicode](concepts/unicode.md) — `urn:ngm:class:unicode`
 - [Unified Communications](concepts/unified-communications.md) — `urn:ngm:class:unified-communications`
 - [Unified Hardware Access](concepts/unified-hardware-access.md) — `urn:ngm:class:unified-hardware-access`
+- [Uninformed Search](concepts/uninformed-search.md) — `urn:ngm:class:uninformed-search`
 - [Unique Content Variation](concepts/unique-content-variation.md) — `urn:ngm:class:unique-content-variation`
 - [Unique Identifier](concepts/unique-identifier.md) — `urn:ngm:class:unique-identifier`
 - [Uniswap](concepts/uniswap.md) — `urn:ngm:class:uniswap`
@@ -8776,6 +9281,7 @@ concept_count: 9276
 - [Unsupervised Learning](concepts/unsupervised-learning.md) — `urn:ngm:class:unsupervised-learning`
 - [Upper Atmosphere](concepts/upper-atmosphere.md) — `urn:ngm:class:upper-atmosphere`
 - [Upper Ontology](concepts/upper-ontology.md) — `urn:ngm:class:upper-ontology`
+- [Urban Centre](concepts/urban-centre.md) — `urn:ngm:class:urban-centre`
 - [Urban Computing](concepts/urban-computing.md) — `urn:ngm:class:urban-computing`
 - [Urban Data Platform](concepts/urban-data-platform.md) — `urn:ngm:class:urban-data-platform`
 - [Urban Heat Monitoring](concepts/urban-heat-monitoring.md) — `urn:ngm:class:urban-heat-monitoring`
@@ -8802,6 +9308,7 @@ concept_count: 9276
 - [User Awareness](concepts/user-awareness.md) — `urn:ngm:class:user-awareness`
 - [User Behaviour Data](concepts/user-behaviour-data.md) — `urn:ngm:class:user-behaviour-data`
 - [User-Centred Design](concepts/user-centred-design.md) — `urn:ngm:class:user-centred-design`
+- [User-Centric Identity](concepts/user-centric-identity.md) — `urn:ngm:class:user-centric-identity`
 - [User Consent Token](concepts/user-consent-token.md) — `urn:ngm:class:user-consent-token`
 - [User Context Awareness](concepts/user-context-awareness.md) — `urn:ngm:class:user-context-awareness`
 - [User Control](concepts/user-control.md) — `urn:ngm:class:user-control`
@@ -8816,6 +9323,7 @@ concept_count: 9276
 - [User Interface](concepts/user-interface.md) — `urn:ngm:class:user-interface`
 - [User Interface Architecture](concepts/user-interface-architecture.md) — `urn:ngm:class:user-interface-architecture`
 - [User Interface Design](concepts/user-interface-design.md) — `urn:ngm:class:user-interface-design`
+- [User Interface Model](concepts/user-interface-model.md) — `urn:ngm:class:user-interface-model`
 - [User Interface Standard](concepts/user-interface-standard.md) — `urn:ngm:class:user-interface-standard`
 - [User Monitoring](concepts/user-monitoring.md) — `urn:ngm:class:user-monitoring`
 - [User Navigation](concepts/user-navigation.md) — `urn:ngm:class:user-navigation`
@@ -8829,6 +9337,7 @@ concept_count: 9276
 - [User Safety](concepts/user-safety.md) — `urn:ngm:class:user-safety`
 - [User Segment](concepts/user-segment.md) — `urn:ngm:class:user-segment`
 - [User Sovereignty](concepts/user-sovereignty.md) — `urn:ngm:class:user-sovereignty`
+- [User State Management](concepts/user-state-management.md) — `urn:ngm:class:user-state-management`
 - [User Trust](concepts/user-trust.md) — `urn:ngm:class:user-trust`
 - [Utility AI](concepts/utility-ai.md) — `urn:ngm:class:utility-ai`
 - [Utility Function](concepts/utility-function.md) — `urn:ngm:class:utility-function`
@@ -8910,6 +9419,7 @@ concept_count: 9276
 - [Verified Data State](concepts/verified-data-state.md) — `urn:ngm:class:verified-data-state`
 - [Verra VCS Methodology](concepts/verra-vcs-methodology.md) — `urn:ngm:class:verra-vcs-methodology`
 - [Version Control](concepts/version-control.md) — `urn:ngm:class:version-control`
+- [Version-Controlled Artefact](concepts/version-controlled-artefact.md) — `urn:ngm:class:version-controlled-artefact`
 - [Version History](concepts/version-history.md) — `urn:ngm:class:version-history`
 - [Versioning System](concepts/versioning-system.md) — `urn:ngm:class:versioning-system`
 - [Vertex Attribute](concepts/vertex-attribute.md) — `urn:ngm:class:vertex-attribute`
@@ -8928,7 +9438,9 @@ concept_count: 9276
 - [Vibration Isolation](concepts/vibration-isolation.md) — `urn:ngm:class:vibration-isolation`
 - [Vibration Testing](concepts/vibration-testing.md) — `urn:ngm:class:vibration-testing`
 - [Video Async](concepts/video-async.md) — `urn:ngm:class:video-async`
+- [Video-based Communication](concepts/video-based-communication.md) — `urn:ngm:class:video-based-communication`
 - [Video Codec](concepts/video-codec.md) — `urn:ngm:class:video-codec`
+- [Video Codec Standards](concepts/video-codec-standards.md) — `urn:ngm:class:video-codec-standards`
 - [Video Compression](concepts/video-compression.md) — `urn:ngm:class:video-compression`
 - [Video Conferencing](concepts/video-conferencing.md) — `urn:ngm:class:video-conferencing`
 - [Video Encoding](concepts/video-encoding.md) — `urn:ngm:class:video-encoding`
@@ -8946,6 +9458,7 @@ concept_count: 9276
 - [Virtual Assistant](concepts/virtual-assistant.md) — `urn:ngm:class:virtual-assistant`
 - [Virtual Background](concepts/virtual-background.md) — `urn:ngm:class:virtual-background`
 - [Virtual Camera](concepts/virtual-camera.md) — `urn:ngm:class:virtual-camera`
+- [Virtual Character System](concepts/virtual-character-system.md) — `urn:ngm:class:virtual-character-system`
 - [Virtual City Model](concepts/virtual-city-model.md) — `urn:ngm:class:virtual-city-model`
 - [Virtual Classroom](concepts/virtual-classroom.md) — `urn:ngm:class:virtual-classroom`
 - [Virtual Clinic](concepts/virtual-clinic.md) — `urn:ngm:class:virtual-clinic`
@@ -8978,6 +9491,7 @@ concept_count: 9276
 - [Virtual Location](concepts/virtual-location.md) — `urn:ngm:class:virtual-location`
 - [Virtual Machine](concepts/virtual-machine.md) — `urn:ngm:class:virtual-machine`
 - [Virtual Meeting](concepts/virtual-meeting.md) — `urn:ngm:class:virtual-meeting`
+- [Virtual Meeting Structure](concepts/virtual-meeting-structure.md) — `urn:ngm:class:virtual-meeting-structure`
 - [Virtual Model](concepts/virtual-model.md) — `urn:ngm:class:virtual-model`
 - [Virtual Museum Tour](concepts/virtual-museum-tour.md) — `urn:ngm:class:virtual-museum-tour`
 - [Virtual Nation State](concepts/virtual-nation-state.md) — `urn:ngm:class:virtual-nation-state`
@@ -8997,6 +9511,7 @@ concept_count: 9276
 - [Virtual Property Right](concepts/virtual-property-right.md) — `urn:ngm:class:virtual-property-right`
 - [Virtual Reality](concepts/virtual-reality.md) — `urn:ngm:class:virtual-reality`
 - [Virtual Reality Applications](concepts/virtual-reality-applications.md) — `urn:ngm:class:virtual-reality-applications`
+- [Virtual Reality Experience](concepts/virtual-reality-experience.md) — `urn:ngm:class:virtual-reality-experience`
 - [Virtual Reality Platform](concepts/virtual-reality-platform.md) — `urn:ngm:class:virtual-reality-platform`
 - [Virtual Reality Telepresence](concepts/virtual-reality-telepresence.md) — `urn:ngm:class:virtual-reality-telepresence`
 - [Virtual Replica](concepts/virtual-replica.md) — `urn:ngm:class:virtual-replica`
@@ -9029,6 +9544,8 @@ concept_count: 9276
 - [Vision Transformer](concepts/vision-transformer.md) — `urn:ngm:class:vision-transformer`
 - [visionflow](concepts/visionflow.md) — `urn:ngm:class:visionflow`
 - [VisioningLab-Property-Crosswalk](concepts/visioning-lab-property-crosswalk.md) — `urn:ngm:class:visioning-lab-property-crosswalk`
+- [Visual Collaboration Tools](concepts/visual-collaboration-tools.md) — `urn:ngm:class:visual-collaboration-tools`
+- [Visual Communication](concepts/visual-communication.md) — `urn:ngm:class:visual-communication`
 - [Visual Design](concepts/visual-design.md) — `urn:ngm:class:visual-design`
 - [Visual Development](concepts/visual-development.md) — `urn:ngm:class:visual-development`
 - [Visual Effects](concepts/visual-effects.md) — `urn:ngm:class:visual-effects`
@@ -9060,16 +9577,19 @@ concept_count: 9276
 - [Voice User Interface](concepts/voice-user-interface.md) — `urn:ngm:class:voice-user-interface`
 - [Volume Rendering](concepts/volume-rendering.md) — `urn:ngm:class:volume-rendering`
 - [Volumetric Capture](concepts/volumetric-capture.md) — `urn:ngm:class:volumetric-capture`
+- [Volumetric Display](concepts/volumetric-display.md) — `urn:ngm:class:volumetric-display`
 - [Volumetric Rendering](concepts/volumetric-rendering.md) — `urn:ngm:class:volumetric-rendering`
 - [Volumetric Video](concepts/volumetric-video.md) — `urn:ngm:class:volumetric-video`
 - [Voluntary Carbon Market](concepts/voluntary-carbon-market.md) — `urn:ngm:class:voluntary-carbon-market`
 - [Voronoi Diagram](concepts/voronoi-diagram.md) — `urn:ngm:class:voronoi-diagram`
 - [Vote Delegation](concepts/vote-delegation.md) — `urn:ngm:class:vote-delegation`
 - [Vote Escrow](concepts/vote-escrow.md) — `urn:ngm:class:vote-escrow`
+- [Voting Instrument](concepts/voting-instrument.md) — `urn:ngm:class:voting-instrument`
 - [Voting Mechanism](concepts/voting-mechanism.md) — `urn:ngm:class:voting-mechanism`
 - [Voting Power](concepts/voting-power.md) — `urn:ngm:class:voting-power`
 - [Voting Round](concepts/voting-round.md) — `urn:ngm:class:voting-round`
 - [Voting System](concepts/voting-system.md) — `urn:ngm:class:voting-system`
+- [Voting Theory](concepts/voting-theory.md) — `urn:ngm:class:voting-theory`
 - [Votium](concepts/votium.md) — `urn:ngm:class:votium`
 - [Voxel](concepts/voxel.md) — `urn:ngm:class:voxel`
 - [Voxel Grid](concepts/voxel-grid.md) — `urn:ngm:class:voxel-grid`
@@ -9128,6 +9648,7 @@ concept_count: 9276
 - [WCO SAFE Framework](concepts/wco-safe-framework.md) — `urn:ngm:class:wco-safe-framework`
 - [WD14 Tagger](concepts/wd14-tagger.md) — `urn:ngm:class:wd14-tagger`
 - [Weak-to-Strong Generalisation](concepts/weak-to-strong-generalisation.md) — `urn:ngm:class:weak-to-strong-generalisation`
+- [Weapons of Mass Destruction](concepts/weapons-of-mass-destruction.md) — `urn:ngm:class:weapons-of-mass-destruction`
 - [Wearable AI](concepts/wearable-ai.md) — `urn:ngm:class:wearable-ai`
 - [Wearable Computing](concepts/wearable-computing.md) — `urn:ngm:class:wearable-computing`
 - [Wearable Computing Platform](concepts/wearable-computing-platform.md) — `urn:ngm:class:wearable-computing-platform`
@@ -9139,6 +9660,8 @@ concept_count: 9276
 - [Web Api](concepts/web-api.md) — `urn:ngm:class:web-api`
 - [Web Application](concepts/web-application.md) — `urn:ngm:class:web-application`
 - [Web Application Firewall](concepts/web-application-firewall.md) — `urn:ngm:class:web-application-firewall`
+- [Web Architecture](concepts/web-architecture.md) — `urn:ngm:class:web-architecture`
+- [Web Archive](concepts/web-archive.md) — `urn:ngm:class:web-archive`
 - [WebAssembly](concepts/web-assembly.md) — `urn:ngm:class:web-assembly`
 - [WebAuthn](concepts/web-authn.md) — `urn:ngm:class:web-authn`
 - [Web Browser](concepts/web-browser.md) — `urn:ngm:class:web-browser`
@@ -9160,6 +9683,7 @@ concept_count: 9276
 - [WebXR](concepts/web-xr.md) — `urn:ngm:class:web-xr`
 - [WebXR API](concepts/web-xr-api.md) — `urn:ngm:class:web-xr-api`
 - [Web3](concepts/web3.md) — `urn:ngm:class:web3`
+- [Web3 Stack](concepts/web3-stack.md) — `urn:ngm:class:web3-stack`
 - [Web3 Wallet](concepts/web3-wallet.md) — `urn:ngm:class:web3-wallet`
 - [WebDriver BiDi](concepts/webdriver-bidi.md) — `urn:ngm:class:webdriver-bidi`
 - [WebGPU](concepts/webgpu.md) — `urn:ngm:class:webgpu`
@@ -9207,8 +9731,10 @@ concept_count: 9276
 - [Work-in-Progress Inventory](concepts/work-in-progress-inventory.md) — `urn:ngm:class:work-in-progress-inventory`
 - [Workflow Automation](concepts/workflow-automation.md) — `urn:ngm:class:workflow-automation`
 - [Workflow Engine](concepts/workflow-engine.md) — `urn:ngm:class:workflow-engine`
+- [Workflow Execution Engine](concepts/workflow-execution-engine.md) — `urn:ngm:class:workflow-execution-engine`
 - [Workflow JSON Format](concepts/workflow-json-format.md) — `urn:ngm:class:workflow-json-format`
 - [Workflow Orchestration](concepts/workflow-orchestration.md) — `urn:ngm:class:workflow-orchestration`
+- [Workflow Orchestration System](concepts/workflow-orchestration-system.md) — `urn:ngm:class:workflow-orchestration-system`
 - [Workflow Serialisation](concepts/workflow-serialisation.md) — `urn:ngm:class:workflow-serialisation`
 - [Workforce Augmentation](concepts/workforce-augmentation.md) — `urn:ngm:class:workforce-augmentation`
 - [Workforce Development](concepts/workforce-development.md) — `urn:ngm:class:workforce-development`
@@ -9253,6 +9779,7 @@ concept_count: 9276
 - [XR Framework](concepts/xr-framework.md) — `urn:ngm:class:xr-framework`
 - [XR Hardware](concepts/xr-hardware.md) — `urn:ngm:class:xr-hardware`
 - [XR Headset](concepts/xr-headset.md) — `urn:ngm:class:xr-headset`
+- [XR Input Technologies](concepts/xr-input-technologies.md) — `urn:ngm:class:xr-input-technologies`
 - [XR Meeting Space](concepts/xr-meeting-space.md) — `urn:ngm:class:xr-meeting-space`
 - [XR Runtime Environment](concepts/xr-runtime-environment.md) — `urn:ngm:class:xr-runtime-environment`
 - [XR Technical Standard](concepts/xr-technical-standard.md) — `urn:ngm:class:xr-technical-standard`
@@ -9275,6 +9802,7 @@ concept_count: 9276
 - [Zero-Knowledge Machine Learning](concepts/zero-knowledge-machine-learning.md) — `urn:ngm:class:zero-knowledge-machine-learning`
 - [Zero-Knowledge Proof](concepts/zero-knowledge-proof.md) — `urn:ngm:class:zero-knowledge-proof`
 - [Zero-Knowledge Rollup](concepts/zero-knowledge-rollup.md) — `urn:ngm:class:zero-knowledge-rollup`
+- [Zero-Knowledge System](concepts/zero-knowledge-system.md) — `urn:ngm:class:zero-knowledge-system`
 - [ZeRO Redundancy Optimiser](concepts/zero-redundancy-optimiser.md) — `urn:ngm:class:zero-redundancy-optimiser`
 - [Zero Shot Learning](concepts/zero-shot-learning.md) — `urn:ngm:class:zero-shot-learning`
 - [Zero-Shot Prompting](concepts/zero-shot-prompting.md) — `urn:ngm:class:zero-shot-prompting`

@@ -214,6 +214,11 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:protocol-design",
+      "label": "Protocol Design",
+      "slug": "protocol-design"
+    },
+    {
       "id": "urn:ngm:class:append-only-log",
       "label": "Append-Only Log",
       "slug": "append-only-log"
@@ -254,6 +259,11 @@
       "slug": "state-machine-replication"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -267,6 +277,16 @@
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
       "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -294,11 +314,6 @@
       "slug": "ai-model-architecture"
     },
     {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
       "id": "urn:ngm:class:concurrent-computing",
       "label": "Concurrent Computing",
       "slug": "concurrent-computing"
@@ -307,6 +322,11 @@
       "id": "urn:ngm:class:coordination-systems",
       "label": "Coordination Systems",
       "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
     },
     {
       "id": "urn:ngm:class:distributed-collaboration",
@@ -327,6 +347,16 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
     }
   ],
   "inheritedRelations": {
@@ -462,8 +492,8 @@
         "label": "Network Infrastructure"
       },
       {
-        "id": "urn:ngm:class:node-operators",
-        "label": "Node Operators"
+        "id": "urn:ngm:class:node-operator",
+        "label": "Node Operator"
       }
     ],
     "implements": [
@@ -624,8 +654,8 @@
         "label": "Supply Chain Provenance"
       },
       {
-        "id": "urn:ngm:class:tokenised-deposits",
-        "label": "Tokenised Deposits"
+        "id": "urn:ngm:class:tokenised-deposit",
+        "label": "Tokenised Deposit"
       },
       {
         "id": "urn:ngm:class:trade-finance",
@@ -694,6 +724,10 @@
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
+      },
+      {
+        "id": "urn:ngm:class:infrastructure",
+        "label": "Infrastructure"
       }
     ],
     "relatedTo": [
@@ -710,6 +744,10 @@
         "label": "Network Component"
       },
       {
+        "id": "urn:ngm:class:layer2",
+        "label": "Layer 2"
+      },
+      {
         "id": "urn:ngm:class:bitcoin",
         "label": "Bitcoin"
       },
@@ -724,10 +762,6 @@
       {
         "id": "urn:ngm:class:ethereum",
         "label": "Ethereum"
-      },
-      {
-        "id": "urn:ngm:class:immutability",
-        "label": "Immutability"
       }
     ]
   },
@@ -813,6 +847,10 @@
     {
       "slug": "proof-of-work",
       "label": "Proof Of Work"
+    },
+    {
+      "slug": "protocol-architecture",
+      "label": "Protocol Architecture"
     },
     {
       "slug": "zero-knowledge",

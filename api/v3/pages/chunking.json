@@ -473,6 +473,10 @@
         "label": "Machine Learning"
       },
       {
+        "id": "urn:ngm:class:information-retrieval",
+        "label": "Information Retrieval"
+      },
+      {
         "id": "urn:ngm:class:machine-translation",
         "label": "Machine Translation"
       },
@@ -540,6 +544,10 @@
     {
       "slug": "source-attribution",
       "label": "Source Attribution"
+    },
+    {
+      "slug": "text-segmentation",
+      "label": "Text Segmentation"
     }
   ],
   "reviewBinding": {

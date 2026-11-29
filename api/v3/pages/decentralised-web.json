@@ -346,7 +346,7 @@
         "label": "Internet Archive"
       },
       {
-        "id": "urn:ngm:class:open-sats",
+        "id": "urn:ngm:class:opensats",
         "label": "OpenSats"
       },
       {
@@ -437,6 +437,11 @@
       "id": "urn:ngm:class:protocol",
       "label": "Protocol",
       "slug": "protocol"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -534,6 +539,11 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
+    },
+    {
       "id": "urn:ngm:class:distributed-computing",
       "label": "Distributed Computing",
       "slug": "distributed-computing"
@@ -569,6 +579,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:human-computer-interaction",
       "label": "Human Computer Interaction",
       "slug": "human-computer-interaction"
@@ -589,19 +604,24 @@
       "slug": "documentation"
     },
     {
-      "id": "urn:ngm:class:data",
-      "label": "Data",
-      "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:data",
+      "label": "Data",
+      "slug": "data"
     }
   ],
   "inheritedRelations": {
@@ -801,12 +821,12 @@
         "label": "Application Layer"
       },
       {
-        "id": "urn:ngm:class:centralised-database",
-        "label": "Centralised Database"
+        "id": "urn:ngm:class:native-application",
+        "label": "Native Application"
       },
       {
-        "id": "urn:ngm:class:traditional-financial-system",
-        "label": "Traditional Financial System"
+        "id": "urn:ngm:class:centralised-database",
+        "label": "Centralised Database"
       }
     ],
     "bridgesTo": [
@@ -921,6 +941,10 @@
         "label": "Open Standard"
       },
       {
+        "id": "urn:ngm:class:whatwg",
+        "label": "WHATWG"
+      },
+      {
         "id": "urn:ngm:class:iso-iec-23257-2021",
         "label": "ISO-IEC 23257 2021"
       },
@@ -939,10 +963,6 @@
       {
         "id": "urn:ngm:class:ieee-p2418",
         "label": "IEEE P2418"
-      },
-      {
-        "id": "urn:ngm:class:isda-common-domain-model",
-        "label": "ISDA Common Domain Model"
       }
     ],
     "partOf": [
@@ -1448,7 +1468,7 @@
       "label": "Open Protocol"
     },
     {
-      "slug": "open-sats",
+      "slug": "opensats",
       "label": "OpenSats"
     },
     {
@@ -1816,6 +1836,10 @@
     {
       "slug": "trust-and-safety",
       "label": "Trust and Safety"
+    },
+    {
+      "slug": "web-architecture",
+      "label": "Web Architecture"
     }
   ],
   "reviewBinding": {

@@ -174,8 +174,8 @@
         "label": "Search Algorithm"
       },
       {
-        "id": "urn:ngm:class:planning-algorithms",
-        "label": "Planning Algorithms"
+        "id": "urn:ngm:class:planning-algorithm",
+        "label": "Planning Algorithm"
       },
       {
         "id": "urn:ngm:class:probabilistic-reasoning",
@@ -426,6 +426,16 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:digital-entertainment",
+      "label": "Digital Entertainment",
+      "slug": "digital-entertainment"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
+    },
+    {
       "id": "urn:ngm:class:real-time-computing",
       "label": "Real-Time Computing",
       "slug": "real-time-computing"
@@ -441,14 +451,14 @@
       "slug": "distributed-system"
     },
     {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -523,16 +533,16 @@
         "label": "Training Data"
       },
       {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
+        "id": "urn:ngm:class:user-research",
+        "label": "User Research"
+      },
+      {
         "id": "urn:ngm:class:deterministic-scheduling",
         "label": "Deterministic Scheduling"
-      },
-      {
-        "id": "urn:ngm:class:interrupt-handling",
-        "label": "Interrupt Handling"
-      },
-      {
-        "id": "urn:ngm:class:real-time-operating-system",
-        "label": "Real-Time Operating System"
       }
     ],
     "enables": [
@@ -603,6 +613,10 @@
     ],
     "contrastsWith": [
       {
+        "id": "urn:ngm:class:autonomous-agent",
+        "label": "Autonomous Agent"
+      },
+      {
         "id": "urn:ngm:class:batch-processing",
         "label": "Batch Processing"
       },
@@ -625,10 +639,6 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
       },
       {
         "id": "urn:ngm:class:application-layer",
@@ -665,8 +675,8 @@
         "label": "Telecollaboration"
       },
       {
-        "id": "urn:ngm:class:inference",
-        "label": "Machine Learning Inference"
+        "id": "urn:ngm:class:augmented-reality",
+        "label": "Augmented Reality"
       }
     ],
     "uses": [
@@ -705,6 +715,14 @@
     ],
     "supports": [
       {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
         "id": "urn:ngm:class:autonomous-system",
         "label": "Autonomous System"
       },
@@ -727,14 +745,6 @@
       {
         "id": "urn:ngm:class:microservices",
         "label": "Microservices"
-      },
-      {
-        "id": "urn:ngm:class:stream-processing",
-        "label": "Stream Processing"
-      },
-      {
-        "id": "urn:ngm:class:ai-ethics",
-        "label": "AI Ethics"
       }
     ],
     "standardizedBy": [
@@ -1032,8 +1042,8 @@
       "label": "Personalised Game Experience"
     },
     {
-      "slug": "planning-algorithms",
-      "label": "Planning Algorithms"
+      "slug": "planning-algorithm",
+      "label": "Planning Algorithm"
     },
     {
       "slug": "player-modelling",
@@ -1190,12 +1200,24 @@
       "label": "AI Game Agent"
     },
     {
+      "slug": "applied-artificial-intelligence",
+      "label": "Applied Artificial Intelligence"
+    },
+    {
       "slug": "computational-creativity",
       "label": "Computational Creativity"
     },
     {
+      "slug": "entertainment-technology",
+      "label": "Entertainment Technology"
+    },
+    {
       "slug": "ieee-cig",
       "label": "IEEE CIG"
+    },
+    {
+      "slug": "interactive-computing",
+      "label": "Interactive Computing"
     }
   ],
   "reviewBinding": {

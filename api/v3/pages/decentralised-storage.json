@@ -185,10 +185,6 @@
       {
         "id": "urn:ngm:class:web-3-infrastructure",
         "label": "Web3 Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
       }
     ],
     "relatedTo": [
@@ -207,6 +203,10 @@
       {
         "id": "urn:ngm:class:data-sovereignty",
         "label": "Data Sovereignty"
+      },
+      {
+        "id": "urn:ngm:class:peer-to-peer-network",
+        "label": "Peer-to-Peer Network"
       }
     ]
   },

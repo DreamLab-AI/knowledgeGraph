@@ -17,7 +17,7 @@ hasPart:
   - urn:ngm:class:event-log
   - urn:ngm:class:system-state-snapshots
   - urn:ngm:class:timestamp-records
-  - urn:ngm:class:transaction-records
+  - urn:ngm:class:transaction-record
   - urn:ngm:class:user-activity-logs
   - urn:ngm:class:cryptographic-hash-chain
   - urn:ngm:class:digital-signature-record

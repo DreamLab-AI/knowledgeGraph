@@ -13,7 +13,6 @@ is-a:
   - urn:ngm:class:software-architecture
 hasPart:
   - urn:ngm:class:hardware-component
-  - urn:ngm:class:ai-system-component
   - urn:ngm:class:neural-network-component
   - urn:ngm:class:neural-network-layer
   - urn:ngm:class:software-module
@@ -114,6 +113,7 @@ relatedTo:
   - urn:ngm:class:knowledge-distillation
   - urn:ngm:class:responsible-ai
   - urn:ngm:class:benchmarks
+  - urn:ngm:class:ai-system-component
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T20:09:53Z"}
 ---
 

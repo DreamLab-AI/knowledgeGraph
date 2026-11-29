@@ -521,14 +521,29 @@
       "slug": "sc-platform-and-environment"
     },
     {
+      "id": "urn:ngm:class:social-system",
+      "label": "Social System",
+      "slug": "social-system"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
     },
     {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
       "id": "urn:ngm:class:symbolic-reasoning",
       "label": "Symbolic Reasoning",
       "slug": "symbolic-reasoning"
+    },
+    {
+      "id": "urn:ngm:class:web-technology",
+      "label": "Web Technology",
+      "slug": "web-technology"
     },
     {
       "id": "urn:ngm:class:workflow-automation",
@@ -591,6 +606,11 @@
       "slug": "machine-learning"
     },
     {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
       "id": "urn:ngm:class:neural-network",
       "label": "Neural Network",
       "slug": "neural-network"
@@ -606,6 +626,11 @@
       "slug": "robotics"
     },
     {
+      "id": "urn:ngm:class:sc-interaction",
+      "label": "Interaction Technology",
+      "slug": "sc-interaction"
+    },
+    {
       "id": "urn:ngm:class:simulation",
       "label": "Simulation",
       "slug": "simulation"
@@ -614,6 +639,16 @@
       "id": "urn:ngm:class:spatial-computing",
       "label": "Spatial Computing",
       "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:system",
+      "label": "System",
+      "slug": "system"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:systems-theory",

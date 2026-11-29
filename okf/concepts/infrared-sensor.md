@@ -10,9 +10,8 @@ quality: 0.5
 is-a:
   - urn:ngm:class:robo-perception
   - urn:ngm:class:exteroceptive-sensor
-  - urn:ngm:class:optoelectronicdevice
+  - urn:ngm:class:sensor
   - urn:ngm:class:proximity-sensor
-  - urn:ngm:class:thermalimager
 hasPart:
   - urn:ngm:class:analog-to-digital-converter
   - urn:ngm:class:signal-amplifier

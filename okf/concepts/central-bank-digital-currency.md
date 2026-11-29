@@ -72,7 +72,6 @@ contrastsWith:
   - urn:ngm:class:stablecoin
   - urn:ngm:class:commercial-bank-deposit
   - urn:ngm:class:stablecoin
-  - urn:ngm:class:commercial-bank-deposits
   - urn:ngm:class:physical-cash
   - urn:ngm:class:e-money
   - urn:ngm:class:fednow

@@ -298,6 +298,56 @@
       "id": "urn:ngm:class:programming-paradigm",
       "label": "Programming Paradigm",
       "slug": "programming-paradigm"
+    },
+    {
+      "id": "urn:ngm:class:statistical-model",
+      "label": "Statistical Model",
+      "slug": "statistical-model"
+    },
+    {
+      "id": "urn:ngm:class:probabilistic-model",
+      "label": "Probabilistic Model",
+      "slug": "probabilistic-model"
+    },
+    {
+      "id": "urn:ngm:class:bayesian-inference",
+      "label": "Bayesian Inference",
+      "slug": "bayesian-inference"
+    },
+    {
+      "id": "urn:ngm:class:generative-model",
+      "label": "Generative Model",
+      "slug": "generative-model"
+    },
+    {
+      "id": "urn:ngm:class:statistical-learning-theory",
+      "label": "Statistical Learning Theory",
+      "slug": "statistical-learning-theory"
+    },
+    {
+      "id": "urn:ngm:class:probabilistic-inference",
+      "label": "Probabilistic Inference",
+      "slug": "probabilistic-inference"
+    },
+    {
+      "id": "urn:ngm:class:statistical-inference",
+      "label": "Statistical Inference",
+      "slug": "statistical-inference"
+    },
+    {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
+      "id": "urn:ngm:class:probability-theory",
+      "label": "Probability Theory",
+      "slug": "probability-theory"
+    },
+    {
+      "id": "urn:ngm:class:measure-theory",
+      "label": "Measure Theory",
+      "slug": "measure-theory"
     }
   ],
   "inheritedRelations": {
@@ -495,6 +545,14 @@
       {
         "id": "urn:ngm:class:shallow-machine-learning",
         "label": "Shallow Machine Learning"
+      },
+      {
+        "id": "urn:ngm:class:deterministic-model",
+        "label": "Deterministic Model"
+      },
+      {
+        "id": "urn:ngm:class:frequentist-statistics",
+        "label": "Frequentist Statistics"
       }
     ],
     "bridgesTo": [
@@ -619,6 +677,18 @@
       {
         "id": "urn:ngm:class:alan-turing-institute",
         "label": "Alan Turing Institute"
+      },
+      {
+        "id": "urn:ngm:class:aistats",
+        "label": "AISTATS"
+      },
+      {
+        "id": "urn:ngm:class:bayesian-analysis-journal",
+        "label": "Bayesian Analysis Journal"
+      },
+      {
+        "id": "urn:ngm:class:journal-of-machine-learning-research",
+        "label": "Journal of Machine Learning Research"
       }
     ],
     "partOf": [
@@ -629,6 +699,14 @@
       {
         "id": "urn:ngm:class:programming-paradigm",
         "label": "Programming Paradigm"
+      },
+      {
+        "id": "urn:ngm:class:statistics",
+        "label": "Statistics"
+      },
+      {
+        "id": "urn:ngm:class:measure-theory",
+        "label": "Measure Theory"
       }
     ],
     "relatedTo": [
@@ -920,6 +998,10 @@
     {
       "slug": "attention-weight",
       "label": "Attention Weight"
+    },
+    {
+      "slug": "parametric-model",
+      "label": "Parametric Model"
     },
     {
       "slug": "transformer-architecture",

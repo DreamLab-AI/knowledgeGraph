@@ -203,6 +203,11 @@
       "slug": "embedded-system"
     },
     {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
       "id": "urn:ngm:class:industrial-robot",
       "label": "Industrial Robot",
       "slug": "industrial-robot"
@@ -221,6 +226,11 @@
       "id": "urn:ngm:class:mobile-robot-platform",
       "label": "Mobile Robot Platform",
       "slug": "mobile-robot-platform"
+    },
+    {
+      "id": "urn:ngm:class:product-design",
+      "label": "Product Design",
+      "slug": "product-design"
     },
     {
       "id": "urn:ngm:class:robotics-platform",
@@ -248,9 +258,19 @@
       "slug": "control-system"
     },
     {
+      "id": "urn:ngm:class:creative-practice",
+      "label": "Creative Practice",
+      "slug": "creative-practice"
+    },
+    {
       "id": "urn:ngm:class:cyber-physical-systems",
       "label": "Cyber Physical Systems",
       "slug": "cyber-physical-systems"
+    },
+    {
+      "id": "urn:ngm:class:design-thinking",
+      "label": "Design Thinking",
+      "slug": "design-thinking"
     },
     {
       "id": "urn:ngm:class:digital-twin",
@@ -268,9 +288,19 @@
       "slug": "embodied-ai"
     },
     {
+      "id": "urn:ngm:class:engineering-design",
+      "label": "Engineering Design",
+      "slug": "engineering-design"
+    },
+    {
       "id": "urn:ngm:class:ground-robot",
       "label": "Ground Robot",
       "slug": "ground-robot"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -323,6 +353,16 @@
       "slug": "robotics-systems"
     },
     {
+      "id": "urn:ngm:class:sc-content-and-assets",
+      "label": "Content and Assets",
+      "slug": "sc-content-and-assets"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
       "id": "urn:ngm:class:simulation-environment",
       "label": "Simulation Environment",
       "slug": "simulation-environment"
@@ -331,6 +371,11 @@
       "id": "urn:ngm:class:software-framework",
       "label": "Software Framework",
       "slug": "software-framework"
+    },
+    {
+      "id": "urn:ngm:class:systems-thinking",
+      "label": "Systems Thinking",
+      "slug": "systems-thinking"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -348,11 +393,6 @@
       "slug": "digital-infrastructure"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
-    },
-    {
       "id": "urn:ngm:class:industrial-automation",
       "label": "IndustrialAutomation",
       "slug": "industrial-automation"
@@ -361,6 +401,11 @@
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
     },
     {
       "id": "urn:ngm:class:machine-learning",
@@ -378,14 +423,29 @@
       "slug": "robotic-system"
     },
     {
-      "id": "urn:ngm:class:sc-platform-and-environment",
-      "label": "Platform and Environment",
-      "slug": "sc-platform-and-environment"
-    },
-    {
       "id": "urn:ngm:class:simulation",
       "label": "Simulation",
       "slug": "simulation"
+    },
+    {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:systems-theory",
+      "label": "Systems Theory",
+      "slug": "systems-theory"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -401,16 +461,6 @@
       "id": "urn:ngm:class:artificial-intelligence-core",
       "label": "Artificial Intelligence Core",
       "slug": "artificial-intelligence-core"
-    },
-    {
-      "id": "urn:ngm:class:spatial-computing",
-      "label": "Spatial Computing",
-      "slug": "spatial-computing"
-    },
-    {
-      "id": "urn:ngm:class:human-computer-interaction",
-      "label": "Human Computer Interaction",
-      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {

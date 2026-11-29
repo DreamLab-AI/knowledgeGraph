@@ -118,8 +118,8 @@
         "label": "Transformer Architecture"
       },
       {
-        "id": "urn:ngm:class:multilingual-models",
-        "label": "Multilingual Models"
+        "id": "urn:ngm:class:multilingual-model",
+        "label": "Multilingual Model"
       },
       {
         "id": "urn:ngm:class:code-generation",

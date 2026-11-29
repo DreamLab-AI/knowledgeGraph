@@ -21,7 +21,7 @@ requires:
 enables:
   - urn:ngm:class:distributed-training
   - urn:ngm:class:collaborative-analytics
-  - urn:ngm:class:data-clean-rooms
+  - urn:ngm:class:data-clean-room
 dependsOn:
   - urn:ngm:class:zero-knowledge-proof
   - urn:ngm:class:trusted-execution-environment

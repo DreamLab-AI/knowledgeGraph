@@ -26,12 +26,7 @@
   "qualityScore": 0.72,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:data-provenance",
-        "label": "Data Provenance"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:data-catalogue",
@@ -155,6 +150,10 @@
       {
         "id": "urn:ngm:class:data-mesh",
         "label": "Data Mesh"
+      },
+      {
+        "id": "urn:ngm:class:data-provenance",
+        "label": "Data Provenance"
       }
     ]
   },

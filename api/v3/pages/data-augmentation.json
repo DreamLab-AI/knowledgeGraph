@@ -68,10 +68,6 @@
         "label": "Feature-Space Augmentation"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
         "id": "urn:ngm:class:variational-autoencoder",
         "label": "Variational Autoencoder"
       },
@@ -265,6 +261,10 @@
       {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
+      },
+      {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
       }
     ]
   },

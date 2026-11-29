@@ -9,8 +9,6 @@ maturity: mature
 quality: 0.62
 is-a:
   - urn:ngm:class:observability
-hasPart:
-  - urn:ngm:class:performance-monitoring
 requires:
   - urn:ngm:class:telemetry
 enables:

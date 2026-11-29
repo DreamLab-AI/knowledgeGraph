@@ -14,7 +14,7 @@ is-a:
 hasPart:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:ground-truth-labels
-  - urn:ngm:class:held-out-test-sets
+  - urn:ngm:class:held-out-test-set
   - urn:ngm:class:benchmark-evaluation
   - urn:ngm:class:annotation-pipelines
   - urn:ngm:class:dataset
@@ -22,7 +22,7 @@ hasPart:
 requires:
   - urn:ngm:class:evaluation-metric
   - urn:ngm:class:ground-truth-labels
-  - urn:ngm:class:held-out-test-sets
+  - urn:ngm:class:held-out-test-set
   - urn:ngm:class:annotation-pipelines
   - urn:ngm:class:data-curation
 enables:

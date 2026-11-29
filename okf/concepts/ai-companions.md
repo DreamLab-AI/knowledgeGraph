@@ -12,7 +12,7 @@ is-a:
   - urn:ngm:class:affective-computing-system
   - urn:ngm:class:conversational-ai
   - urn:ngm:class:ai-agent
-  - urn:ngm:class:large-language-model-application
+  - urn:ngm:class:llm-application
   - urn:ngm:class:consumer-ai-product
 hasPart:
   - urn:ngm:class:content-moderation
@@ -66,7 +66,7 @@ uses:
   - urn:ngm:class:speech-synthesis
   - urn:ngm:class:direct-preference-optimisation
   - urn:ngm:class:live2d-animation
-  - urn:ngm:class:safety-classifiers
+  - urn:ngm:class:safety-classifier
 supports:
   - urn:ngm:class:mental-health-self-help
   - urn:ngm:class:social-skills-training

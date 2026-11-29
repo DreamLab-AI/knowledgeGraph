@@ -327,6 +327,11 @@
       "slug": "digital-infrastructure"
     },
     {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -337,6 +342,11 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
       "id": "urn:ngm:class:distributed-system",
       "label": "Distributed System",
       "slug": "distributed-system"
@@ -345,6 +355,11 @@
       "id": "urn:ngm:class:infra-computing-and-cloud",
       "label": "Computing and Cloud",
       "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -520,16 +535,16 @@
         "label": "On-Premises Computing"
       },
       {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
+      },
+      {
         "id": "urn:ngm:class:centralised-computing",
         "label": "Centralised Computing"
       },
       {
         "id": "urn:ngm:class:centralised-system",
         "label": "Centralised System"
-      },
-      {
-        "id": "urn:ngm:class:monolithic-architecture",
-        "label": "Monolithic Architecture"
       }
     ],
     "bridgesTo": [
@@ -658,6 +673,14 @@
       {
         "id": "urn:ngm:class:ietf",
         "label": "IETF"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
       }
     ],
     "partOf": [
@@ -879,6 +902,10 @@
     {
       "slug": "container-image",
       "label": "Container Image"
+    },
+    {
+      "slug": "deployment-artifact",
+      "label": "Deployment Artifact"
     },
     {
       "slug": "kubeflow",

@@ -54,10 +54,6 @@
       {
         "id": "urn:ngm:class:tokenization",
         "label": "Tokenisation"
-      },
-      {
-        "id": "urn:ngm:class:document-retrieval",
-        "label": "Document Retrieval"
       }
     ],
     "requires": [
@@ -758,6 +754,10 @@
     {
       "slug": "neural-information-retrieval",
       "label": "Neural Information Retrieval"
+    },
+    {
+      "slug": "probabilistic-relevance-model",
+      "label": "Probabilistic Relevance Model"
     },
     {
       "slug": "retrieval-augmented-generation",

@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:bounding-box-regression",
-        "label": "Bounding Box Regression"
-      },
-      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       }
@@ -100,6 +96,10 @@
       {
         "id": "urn:ngm:class:bounding-volume-hierarchy",
         "label": "Bounding Volume Hierarchy"
+      },
+      {
+        "id": "urn:ngm:class:bounding-box-regression",
+        "label": "Bounding Box Regression"
       }
     ]
   },

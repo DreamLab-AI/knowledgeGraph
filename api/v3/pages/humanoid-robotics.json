@@ -179,6 +179,11 @@
       "slug": "ai-research-area"
     },
     {
+      "id": "urn:ngm:class:legged-robot",
+      "label": "Legged Robot",
+      "slug": "legged-robot"
+    },
+    {
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
@@ -591,6 +596,10 @@
       {
         "id": "urn:ngm:class:robotic-system",
         "label": "Robotic System"
+      },
+      {
+        "id": "urn:ngm:class:mobile-robot",
+        "label": "Mobile Robot"
       },
       {
         "id": "urn:ngm:class:artificial-intelligence",

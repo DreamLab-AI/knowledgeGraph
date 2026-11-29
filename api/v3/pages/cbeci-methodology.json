@@ -74,6 +74,11 @@
       "slug": "environmental-assessment"
     },
     {
+      "id": "urn:ngm:class:environmental-impact-metric",
+      "label": "Environmental Impact Metric",
+      "slug": "environmental-impact-metric"
+    },
+    {
       "id": "urn:ngm:class:life-cycle-assessment",
       "label": "Life Cycle Assessment",
       "slug": "life-cycle-assessment"
@@ -87,11 +92,6 @@
       "id": "urn:ngm:class:performance-metrics",
       "label": "Performance Metrics",
       "slug": "performance-metrics"
-    },
-    {
-      "id": "urn:ngm:class:sustainabilitymetric",
-      "label": "SustainabilityMetric",
-      "slug": "sustainabilitymetric"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -134,6 +134,11 @@
       "slug": "sc-governance-and-safety"
     },
     {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
       "id": "urn:ngm:class:distributed-ledger",
       "label": "Distributed Ledger",
       "slug": "distributed-ledger"
@@ -142,6 +147,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:probability-theory",
+      "label": "Probability Theory",
+      "slug": "probability-theory"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -179,6 +189,11 @@
       "slug": "human-computer-interaction"
     },
     {
+      "id": "urn:ngm:class:measure-theory",
+      "label": "Measure Theory",
+      "slug": "measure-theory"
+    },
+    {
       "id": "urn:ngm:class:multi-party-database",
       "label": "Multi-Party Database",
       "slug": "multi-party-database"
@@ -197,6 +212,11 @@
       "id": "urn:ngm:class:bc-network-component",
       "label": "Network Component (Blockchain)",
       "slug": "bc-network-component"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:dc-protocol-and-infra",
@@ -249,6 +269,11 @@
       "slug": "coordination-systems"
     },
     {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -272,6 +297,21 @@
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     }
   ],
   "inheritedRelations": {
@@ -399,16 +439,16 @@
         "label": "Distributed Ledger"
       },
       {
-        "id": "urn:ngm:class:audit-logging",
-        "label": "Logging"
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
       },
       {
-        "id": "urn:ngm:class:observability",
-        "label": "Observability"
+        "id": "urn:ngm:class:emissions-database",
+        "label": "Emissions Database"
       },
       {
-        "id": "urn:ngm:class:decentralised-finance",
-        "label": "Decentralised Finance"
+        "id": "urn:ngm:class:energy-metering",
+        "label": "Energy Metering"
       }
     ],
     "implements": [
@@ -617,6 +657,18 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting System"
+      },
+      {
+        "id": "urn:ngm:class:green-computing-initiative",
+        "label": "Green Computing Initiative"
+      },
+      {
+        "id": "urn:ngm:class:sustainability-framework",
+        "label": "Sustainability Framework"
+      },
+      {
         "id": "urn:ngm:class:sustainability",
         "label": "Sustainability"
       },
@@ -625,28 +677,16 @@
         "label": "Artificial Intelligence"
       },
       {
+        "id": "urn:ngm:class:measure-theory",
+        "label": "Measure Theory"
+      },
+      {
         "id": "urn:ngm:class:distributed-ledger",
         "label": "Distributed Ledger"
       },
       {
         "id": "urn:ngm:class:computer-science",
         "label": "Computer Science"
-      },
-      {
-        "id": "urn:ngm:class:blockchain-network",
-        "label": "Blockchain Network"
-      },
-      {
-        "id": "urn:ngm:class:network-architecture",
-        "label": "Network Architecture"
-      },
-      {
-        "id": "urn:ngm:class:network-infrastructure",
-        "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:telecommunications-infrastructure",
-        "label": "Telecommunications Infrastructure"
       }
     ],
     "relatedTo": [

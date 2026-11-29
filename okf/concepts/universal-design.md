@@ -22,7 +22,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:spatial-computing
   - urn:ngm:class:artificial-intelligence-ethics
-  - urn:ngm:class:natural-language-interfaces
+  - urn:ngm:class:natural-language-interface
 supports:
   - urn:ngm:class:human-factors
   - urn:ngm:class:product-design

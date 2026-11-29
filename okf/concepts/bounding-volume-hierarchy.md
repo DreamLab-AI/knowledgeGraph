@@ -30,7 +30,7 @@ dependsOn:
 implements:
   - urn:ngm:class:spatial-partitioning
 contrastsWith:
-  - urn:ngm:class:kd-tree
+  - urn:ngm:class:k-d-tree
   - urn:ngm:class:octree-spatial-index
   - urn:ngm:class:uniform-grid
 bridgesTo:

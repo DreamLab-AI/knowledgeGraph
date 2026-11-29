@@ -1240,6 +1240,10 @@
       "label": "Graphics API"
     },
     {
+      "slug": "light-transport",
+      "label": "Light Transport"
+    },
+    {
       "slug": "rasterization",
       "label": "Rasterization"
     },

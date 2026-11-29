@@ -14,7 +14,7 @@ is-a:
 hasPart:
   - urn:ngm:class:stator
   - urn:ngm:class:rotor
-  - urn:ngm:class:bearings
+  - urn:ngm:class:bearing
   - urn:ngm:class:shaft
   - urn:ngm:class:power-terminals
 requires:

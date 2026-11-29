@@ -48,7 +48,7 @@ dependsOn:
   - urn:ngm:class:game-theory
   - urn:ngm:class:reinforcement-learning
   - urn:ngm:class:search-algorithm
-  - urn:ngm:class:planning-algorithms
+  - urn:ngm:class:planning-algorithm
   - urn:ngm:class:probabilistic-reasoning
   - urn:ngm:class:neural-network
   - urn:ngm:class:large-language-model

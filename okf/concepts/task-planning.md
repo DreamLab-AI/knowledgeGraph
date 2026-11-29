@@ -21,7 +21,6 @@ hasPart:
   - urn:ngm:class:hierarchical-task-network
   - urn:ngm:class:mcts
   - urn:ngm:class:pddl
-  - urn:ngm:class:task-and-motion-planning
   - urn:ngm:class:world-model
   - urn:ngm:class:plan-library
   - urn:ngm:class:action-schema
@@ -86,6 +85,7 @@ relatedTo:
   - urn:ngm:class:explainable-ai
   - urn:ngm:class:knowledge-representation
   - urn:ngm:class:motion-planning
+  - urn:ngm:class:task-and-motion-planning
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

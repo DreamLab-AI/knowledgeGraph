@@ -205,8 +205,8 @@
         "label": "Data Cards"
       },
       {
-        "id": "urn:ngm:class:data-splits",
-        "label": "Data Splits"
+        "id": "urn:ngm:class:data-split",
+        "label": "Data Split"
       },
       {
         "id": "urn:ngm:class:features",

@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:test-driven-development",
         "label": "Test-Driven Development"
-      },
-      {
-        "id": "urn:ngm:class:continuous-integration",
-        "label": "Continuous Integration"
       }
     ],
     "requires": [
@@ -200,8 +196,8 @@
         "label": "Code Generation"
       },
       {
-        "id": "urn:ngm:class:devops",
-        "label": "DevOps"
+        "id": "urn:ngm:class:continuous-integration",
+        "label": "Continuous Integration"
       }
     ],
     "requires": [

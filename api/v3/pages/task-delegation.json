@@ -152,14 +152,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Policy-Based Access Control"
-      },
-      {
-        "id": "urn:ngm:class:attribute-based-access-control",
-        "label": "Attribute-Based Access Control"
-      },
-      {
         "id": "urn:ngm:class:relationship-based-access-control",
         "label": "Relationship-Based Access Control"
       },
@@ -182,6 +174,14 @@
       {
         "id": "urn:ngm:class:authorisation",
         "label": "Authorisation"
+      },
+      {
+        "id": "urn:ngm:class:identity-and-access-management",
+        "label": "Permission Management"
+      },
+      {
+        "id": "urn:ngm:class:identity-system",
+        "label": "Identity Store"
       }
     ],
     "requires": [
@@ -500,6 +500,14 @@
         "label": "Delegation Scope"
       },
       {
+        "id": "urn:ngm:class:access-control",
+        "label": "Policy-Based Access Control"
+      },
+      {
+        "id": "urn:ngm:class:attribute-based-access-control",
+        "label": "Attribute-Based Access Control"
+      },
+      {
         "id": "urn:ngm:class:audit",
         "label": "Audit"
       },
@@ -514,14 +522,6 @@
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
-      },
-      {
-        "id": "urn:ngm:class:privilege-escalation",
-        "label": "Privilege Escalation"
-      },
-      {
-        "id": "urn:ngm:class:separation-of-duties",
-        "label": "Separation of Duties"
       }
     ]
   },

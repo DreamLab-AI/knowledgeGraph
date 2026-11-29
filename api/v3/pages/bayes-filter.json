@@ -669,6 +669,10 @@
         "label": "Neural Network"
       },
       {
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
+      },
+      {
         "id": "urn:ngm:class:causal-inference",
         "label": "Causal Inference"
       },
@@ -687,10 +691,6 @@
       {
         "id": "urn:ngm:class:gaussian-process",
         "label": "Gaussian Process"
-      },
-      {
-        "id": "urn:ngm:class:graphical-model",
-        "label": "Probabilistic Graphical Model"
       }
     ]
   },
@@ -1114,8 +1114,16 @@
       "label": "Particle Filter"
     },
     {
+      "slug": "probabilistic-filter",
+      "label": "Probabilistic Filter"
+    },
+    {
       "slug": "probabilistic-model",
       "label": "Probabilistic Model"
+    },
+    {
+      "slug": "recursive-estimator",
+      "label": "Recursive Estimator"
     },
     {
       "slug": "tracking",

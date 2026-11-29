@@ -9,8 +9,6 @@ maturity: emerging
 quality: 0.62
 is-a:
   - urn:ngm:class:display-hardware
-hasPart:
-  - urn:ngm:class:display-hardware
 requires:
   - urn:ngm:class:display-hardware
 enables:
@@ -35,6 +33,7 @@ relatedTo:
   - urn:ngm:class:head-mounted-display
   - urn:ngm:class:augmented-reality
   - urn:ngm:class:spatial-computing
+  - urn:ngm:class:display-hardware
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:enrichment-swarm/6","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

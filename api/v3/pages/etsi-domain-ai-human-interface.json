@@ -361,6 +361,46 @@
       "id": "urn:ngm:class:standardisation-domain-concept",
       "label": "Standardisation Domain Concept",
       "slug": "standardisation-domain-concept"
+    },
+    {
+      "id": "urn:ngm:class:standardisation",
+      "label": "Standardisation",
+      "slug": "standardisation"
+    },
+    {
+      "id": "urn:ngm:class:standards",
+      "label": "Standards",
+      "slug": "standards"
+    },
+    {
+      "id": "urn:ngm:class:metaverse",
+      "label": "Metaverse",
+      "slug": "metaverse"
+    },
+    {
+      "id": "urn:ngm:class:sc-standards-and-interop",
+      "label": "Standards and Interoperability",
+      "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:multiverse",
+      "label": "Multiverse",
+      "slug": "multiverse"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:spatial-web",
+      "label": "Spatial Web",
+      "slug": "spatial-web"
     }
   ],
   "inheritedRelations": {
@@ -478,6 +518,26 @@
       {
         "id": "urn:ngm:class:technical-committee",
         "label": "Technical Committee"
+      },
+      {
+        "id": "urn:ngm:class:cloud-computing",
+        "label": "Cloud Computing"
+      },
+      {
+        "id": "urn:ngm:class:content-distribution-network",
+        "label": "Content Distribution Network"
+      },
+      {
+        "id": "urn:ngm:class:database",
+        "label": "Database"
+      },
+      {
+        "id": "urn:ngm:class:extended-reality",
+        "label": "Extended Reality"
+      },
+      {
+        "id": "urn:ngm:class:game-engine",
+        "label": "Game Engine"
       }
     ],
     "implements": [
@@ -492,6 +552,10 @@
       {
         "id": "urn:ngm:class:taxonomy-governance",
         "label": "Taxonomy Governance"
+      },
+      {
+        "id": "urn:ngm:class:metaverse",
+        "label": "Metaverse"
       }
     ],
     "contrastsWith": [
@@ -514,6 +578,18 @@
       {
         "id": "urn:ngm:class:autonomous-agent",
         "label": "Autonomous Agent"
+      },
+      {
+        "id": "urn:ngm:class:proprietary-protocol",
+        "label": "Proprietary Protocol"
+      },
+      {
+        "id": "urn:ngm:class:vendor-lock-in",
+        "label": "Vendor Lock-In"
+      },
+      {
+        "id": "urn:ngm:class:pervasive-computing",
+        "label": "Pervasive Computing"
       }
     ],
     "bridgesTo": [
@@ -618,12 +694,52 @@
       {
         "id": "urn:ngm:class:etsi",
         "label": "ETSI"
+      },
+      {
+        "id": "urn:ngm:class:ieee",
+        "label": "IEEE"
+      },
+      {
+        "id": "urn:ngm:class:khronos-group",
+        "label": "Khronos Group"
+      },
+      {
+        "id": "urn:ngm:class:metaverse-standards-forum",
+        "label": "Metaverse Standards Forum"
+      },
+      {
+        "id": "urn:ngm:class:standards-development-organisation",
+        "label": "Standards Development Organisation"
+      },
+      {
+        "id": "urn:ngm:class:ieee-p-2048",
+        "label": "IEEE P2048"
+      },
+      {
+        "id": "urn:ngm:class:3-d-asset-standard",
+        "label": "3D Asset Standard"
+      },
+      {
+        "id": "urn:ngm:class:open-xr",
+        "label": "OpenXR"
       }
     ],
     "partOf": [
       {
         "id": "urn:ngm:class:european-ai-standards-ecosystem",
         "label": "European AI Standards Ecosystem"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
+      },
+      {
+        "id": "urn:ngm:class:multiverse",
+        "label": "Multiverse"
+      },
+      {
+        "id": "urn:ngm:class:spatial-web",
+        "label": "Spatial Web"
       }
     ],
     "relatedTo": [

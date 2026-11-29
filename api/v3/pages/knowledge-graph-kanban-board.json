@@ -31,10 +31,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:active-research-projects-registry",
-        "label": "Active Research Projects Registry"
-      },
-      {
         "id": "urn:ngm:class:player-two",
         "label": "Player Two"
       }
@@ -62,6 +58,10 @@
       {
         "id": "urn:ngm:class:decentralised-agent-coordination-initiative",
         "label": "Decentralised Agent Coordination Initiative"
+      },
+      {
+        "id": "urn:ngm:class:active-research-projects-registry",
+        "label": "Active Research Projects Registry"
       }
     ]
   },
@@ -143,8 +143,8 @@
         "label": "Software Architecture"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       }
     ],
     "requires": [

@@ -270,8 +270,8 @@
         "label": "Utility Token Framework"
       },
       {
-        "id": "urn:ngm:class:property-law-frameworks",
-        "label": "Property Law Frameworks"
+        "id": "urn:ngm:class:property-law-framework",
+        "label": "Property Law Framework"
       },
       {
         "id": "urn:ngm:class:contract-law-frameworks",
@@ -471,6 +471,11 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -615,6 +620,10 @@
       {
         "id": "urn:ngm:class:rule-of-law",
         "label": "Rule of Law"
+      },
+      {
+        "id": "urn:ngm:class:jurisdiction",
+        "label": "Jurisdiction"
       }
     ],
     "implements": [
@@ -629,6 +638,18 @@
       {
         "id": "urn:ngm:class:nist-ai-risk-management-framework",
         "label": "NIST AI Risk Management Framework"
+      },
+      {
+        "id": "urn:ngm:class:privacy-by-design",
+        "label": "Data Protection by Design"
+      },
+      {
+        "id": "urn:ngm:class:privacy-requirements",
+        "label": "Privacy Requirements"
+      },
+      {
+        "id": "urn:ngm:class:security",
+        "label": "Security Obligations"
       }
     ],
     "contrastsWith": [
@@ -641,8 +662,8 @@
         "label": "Self-Regulation"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       },
       {
         "id": "urn:ngm:class:centralised-database",
@@ -751,16 +772,20 @@
         "label": "Responsible AI"
       },
       {
+        "id": "urn:ngm:class:data-governance",
+        "label": "Data Governance"
+      },
+      {
+        "id": "urn:ngm:class:trust-framework",
+        "label": "Trust Framework"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
       {
         "id": "urn:ngm:class:high-availability",
         "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
@@ -789,12 +814,12 @@
         "label": "OECD Principles on AI"
       },
       {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
+        "id": "urn:ngm:class:eu-ai-act",
+        "label": "EU AI Act"
       },
       {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
+        "id": "urn:ngm:class:gdpr",
+        "label": "GDPR"
       }
     ],
     "relatedTo": [
@@ -827,8 +852,8 @@
         "label": "Systemic Risk"
       },
       {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
+        "id": "urn:ngm:class:securities-law",
+        "label": "Securities Law"
       }
     ]
   },
@@ -1070,8 +1095,8 @@
       "label": "Progressive Decentralisation Framework"
     },
     {
-      "slug": "property-law-frameworks",
-      "label": "Property Law Frameworks"
+      "slug": "property-law-framework",
+      "label": "Property Law Framework"
     },
     {
       "slug": "proportionality-principle",
@@ -1204,8 +1229,16 @@
       "label": "CFTC"
     },
     {
+      "slug": "capital-markets-regulation",
+      "label": "Capital Markets Regulation"
+    },
+    {
       "slug": "dao-legal-structures",
       "label": "DAO Legal Structures"
+    },
+    {
+      "slug": "digital-asset-law",
+      "label": "Digital Asset Law"
     },
     {
       "slug": "disclosure",
@@ -1218,6 +1251,10 @@
     {
       "slug": "fca",
       "label": "fca"
+    },
+    {
+      "slug": "investment-law",
+      "label": "Investment Law"
     },
     {
       "slug": "mi-ca",

@@ -386,6 +386,11 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:cryptographic-key-management",
+      "label": "Cryptographic Key Management",
+      "slug": "cryptographic-key-management"
+    },
+    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
@@ -401,9 +406,19 @@
       "slug": "infra-security-and-identity"
     },
     {
+      "id": "urn:ngm:class:mobile-computing",
+      "label": "Mobile Computing",
+      "slug": "mobile-computing"
+    },
+    {
       "id": "urn:ngm:class:network-architecture",
       "label": "Network Architecture",
       "slug": "network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:self-sovereign-identity",
+      "label": "Self Sovereign Identity",
+      "slug": "self-sovereign-identity"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -416,9 +431,34 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:cryptographic-protocol",
+      "label": "Cryptographic Protocol",
+      "slug": "cryptographic-protocol"
+    },
+    {
+      "id": "urn:ngm:class:cryptography",
+      "label": "Cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": "urn:ngm:class:decentralised-identity",
+      "label": "Decentralised Identity",
+      "slug": "decentralised-identity"
+    },
+    {
+      "id": "urn:ngm:class:digital-identity",
+      "label": "Digital Identity",
+      "slug": "digital-identity"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
+    },
+    {
+      "id": "urn:ngm:class:edge-computing",
+      "label": "Edge Computing",
+      "slug": "edge-computing"
     },
     {
       "id": "urn:ngm:class:infra-data-management",
@@ -431,6 +471,21 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:privacy-enhancing-technologies",
+      "label": "Privacy Enhancing Technologies",
+      "slug": "privacy-enhancing-technologies"
+    },
+    {
+      "id": "urn:ngm:class:trust-framework",
+      "label": "Trust Framework",
+      "slug": "trust-framework"
+    },
+    {
+      "id": "urn:ngm:class:user-centric-identity",
+      "label": "User-Centric Identity",
+      "slug": "user-centric-identity"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -439,6 +494,186 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:bc-governance-and-regulation",
+      "label": "Governance and Regulation",
+      "slug": "bc-governance-and-regulation"
+    },
+    {
+      "id": "urn:ngm:class:certification-scheme",
+      "label": "Certification Scheme",
+      "slug": "certification-scheme"
+    },
+    {
+      "id": "urn:ngm:class:cloud-computing",
+      "label": "Cloud Computing",
+      "slug": "cloud-computing"
+    },
+    {
+      "id": "urn:ngm:class:cryptographic-security",
+      "label": "Cryptographic Security",
+      "slug": "cryptographic-security"
+    },
+    {
+      "id": "urn:ngm:class:decentralised-architecture",
+      "label": "Decentralised Architecture",
+      "slug": "decentralised-architecture"
+    },
+    {
+      "id": "urn:ngm:class:distributed-computing",
+      "label": "Distributed Computing",
+      "slug": "distributed-computing"
+    },
+    {
+      "id": "urn:ngm:class:governance-framework",
+      "label": "Governance Framework",
+      "slug": "governance-framework"
+    },
+    {
+      "id": "urn:ngm:class:identity",
+      "label": "Identity",
+      "slug": "identity"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:latency-sensitive-infrastructure",
+      "label": "Latency-Sensitive Infrastructure",
+      "slug": "latency-sensitive-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:network-function-virtualization",
+      "label": "Network Function Virtualization",
+      "slug": "network-function-virtualization"
+    },
+    {
+      "id": "urn:ngm:class:policy-framework",
+      "label": "Policy Framework",
+      "slug": "policy-framework"
+    },
+    {
+      "id": "urn:ngm:class:privacy-preserving",
+      "label": "Privacy-Preserving",
+      "slug": "privacy-preserving"
+    },
+    {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:architecture",
+      "label": "Architecture",
+      "slug": "architecture"
+    },
+    {
+      "id": "urn:ngm:class:compliance-framework",
+      "label": "Compliance Framework",
+      "slug": "compliance-framework"
+    },
+    {
+      "id": "urn:ngm:class:computing-infrastructure",
+      "label": "Computing Infrastructure",
+      "slug": "computing-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:concurrent-computing",
+      "label": "Concurrent Computing",
+      "slug": "concurrent-computing"
+    },
+    {
+      "id": "urn:ngm:class:coordination-systems",
+      "label": "Coordination Systems",
+      "slug": "coordination-systems"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:networked-systems",
+      "label": "Networked Systems",
+      "slug": "networked-systems"
+    },
+    {
+      "id": "urn:ngm:class:organisational-framework",
+      "label": "Organisational Framework",
+      "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
+      "id": "urn:ngm:class:neural-network-architecture",
+      "label": "Neural Network Architecture",
+      "slug": "neural-network-architecture"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:model-architecture",
+      "label": "Model Architecture",
+      "slug": "model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:system-architecture",
+      "label": "System Architecture",
+      "slug": "system-architecture"
+    },
+    {
+      "id": "urn:ngm:class:software-architecture",
+      "label": "Software Architecture",
+      "slug": "software-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     }
   ],
   "inheritedRelations": {
@@ -570,12 +805,12 @@
         "label": "Public Key Infrastructure"
       },
       {
-        "id": "urn:ngm:class:backpropagation",
-        "label": "Backpropagation"
+        "id": "urn:ngm:class:cryptographic-key",
+        "label": "Cryptographic Key"
       },
       {
-        "id": "urn:ngm:class:gradient-descent",
-        "label": "Gradient Descent"
+        "id": "urn:ngm:class:private-key",
+        "label": "Private Key"
       }
     ],
     "implements": [
@@ -642,8 +877,8 @@
         "label": "Traditional Financial System"
       },
       {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
+        "id": "urn:ngm:class:password-management",
+        "label": "Password Management"
       }
     ],
     "bridgesTo": [
@@ -800,8 +1035,20 @@
         "label": "Telecommunications Infrastructure"
       },
       {
+        "id": "urn:ngm:class:security-architecture",
+        "label": "Security Architecture"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
+      },
+      {
+        "id": "urn:ngm:class:cryptography",
+        "label": "Cryptography"
       }
     ],
     "relatedTo": [
@@ -1225,8 +1472,8 @@
       "label": "Username Password Authentication"
     },
     {
-      "slug": "verifiable-presentations",
-      "label": "Verifiable Presentations"
+      "slug": "verifiable-presentation",
+      "label": "Verifiable Presentation"
     },
     {
       "slug": "w3-c",
@@ -1303,6 +1550,10 @@
       "label": "Credential Management"
     },
     {
+      "slug": "cryptographic-key-container",
+      "label": "Cryptographic Key Container"
+    },
+    {
       "slug": "decentralised-identifier",
       "label": "Decentralised Identifier"
     },
@@ -1323,8 +1574,16 @@
       "label": "Identity Verification"
     },
     {
+      "slug": "mobile-application",
+      "label": "Mobile Application"
+    },
+    {
       "slug": "non-repudiation",
       "label": "Non-Repudiation"
+    },
+    {
+      "slug": "self-sovereign-identity-component",
+      "label": "Self-Sovereign Identity Component"
     },
     {
       "slug": "stablecoin-regulation",

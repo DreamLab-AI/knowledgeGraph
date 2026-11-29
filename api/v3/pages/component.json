@@ -40,10 +40,6 @@
         "label": "Hardware Component"
       },
       {
-        "id": "urn:ngm:class:ai-system-component",
-        "label": "AI System Component"
-      },
-      {
         "id": "urn:ngm:class:neural-network-component",
         "label": "Neural Network Component"
       },
@@ -423,6 +419,10 @@
       {
         "id": "urn:ngm:class:benchmarks",
         "label": "Benchmark"
+      },
+      {
+        "id": "urn:ngm:class:ai-system-component",
+        "label": "AI System Component"
       }
     ]
   },

@@ -40,8 +40,8 @@
         "label": "Toil Reduction"
       },
       {
-        "id": "urn:ngm:class:postmortem",
-        "label": "Postmortem"
+        "id": "urn:ngm:class:post-mortem",
+        "label": "Post-Mortem"
       }
     ],
     "requires": [

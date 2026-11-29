@@ -9,7 +9,7 @@ maturity: emerging
 quality: 0.75
 is-a:
   - urn:ngm:class:telepresence
-  - urn:ngm:class:haptic-technology
+  - urn:ngm:class:haptics
 requires:
   - urn:ngm:class:teleoperation
   - urn:ngm:class:guaranteed-bandwidth

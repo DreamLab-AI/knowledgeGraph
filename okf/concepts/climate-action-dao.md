@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:decentralised-autonomous-organisation
   - urn:ngm:class:climate-finance
   - urn:ngm:class:collective-governance
-  - urn:ngm:class:impactinvestment
 hasPart:
   - urn:ngm:class:impact-metrics
   - urn:ngm:class:voting-mechanism

@@ -46,7 +46,7 @@ dependsOn:
   - urn:ngm:class:supply-chain-transparency
   - urn:ngm:class:satellite-data
   - urn:ngm:class:ai
-  - urn:ngm:class:erp-systems
+  - urn:ngm:class:erp-system
 implements:
   - urn:ngm:class:location-based-accounting
   - urn:ngm:class:market-based-accounting

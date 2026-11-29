@@ -28,10 +28,6 @@
   "relationships": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:computer-hardware",
-        "label": "Computer Hardware"
-      },
-      {
         "id": "urn:ngm:class:cache-layer",
         "label": "Cache"
       },
@@ -149,6 +145,10 @@
       {
         "id": "urn:ngm:class:computer-architecture",
         "label": "Computer Architecture"
+      },
+      {
+        "id": "urn:ngm:class:computer-hardware",
+        "label": "Computer Hardware"
       }
     ]
   },

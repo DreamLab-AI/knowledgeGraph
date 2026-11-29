@@ -20,7 +20,7 @@ hasPart:
   - urn:ngm:class:least-to-most-prompting
   - urn:ngm:class:re-act
   - urn:ngm:class:programme-of-thought
-  - urn:ngm:class:graph-of-thought
+  - urn:ngm:class:graph-of-thoughts
   - urn:ngm:class:zero-shot-prompting
   - urn:ngm:class:tree-of-thoughts
   - urn:ngm:class:automatic-chain-of-thought

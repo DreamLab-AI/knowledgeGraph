@@ -9,7 +9,6 @@ maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:bc-governance-and-regulation
-  - urn:ngm:class:framework
   - urn:ngm:class:governance-framework
   - urn:ngm:class:policy-framework
   - urn:ngm:class:certification-scheme

@@ -89,7 +89,7 @@ standardizedBy:
   - urn:ngm:class:deep-speed
   - urn:ngm:class:hugging-face
   - urn:ngm:class:linux-foundation
-  - urn:ngm:class:py-torch-foundation
+  - urn:ngm:class:pytorch-foundation
   - urn:ngm:class:tensor-flow
 relatedTo:
   - urn:ngm:class:dvc

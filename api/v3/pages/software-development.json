@@ -277,8 +277,8 @@
         "label": "Programming Language"
       },
       {
-        "id": "urn:ngm:class:software-design-patterns",
-        "label": "Software Design Patterns"
+        "id": "urn:ngm:class:software-design-pattern",
+        "label": "Software Design Pattern"
       },
       {
         "id": "urn:ngm:class:testing-process",

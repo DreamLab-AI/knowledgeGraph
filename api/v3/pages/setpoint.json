@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:sensor",
@@ -115,6 +110,10 @@
       {
         "id": "urn:ngm:class:trajectory",
         "label": "Trajectory"
+      },
+      {
+        "id": "urn:ngm:class:control-theory",
+        "label": "Control Theory"
       }
     ]
   },
@@ -128,11 +127,6 @@
       "id": "urn:ngm:class:robo-actuation-and-control",
       "label": "Actuation and Control",
       "slug": "robo-actuation-and-control"
-    },
-    {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -527,10 +521,6 @@
         "label": "System Identification"
       },
       {
-        "id": "urn:ngm:class:control-theory",
-        "label": "Control Theory"
-      },
-      {
         "id": "urn:ngm:class:impedance-control",
         "label": "Impedance Control"
       },
@@ -549,6 +539,10 @@
       {
         "id": "urn:ngm:class:iot-sensor",
         "label": "IoT Sensors"
+      },
+      {
+        "id": "urn:ngm:class:machine-vision",
+        "label": "Machine Vision"
       }
     ]
   },

@@ -10,7 +10,6 @@ quality: 0.5
 is-a:
   - urn:ngm:class:robo-actuation-and-control
   - urn:ngm:class:robotic-system
-  - urn:ngm:class:feedback-systems
 hasPart:
   - urn:ngm:class:controller
   - urn:ngm:class:sensor-interface

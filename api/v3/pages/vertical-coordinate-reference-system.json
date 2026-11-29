@@ -102,10 +102,6 @@
   "inheritedRelations": {
     "hasPart": [
       {
-        "id": "urn:ngm:class:geospatial-data",
-        "label": "Geospatial Data"
-      },
-      {
         "id": "urn:ngm:class:point-cloud-generation",
         "label": "Point Cloud Generation"
       },
@@ -132,6 +128,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:data-quality",
+        "label": "Data Quality"
       }
     ],
     "requires": [

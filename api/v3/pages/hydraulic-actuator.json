@@ -363,6 +363,16 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:control-system",
+      "label": "Control System",
+      "slug": "control-system"
+    },
+    {
+      "id": "urn:ngm:class:hardware-component",
+      "label": "Hardware Component",
+      "slug": "hardware-component"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
@@ -373,19 +383,14 @@
       "slug": "automation"
     },
     {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
+      "id": "urn:ngm:class:robotic-system",
+      "label": "Robotic System",
+      "slug": "robotic-system"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -398,6 +403,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:robo-robot-type",
+      "label": "Robot Type",
+      "slug": "robo-robot-type"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -406,6 +421,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -465,16 +490,16 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
+        "id": "urn:ngm:class:real-time-computing",
+        "label": "Real-Time Computing"
       },
       {
-        "id": "urn:ngm:class:kinematics",
-        "label": "Kinematics"
+        "id": "urn:ngm:class:sensor-input",
+        "label": "Sensor Input"
       },
       {
-        "id": "urn:ngm:class:code-review",
-        "label": "Code Review"
+        "id": "urn:ngm:class:time-synchronisation",
+        "label": "Timing Synchronisation"
       }
     ],
     "enables": [
@@ -503,12 +528,12 @@
         "label": "Robot Kinematics"
       },
       {
-        "id": "urn:ngm:class:autonomous-manufacturing",
-        "label": "Autonomous Manufacturing"
+        "id": "urn:ngm:class:adaptive-behaviour",
+        "label": "Adaptive Behaviour"
       },
       {
-        "id": "urn:ngm:class:humanoid-robotics",
-        "label": "Humanoid Robotics"
+        "id": "urn:ngm:class:motion-control",
+        "label": "Motion Control"
       }
     ],
     "dependsOn": [
@@ -533,12 +558,16 @@
         "label": "Sensor"
       },
       {
-        "id": "urn:ngm:class:feedback-loop",
-        "label": "Feedback Loops"
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
       },
       {
-        "id": "urn:ngm:class:logic",
-        "label": "Programmable Logic Controllers"
+        "id": "urn:ngm:class:control-algorithm",
+        "label": "Control Algorithm"
+      },
+      {
+        "id": "urn:ngm:class:power-supply",
+        "label": "Power Supply"
       }
     ],
     "implements": [
@@ -557,16 +586,28 @@
         "label": "Transducer"
       },
       {
+        "id": "urn:ngm:class:component",
+        "label": "Software Component"
+      },
+      {
+        "id": "urn:ngm:class:virtual-machine",
+        "label": "Virtual Machine"
+      },
+      {
         "id": "urn:ngm:class:human-in-the-loop",
         "label": "Human in the Loop"
       },
       {
-        "id": "urn:ngm:class:hardware-engineering",
-        "label": "Hardware Engineering"
+        "id": "urn:ngm:class:virtual-agent",
+        "label": "Virtual Agent"
       },
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:hardware-engineering",
+        "label": "Hardware Engineering"
       }
     ],
     "bridgesTo": [
@@ -583,24 +624,24 @@
         "label": "Internet of Things"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
+        "id": "urn:ngm:class:ai-agent",
+        "label": "AI Agent"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
       },
       {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
+        "id": "urn:ngm:class:ai-accelerator",
+        "label": "AI Accelerator"
       },
       {
-        "id": "urn:ngm:class:agent",
-        "label": "Intelligent Agents"
+        "id": "urn:ngm:class:gpu-compute",
+        "label": "GPU Compute"
       },
       {
-        "id": "urn:ngm:class:machine-learning-engineering",
-        "label": "Machine Learning Engineering"
+        "id": "urn:ngm:class:neuromorphic-chip",
+        "label": "Neuromorphic Chip"
       }
     ],
     "uses": [
@@ -621,23 +662,31 @@
         "label": "Robot Operating System"
       },
       {
+        "id": "urn:ngm:class:bus-interface",
+        "label": "Bus Interface"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:computer-vision",
         "label": "Computer Vision"
       },
       {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
-      },
-      {
-        "id": "urn:ngm:class:natural-language-processing",
-        "label": "Natural Language Processing"
-      },
-      {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
       }
     ],
     "supports": [
+      {
+        "id": "urn:ngm:class:device-drivers",
+        "label": "Device Driver"
+      },
+      {
+        "id": "urn:ngm:class:operating-system",
+        "label": "Operating System"
+      },
       {
         "id": "urn:ngm:class:business-process-management",
         "label": "Business Process Management"
@@ -651,19 +700,35 @@
         "label": "Supply Chain Management"
       },
       {
+        "id": "urn:ngm:class:collaborative-systems-modality-robotics",
+        "label": "Collaborative Robotics"
+      },
+      {
+        "id": "urn:ngm:class:human-robot-interaction",
+        "label": "Human Robot Interaction"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
-      },
-      {
-        "id": "urn:ngm:class:high-availability",
-        "label": "High Availability"
-      },
-      {
-        "id": "urn:ngm:class:scalability",
-        "label": "Scalability"
       }
     ],
     "standardizedBy": [
+      {
+        "id": "urn:ngm:class:ieee-standards",
+        "label": "IEEE Standards"
+      },
+      {
+        "id": "urn:ngm:class:jedec",
+        "label": "JEDEC"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec",
+        "label": "ISO/IEC"
+      },
+      {
+        "id": "urn:ngm:class:open-standard",
+        "label": "Open Standard"
+      },
       {
         "id": "urn:ngm:class:ieee-std-730",
         "label": "IEEE Std 730"
@@ -679,18 +744,6 @@
       {
         "id": "urn:ngm:class:acm",
         "label": "ACM"
-      },
-      {
-        "id": "urn:ngm:class:ieee",
-        "label": "IEEE"
-      },
-      {
-        "id": "urn:ngm:class:iso-iec",
-        "label": "ISO/IEC"
-      },
-      {
-        "id": "urn:ngm:class:open-standard",
-        "label": "Open Standard"
       }
     ],
     "partOf": [
@@ -709,6 +762,14 @@
       {
         "id": "urn:ngm:class:robot",
         "label": "Robot"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing-node",
+        "label": "Edge Computing Node"
+      },
+      {
+        "id": "urn:ngm:class:embedded-system",
+        "label": "Embedded System"
       }
     ],
     "relatedTo": [
@@ -725,6 +786,10 @@
         "label": "Kinematics"
       },
       {
+        "id": "urn:ngm:class:electric-linear-actuator",
+        "label": "Linear Actuator"
+      },
+      {
         "id": "urn:ngm:class:industrial-automation",
         "label": "IndustrialAutomation"
       },
@@ -739,10 +804,6 @@
       {
         "id": "urn:ngm:class:soft-robotics",
         "label": "Soft Robotics"
-      },
-      {
-        "id": "urn:ngm:class:spacecraft-mechanism",
-        "label": "Spacecraft Mechanism"
       }
     ]
   },
@@ -1086,6 +1147,14 @@
   ],
   "backlinks": [
     {
+      "slug": "fluid-power-system",
+      "label": "Fluid Power System"
+    },
+    {
+      "slug": "force-control-system",
+      "label": "Force Control System"
+    },
+    {
       "slug": "hydraulic-cylinder",
       "label": "Hydraulic Cylinder"
     },
@@ -1100,6 +1169,14 @@
     {
       "slug": "mechanical-component",
       "label": "Mechanical Component"
+    },
+    {
+      "slug": "mechanical-transducer",
+      "label": "Mechanical Transducer"
+    },
+    {
+      "slug": "motion-control-device",
+      "label": "Motion Control Device"
     },
     {
       "slug": "pneumatic-actuator",

@@ -459,10 +459,6 @@
     ],
     "partOf": [
       {
-        "id": "urn:ngm:class:peer-to-peer-network",
-        "label": "Peer-to-Peer Network"
-      },
-      {
         "id": "urn:ngm:class:web-3-infrastructure",
         "label": "Web3 Infrastructure"
       }

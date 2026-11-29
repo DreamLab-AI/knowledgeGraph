@@ -24,7 +24,7 @@ hasPart:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:iot-sensor
   - urn:ngm:class:temperature-logger
-  - urn:ngm:class:blockchain-records
+  - urn:ngm:class:blockchain-record
   - urn:ngm:class:alert-system
   - urn:ngm:class:data-analytics-platform
   - urn:ngm:class:certificate-of-compliance

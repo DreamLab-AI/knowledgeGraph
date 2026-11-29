@@ -89,10 +89,6 @@
         "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:fleet-management",
-        "label": "Fleet Management"
-      },
-      {
         "id": "urn:ngm:class:last-mile-delivery",
         "label": "Last-Mile Delivery"
       },
@@ -111,6 +107,10 @@
       {
         "id": "urn:ngm:class:warehouse-slotting",
         "label": "Warehouse Slotting"
+      },
+      {
+        "id": "urn:ngm:class:inventory-management",
+        "label": "Inventory Management"
       }
     ],
     "requires": [

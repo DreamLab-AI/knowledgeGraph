@@ -13,7 +13,6 @@ is-a:
   - urn:ngm:class:distributed-data-structure
 hasPart:
   - urn:ngm:class:transaction-pool
-  - urn:ngm:class:transaction
 requires:
   - urn:ngm:class:transaction-propagation
   - urn:ngm:class:gossip-protocol

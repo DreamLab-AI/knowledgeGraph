@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:ai-technique
 hasPart:
   - urn:ngm:class:state-machine
-  - urn:ngm:class:state-synchronisation
   - urn:ngm:class:state-machine-replication
 uses:
   - urn:ngm:class:event-driven-architecture
@@ -24,6 +23,7 @@ relatedTo:
   - urn:ngm:class:digital-twin
   - urn:ngm:class:consensus-mechanism
   - urn:ngm:class:state-estimation
+  - urn:ngm:class:state-synchronisation
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

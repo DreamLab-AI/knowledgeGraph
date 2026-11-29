@@ -10,7 +10,6 @@ quality: 0.7
 is-a:
   - urn:ngm:class:ai-infrastructure
   - urn:ngm:class:agent-communication-protocol
-  - urn:ngm:class:json-rpc-protocol
 hasPart:
   - urn:ngm:class:mcp-client
   - urn:ngm:class:mcp-prompt

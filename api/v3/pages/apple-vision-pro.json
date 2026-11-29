@@ -30,10 +30,6 @@
       {
         "id": "urn:ngm:class:micro-oled-display",
         "label": "Micro-OLED Display"
-      },
-      {
-        "id": "urn:ngm:class:apple-inc-technology-corporation",
-        "label": "Apple R1 Chip"
       }
     ],
     "requires": [
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:mixed-reality",
         "label": "Mixed Reality"
+      },
+      {
+        "id": "urn:ngm:class:apple-inc-technology-corporation",
+        "label": "Apple R1 Chip"
       }
     ]
   },

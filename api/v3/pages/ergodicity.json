@@ -96,6 +96,11 @@
       "slug": "mathematical-model"
     },
     {
+      "id": "urn:ngm:class:statistics",
+      "label": "Statistics",
+      "slug": "statistics"
+    },
+    {
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"

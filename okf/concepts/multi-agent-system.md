@@ -42,7 +42,7 @@ implements:
   - urn:ngm:class:contract-net-protocol
   - urn:ngm:class:fipa-acl
   - urn:ngm:class:belief-desire-intention
-  - urn:ngm:class:reactive-agents
+  - urn:ngm:class:reactive-agent
   - urn:ngm:class:fipa-standard
   - urn:ngm:class:game-theory
 contrastsWith:

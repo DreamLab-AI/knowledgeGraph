@@ -547,16 +547,16 @@
         "label": "Multi-Agent Systems"
       },
       {
+        "id": "urn:ngm:class:task-and-motion-planning",
+        "label": "Task and Motion Planning"
+      },
+      {
         "id": "urn:ngm:class:ai-application",
         "label": "AI Application"
       },
       {
         "id": "urn:ngm:class:neural-network",
         "label": "Neural Network"
-      },
-      {
-        "id": "urn:ngm:class:markov-decision-process",
-        "label": "Markov Decision Process"
       }
     ]
   },

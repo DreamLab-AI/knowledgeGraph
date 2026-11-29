@@ -32,7 +32,7 @@ uses:
   - urn:ngm:class:limit-order
   - urn:ngm:class:hedging
 partOf:
-  - urn:ngm:class:financial-markets
+  - urn:ngm:class:financial-market
 relatedTo:
   - urn:ngm:class:arbitrage
   - urn:ngm:class:algorithmic-trading

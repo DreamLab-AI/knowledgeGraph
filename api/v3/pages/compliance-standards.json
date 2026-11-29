@@ -324,8 +324,8 @@
         "label": "GENIUS Act"
       },
       {
-        "id": "urn:ngm:class:international-agreements",
-        "label": "International Agreements"
+        "id": "urn:ngm:class:international-agreement",
+        "label": "International Agreement"
       },
       {
         "id": "urn:ngm:class:mi-ca",

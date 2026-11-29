@@ -114,6 +114,11 @@
       "slug": "electromechanical-systems"
     },
     {
+      "id": "urn:ngm:class:manipulator",
+      "label": "Manipulator",
+      "slug": "manipulator"
+    },
+    {
       "id": "urn:ngm:class:manufacturing-automation",
       "label": "Manufacturing Automation",
       "slug": "manufacturing-automation"
@@ -122,6 +127,11 @@
       "id": "urn:ngm:class:programmable-logic-controller",
       "label": "Programmable Logic Controller",
       "slug": "programmable-logic-controller"
+    },
+    {
+      "id": "urn:ngm:class:robot",
+      "label": "Robot",
+      "slug": "robot"
     },
     {
       "id": "urn:ngm:class:robotics",
@@ -144,6 +154,11 @@
       "slug": "embedded-system"
     },
     {
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
+    },
+    {
       "id": "urn:ngm:class:industrial-automation",
       "label": "IndustrialAutomation",
       "slug": "industrial-automation"
@@ -157,6 +172,11 @@
       "id": "urn:ngm:class:real-time-control",
       "label": "Real-Time Control",
       "slug": "real-time-control"
+    },
+    {
+      "id": "urn:ngm:class:sc-platform-and-environment",
+      "label": "Platform and Environment",
+      "slug": "sc-platform-and-environment"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -189,6 +209,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -199,9 +224,9 @@
       "slug": "artificial-intelligence"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:robotic-system",
@@ -376,8 +401,8 @@
         "label": "Pid Controller"
       },
       {
-        "id": "urn:ngm:class:automation",
-        "label": "Automation"
+        "id": "urn:ngm:class:denavit-hartenberg-parameters",
+        "label": "Denavit-Hartenberg Convention"
       }
     ],
     "contrastsWith": [
@@ -406,12 +431,12 @@
         "label": "Operational Technology"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
+        "id": "urn:ngm:class:mobile-manipulator",
+        "label": "Autonomous Mobile Manipulator"
       },
       {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
+        "id": "urn:ngm:class:mobile-robot",
+        "label": "Mobile Robot"
       }
     ],
     "bridgesTo": [
@@ -432,20 +457,20 @@
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:predictive-maintenance",
-        "label": "Predictive Maintenance"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
         "id": "urn:ngm:class:reinforcement-learning",
         "label": "Reinforcement Learning"
       },
       {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
+        "id": "urn:ngm:class:predictive-maintenance",
+        "label": "Predictive Maintenance"
       },
       {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "uses": [
@@ -512,8 +537,8 @@
         "label": "Robotics"
       },
       {
-        "id": "urn:ngm:class:scada",
-        "label": "SCADA"
+        "id": "urn:ngm:class:flexible-manufacturing",
+        "label": "Flexible Manufacturing"
       }
     ],
     "standardizedBy": [
@@ -552,8 +577,20 @@
     ],
     "partOf": [
       {
+        "id": "urn:ngm:class:robot",
+        "label": "Robot"
+      },
+      {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
         "id": "urn:ngm:class:industrial-automation",
         "label": "Industrial Automation"
+      },
+      {
+        "id": "urn:ngm:class:cyber-physical-systems",
+        "label": "Cyber-Physical System"
       },
       {
         "id": "urn:ngm:class:control-system",
@@ -689,7 +726,16 @@
       "label": "Spatial Computing"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "coordinate-robots",
+      "label": "Coordinate Robots"
+    },
+    {
+      "slug": "fixed-base-manipulator",
+      "label": "Fixed-Base Manipulator"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

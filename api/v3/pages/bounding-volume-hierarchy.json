@@ -98,8 +98,8 @@
     ],
     "contrastsWith": [
       {
-        "id": "urn:ngm:class:kd-tree",
-        "label": "KD-Tree"
+        "id": "urn:ngm:class:k-d-tree",
+        "label": "k-d Tree"
       },
       {
         "id": "urn:ngm:class:octree-spatial-index",

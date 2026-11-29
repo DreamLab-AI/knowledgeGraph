@@ -426,6 +426,16 @@
       "slug": "blockchain"
     },
     {
+      "id": "urn:ngm:class:blockchain-protocol",
+      "label": "Blockchain Protocol",
+      "slug": "blockchain-protocol"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-scalability",
+      "label": "Blockchain Scalability",
+      "slug": "blockchain-scalability"
+    },
+    {
       "id": "urn:ngm:class:data-structure",
       "label": "Data Structure",
       "slug": "data-structure"
@@ -451,6 +461,11 @@
       "slug": "network-architecture"
     },
     {
+      "id": "urn:ngm:class:network-protocol",
+      "label": "Network Protocol",
+      "slug": "network-protocol"
+    },
+    {
       "id": "urn:ngm:class:smart-contract",
       "label": "Smart Contract",
       "slug": "smart-contract"
@@ -464,6 +479,26 @@
       "id": "urn:ngm:class:ai-model-architecture",
       "label": "AI Model Architecture",
       "slug": "ai-model-architecture"
+    },
+    {
+      "id": "urn:ngm:class:blockchain-entity",
+      "label": "Blockchain Entity",
+      "slug": "blockchain-entity"
+    },
+    {
+      "id": "urn:ngm:class:consensus-algorithm",
+      "label": "Consensus Algorithm",
+      "slug": "consensus-algorithm"
+    },
+    {
+      "id": "urn:ngm:class:cryptographic-protocol",
+      "label": "Cryptographic Protocol",
+      "slug": "cryptographic-protocol"
+    },
+    {
+      "id": "urn:ngm:class:database",
+      "label": "Database",
+      "slug": "database"
     },
     {
       "id": "urn:ngm:class:digital-agreement",
@@ -481,6 +516,11 @@
       "slug": "distributed-computing"
     },
     {
+      "id": "urn:ngm:class:distributed-protocol",
+      "label": "Distributed Protocol",
+      "slug": "distributed-protocol"
+    },
+    {
       "id": "urn:ngm:class:executable-code",
       "label": "Executable Code",
       "slug": "executable-code"
@@ -491,9 +531,29 @@
       "slug": "infra-computing-and-cloud"
     },
     {
+      "id": "urn:ngm:class:infra-network-and-comms",
+      "label": "Network and Communication",
+      "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:peerto-peer-protocol",
+      "label": "Peerto Peer Protocol",
+      "slug": "peerto-peer-protocol"
+    },
+    {
+      "id": "urn:ngm:class:performance",
+      "label": "performance",
+      "slug": "performance"
+    },
+    {
       "id": "urn:ngm:class:protocol",
       "label": "Protocol",
       "slug": "protocol"
+    },
+    {
+      "id": "urn:ngm:class:protocol-architecture",
+      "label": "Protocol Architecture",
+      "slug": "protocol-architecture"
     },
     {
       "id": "urn:ngm:class:software-engineering",
@@ -531,9 +591,14 @@
       "slug": "coordination-systems"
     },
     {
-      "id": "urn:ngm:class:infra-network-and-comms",
-      "label": "Network and Communication",
-      "slug": "infra-network-and-comms"
+      "id": "urn:ngm:class:cryptography",
+      "label": "Cryptography",
+      "slug": "cryptography"
+    },
+    {
+      "id": "urn:ngm:class:data-management",
+      "label": "Data Management",
+      "slug": "data-management"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -546,6 +611,11 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:legal-framework",
+      "label": "Legal Framework",
+      "slug": "legal-framework"
+    },
+    {
       "id": "urn:ngm:class:networked-systems",
       "label": "Networked Systems",
       "slug": "networked-systems"
@@ -556,9 +626,44 @@
       "slug": "open-standard"
     },
     {
+      "id": "urn:ngm:class:protocol-design",
+      "label": "Protocol Design",
+      "slug": "protocol-design"
+    },
+    {
+      "id": "urn:ngm:class:cryptographic-security",
+      "label": "Cryptographic Security",
+      "slug": "cryptographic-security"
+    },
+    {
+      "id": "urn:ngm:class:infra-data-management",
+      "label": "Data Management (Infrastructure)",
+      "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:infra-legal-and-regulatory",
+      "label": "Legal and Regulatory",
+      "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:networking",
+      "label": "Networking",
+      "slug": "networking"
+    },
+    {
       "id": "urn:ngm:class:sc-standards-and-interop",
       "label": "Standards and Interoperability",
       "slug": "sc-standards-and-interop"
+    },
+    {
+      "id": "urn:ngm:class:security",
+      "label": "Security",
+      "slug": "security"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:technical-standard",
@@ -566,9 +671,14 @@
       "slug": "technical-standard"
     },
     {
-      "id": "urn:ngm:class:infra-legal-and-regulatory",
-      "label": "Legal and Regulatory",
-      "slug": "infra-legal-and-regulatory"
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
+      "id": "urn:ngm:class:infra-security-and-identity",
+      "label": "Security and Identity",
+      "slug": "infra-security-and-identity"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -599,16 +709,6 @@
       "id": "urn:ngm:class:data",
       "label": "Data",
       "slug": "data"
-    },
-    {
-      "id": "urn:ngm:class:data-management",
-      "label": "Data Management",
-      "slug": "data-management"
-    },
-    {
-      "id": "urn:ngm:class:infra-data-management",
-      "label": "Data Management (Infrastructure)",
-      "slug": "infra-data-management"
     }
   ],
   "inheritedRelations": {
@@ -974,16 +1074,16 @@
         "label": "Distributed Ledger"
       },
       {
+        "id": "urn:ngm:class:blockchain",
+        "label": "Blockchain"
+      },
+      {
         "id": "urn:ngm:class:computer-science",
         "label": "Computer Science"
       },
       {
         "id": "urn:ngm:class:deep-learning",
         "label": "Deep Learning System"
-      },
-      {
-        "id": "urn:ngm:class:decentralised-application",
-        "label": "Decentralised Application"
       }
     ],
     "relatedTo": [
@@ -1709,8 +1809,20 @@
   ],
   "backlinks": [
     {
+      "slug": "application-layer-protocol",
+      "label": "Application Layer Protocol"
+    },
+    {
       "slug": "bitcoin-distribution",
       "label": "Bitcoin Distribution"
+    },
+    {
+      "slug": "bitcoin-protocol-stack",
+      "label": "Bitcoin Protocol Stack"
+    },
+    {
+      "slug": "blockchain-scalability-solution",
+      "label": "Blockchain Scalability Solution"
     },
     {
       "slug": "decentralised-finance",

@@ -26,16 +26,12 @@
       "label": "ExteroceptiveSensor"
     },
     {
-      "id": "urn:ngm:class:optoelectronicdevice",
-      "label": "OptoelectronicDevice"
+      "id": "urn:ngm:class:sensor",
+      "label": "Sensor"
     },
     {
       "id": "urn:ngm:class:proximity-sensor",
       "label": "ProximitySensor"
-    },
-    {
-      "id": "urn:ngm:class:thermalimager",
-      "label": "ThermalImager"
     }
   ],
   "entityType": "Class",
@@ -133,6 +129,11 @@
       "slug": "environmental-sensor"
     },
     {
+      "id": "urn:ngm:class:hardware-component",
+      "label": "Hardware Component",
+      "slug": "hardware-component"
+    },
+    {
       "id": "urn:ngm:class:perception-transducer",
       "label": "Perception Transducer",
       "slug": "perception-transducer"
@@ -148,19 +149,9 @@
       "slug": "robotics"
     },
     {
-      "id": "urn:ngm:class:sensor",
-      "label": "Sensor",
-      "slug": "sensor"
-    },
-    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
-    },
-    {
-      "id": "urn:ngm:class:hardware-component",
-      "label": "Hardware Component",
-      "slug": "hardware-component"
     },
     {
       "id": "urn:ngm:class:infra-computing-and-cloud",
@@ -168,29 +159,19 @@
       "slug": "infra-computing-and-cloud"
     },
     {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
     },
     {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
-    },
-    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:ai-research-area",
@@ -201,6 +182,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -256,20 +247,20 @@
         "label": "Time Synchronisation"
       },
       {
+        "id": "urn:ngm:class:firmware",
+        "label": "Firmware"
+      },
+      {
+        "id": "urn:ngm:class:hardware-abstraction-layer",
+        "label": "Hardware Abstraction Layer"
+      },
+      {
         "id": "urn:ngm:class:sensor-calibration",
         "label": "Sensor Calibration"
       },
       {
         "id": "urn:ngm:class:signal-conditioning",
         "label": "Signal Conditioning"
-      },
-      {
-        "id": "urn:ngm:class:actuator",
-        "label": "Actuator"
-      },
-      {
-        "id": "urn:ngm:class:control-system",
-        "label": "Control System"
       }
     ],
     "enables": [
@@ -336,8 +327,8 @@
         "label": "Embedded System"
       },
       {
-        "id": "urn:ngm:class:robot-operating-system",
-        "label": "Robot Operating System"
+        "id": "urn:ngm:class:power-management",
+        "label": "Power Management"
       }
     ],
     "implements": [
@@ -384,16 +375,8 @@
         "label": "Virtual Sensor"
       },
       {
-        "id": "urn:ngm:class:robot-actuator",
-        "label": "Robot Actuator"
-      },
-      {
         "id": "urn:ngm:class:actuator",
         "label": "Actuator"
-      },
-      {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
       },
       {
         "id": "urn:ngm:class:component",
@@ -402,6 +385,14 @@
       {
         "id": "urn:ngm:class:virtual-machine",
         "label": "Virtual Machine"
+      },
+      {
+        "id": "urn:ngm:class:robot-actuator",
+        "label": "Robot Actuator"
+      },
+      {
+        "id": "urn:ngm:class:human-in-the-loop",
+        "label": "Human in the Loop"
       }
     ],
     "bridgesTo": [
@@ -414,28 +405,28 @@
         "label": "Digital Twin"
       },
       {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
+      },
+      {
+        "id": "urn:ngm:class:internet-of-things",
+        "label": "Internet of Things"
+      },
+      {
+        "id": "urn:ngm:class:lidar",
+        "label": "Lidar"
+      },
+      {
         "id": "urn:ngm:class:machine-learning",
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:sensor",
-        "label": "Sensor"
+        "id": "urn:ngm:class:radar",
+        "label": "Radar"
       },
       {
-        "id": "urn:ngm:class:artificial-intelligence",
-        "label": "Artificial Intelligence"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
-      },
-      {
-        "id": "urn:ngm:class:iot-sensor",
-        "label": "IoT Sensors"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
+        "id": "urn:ngm:class:spatial-computing",
+        "label": "Spatial Computing"
       }
     ],
     "uses": [
@@ -468,8 +459,8 @@
         "label": "Kalman Filter"
       },
       {
-        "id": "urn:ngm:class:signal-processing",
-        "label": "Signal Processing"
+        "id": "urn:ngm:class:point-cloud",
+        "label": "Point Cloud"
       }
     ],
     "supports": [
@@ -498,12 +489,12 @@
         "label": "Surgical Robotics"
       },
       {
-        "id": "urn:ngm:class:autonomous-navigation",
-        "label": "Autonomous Navigation"
+        "id": "urn:ngm:class:autonomous-vehicle",
+        "label": "Autonomous Vehicle"
       },
       {
-        "id": "urn:ngm:class:human-robot-interaction",
-        "label": "Human Robot Interaction"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       }
     ],
     "standardizedBy": [
@@ -532,27 +523,15 @@
         "label": "SAE J3016"
       },
       {
-        "id": "urn:ngm:class:iec-61508",
-        "label": "IEC 61508"
+        "id": "urn:ngm:class:ieee-1451",
+        "label": "IEEE 1451"
       },
       {
-        "id": "urn:ngm:class:iso-8373",
-        "label": "ISO 8373"
+        "id": "urn:ngm:class:ieee-standards",
+        "label": "IEEE Standards"
       }
     ],
     "partOf": [
-      {
-        "id": "urn:ngm:class:robot-sensor",
-        "label": "Robot Sensor"
-      },
-      {
-        "id": "urn:ngm:class:robotic-system",
-        "label": "Robotic System"
-      },
-      {
-        "id": "urn:ngm:class:robotics",
-        "label": "Robotics"
-      },
       {
         "id": "urn:ngm:class:iot-device",
         "label": "IoT Device"
@@ -562,8 +541,16 @@
         "label": "Perception System"
       },
       {
+        "id": "urn:ngm:class:robotic-system",
+        "label": "Robotic System"
+      },
+      {
         "id": "urn:ngm:class:robotics-systems",
         "label": "Robotics Systems"
+      },
+      {
+        "id": "urn:ngm:class:robot-sensor",
+        "label": "Robot Sensor"
       },
       {
         "id": "urn:ngm:class:edge-computing-node",
@@ -572,6 +559,10 @@
       {
         "id": "urn:ngm:class:embedded-system",
         "label": "Embedded System"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
       }
     ],
     "relatedTo": [

@@ -167,6 +167,11 @@
       "slug": "robo-safety-and-standards"
     },
     {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
+    },
+    {
       "id": "urn:ngm:class:accountability",
       "label": "Accountability",
       "slug": "accountability"
@@ -205,6 +210,11 @@
       "id": "urn:ngm:class:organisational-framework",
       "label": "Organisational Framework",
       "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     }
   ],
   "inheritedRelations": {
@@ -332,8 +342,8 @@
         "label": "Systems Engineering"
       },
       {
-        "id": "urn:ngm:class:internal-controls",
-        "label": "Internal Controls"
+        "id": "urn:ngm:class:internal-control",
+        "label": "Internal Control"
       },
       {
         "id": "urn:ngm:class:risk-assessment",
@@ -404,8 +414,8 @@
         "label": "Review"
       },
       {
-        "id": "urn:ngm:class:voluntary-guidelines",
-        "label": "Voluntary Guidelines"
+        "id": "urn:ngm:class:voluntary-guideline",
+        "label": "Voluntary Guideline"
       },
       {
         "id": "urn:ngm:class:hardware-engineering",

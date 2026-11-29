@@ -30,12 +30,7 @@
   "qualityScore": 0.62,
   "maturity": "mature",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:classification",
-        "label": "Classification"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [],
     "dependsOn": [
@@ -103,6 +98,10 @@
       {
         "id": "urn:ngm:class:intrusion-detection",
         "label": "Intrusion Detection"
+      },
+      {
+        "id": "urn:ngm:class:classification",
+        "label": "Classification"
       }
     ]
   },

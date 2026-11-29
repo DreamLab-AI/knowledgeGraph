@@ -40,7 +40,7 @@
         "label": "Transposed Convolution"
       },
       {
-        "id": "urn:ngm:class:skip-connection",
+        "id": "urn:ngm:class:residual-connection",
         "label": "Skip Connection"
       },
       {

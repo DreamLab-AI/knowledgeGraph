@@ -273,8 +273,8 @@
         "label": "ISO 639 Language Codes"
       },
       {
-        "id": "urn:ngm:class:wmt-shared-tasks",
-        "label": "WMT Shared Tasks"
+        "id": "urn:ngm:class:wmt-shared-task",
+        "label": "WMT Shared Task"
       },
       {
         "id": "urn:ngm:class:iwslt",
@@ -935,8 +935,8 @@
       "label": "Transfer Learning"
     },
     {
-      "slug": "wmt-shared-tasks",
-      "label": "WMT Shared Tasks"
+      "slug": "wmt-shared-task",
+      "label": "WMT Shared Task"
     },
     {
       "slug": "accessibility",
@@ -1027,6 +1027,10 @@
     {
       "slug": "cross-lingual-transfer",
       "label": "Cross-Lingual Transfer"
+    },
+    {
+      "slug": "language-technology",
+      "label": "Language Technology"
     },
     {
       "slug": "large-language-model",

@@ -327,6 +327,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:collaboration-platform",
+      "label": "Collaboration Platform",
+      "slug": "collaboration-platform"
+    },
+    {
       "id": "urn:ngm:class:information-management",
       "label": "Information Management",
       "slug": "information-management"
@@ -337,6 +342,11 @@
       "slug": "infra-network-and-comms"
     },
     {
+      "id": "urn:ngm:class:telecollaboration",
+      "label": "Telecollaboration",
+      "slug": "telecollaboration"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
@@ -345,6 +355,16 @@
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
+    },
+    {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:distributed-work",
+      "label": "Distributed Work",
+      "slug": "distributed-work"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -362,9 +382,29 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infra-data-management",
       "label": "Data Management (Infrastructure)",
       "slug": "infra-data-management"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -432,8 +472,8 @@
         "label": "Metadata"
       },
       {
-        "id": "urn:ngm:class:access-control",
-        "label": "Access Control"
+        "id": "urn:ngm:class:web-rtc",
+        "label": "WebRTC"
       }
     ],
     "enables": [
@@ -488,6 +528,18 @@
       {
         "id": "urn:ngm:class:rabbitmq",
         "label": "Rabbitmq"
+      },
+      {
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
+      },
+      {
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
+      },
+      {
+        "id": "urn:ngm:class:eventual-consistency",
+        "label": "Eventual Consistency"
       }
     ],
     "contrastsWith": [
@@ -516,12 +568,12 @@
         "label": "Document Management"
       },
       {
-        "id": "urn:ngm:class:data-hoarding",
-        "label": "Data Hoarding"
+        "id": "urn:ngm:class:email-system",
+        "label": "Email System"
       },
       {
-        "id": "urn:ngm:class:application-layer",
-        "label": "Application Layer"
+        "id": "urn:ngm:class:point-to-point-communication",
+        "label": "Point-to-Point Communication"
       }
     ],
     "bridgesTo": [
@@ -650,6 +702,14 @@
       {
         "id": "urn:ngm:class:open-standard",
         "label": "Open Standard"
+      },
+      {
+        "id": "urn:ngm:class:ieee-std-730",
+        "label": "IEEE Std 730"
+      },
+      {
+        "id": "urn:ngm:class:iso-iec-12207",
+        "label": "ISO/IEC 12207"
       }
     ],
     "partOf": [
@@ -1033,6 +1093,10 @@
   ],
   "backlinks": [
     {
+      "slug": "digital-workplace-technology",
+      "label": "Digital Workplace Technology"
+    },
+    {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
     },
@@ -1043,6 +1107,10 @@
     {
       "slug": "screen-sharing",
       "label": "Screen Sharing"
+    },
+    {
+      "slug": "video-based-communication",
+      "label": "Video-based Communication"
     }
   ],
   "reviewBinding": {

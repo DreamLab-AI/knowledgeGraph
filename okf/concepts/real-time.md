@@ -61,7 +61,7 @@ implements:
   - urn:ngm:class:priority-inheritance-protocol
   - urn:ngm:class:constant-bandwidth-server
 contrastsWith:
-  - urn:ngm:class:general-purpose-operating-systems
+  - urn:ngm:class:general-purpose-operating-system
   - urn:ngm:class:batch-processing
   - urn:ngm:class:best-effort-networking
   - urn:ngm:class:garbage-collected-runtimes

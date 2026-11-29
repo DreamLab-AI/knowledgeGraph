@@ -425,9 +425,9 @@
       "slug": "digital-infrastructure"
     },
     {
-      "id": "urn:ngm:class:feedback-systems",
-      "label": "Feedback Systems",
-      "slug": "feedback-systems"
+      "id": "urn:ngm:class:hardware",
+      "label": "Hardware",
+      "slug": "hardware"
     },
     {
       "id": "urn:ngm:class:industrial-automation",
@@ -463,6 +463,11 @@
       "id": "urn:ngm:class:simulation",
       "label": "Simulation",
       "slug": "simulation"
+    },
+    {
+      "id": "urn:ngm:class:software-library",
+      "label": "Software Library",
+      "slug": "software-library"
     },
     {
       "id": "urn:ngm:class:ai-technique",
@@ -1265,6 +1270,10 @@
     {
       "slug": "mechanical-component",
       "label": "Mechanical Component"
+    },
+    {
+      "slug": "mechatronics",
+      "label": "Mechatronics"
     }
   ],
   "reviewBinding": {

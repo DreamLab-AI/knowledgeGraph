@@ -115,10 +115,6 @@
         "label": "Markov Decision Process"
       },
       {
-        "id": "urn:ngm:class:utility-theory",
-        "label": "Utility Theory"
-      },
-      {
         "id": "urn:ngm:class:value-function",
         "label": "Value Function"
       },
@@ -133,6 +129,10 @@
       {
         "id": "urn:ngm:class:hypothesis-testing",
         "label": "Hypothesis Testing"
+      },
+      {
+        "id": "urn:ngm:class:regression",
+        "label": "Regression Analysis"
       }
     ],
     "requires": [
@@ -403,8 +403,8 @@
         "label": "Statistical Process Control"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       }
     ],
     "standardizedBy": [
@@ -473,8 +473,8 @@
         "label": "Large Language Model"
       },
       {
-        "id": "urn:ngm:class:data-collection",
-        "label": "Data Collection"
+        "id": "urn:ngm:class:utility-theory",
+        "label": "Utility Theory"
       }
     ]
   },

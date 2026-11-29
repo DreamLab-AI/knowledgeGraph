@@ -496,6 +496,11 @@
       "slug": "applied-mathematics"
     },
     {
+      "id": "urn:ngm:class:scientific-research",
+      "label": "Scientific Research",
+      "slug": "scientific-research"
+    },
+    {
       "id": "urn:ngm:class:mathematical-science",
       "label": "Mathematical Science",
       "slug": "mathematical-science"
@@ -1177,6 +1182,10 @@
     {
       "slug": "pretraining",
       "label": "Pretraining"
+    },
+    {
+      "slug": "retail-technology",
+      "label": "Retail Technology"
     }
   ],
   "reviewBinding": {

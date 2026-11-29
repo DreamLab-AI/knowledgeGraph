@@ -29,7 +29,7 @@ implements:
   - urn:ngm:class:keccak-256
 contrastsWith:
   - urn:ngm:class:symmetric-encryption
-  - urn:ngm:class:checksums
+  - urn:ngm:class:checksum
 bridgesTo:
   - urn:ngm:class:ai-agent
   - urn:ngm:class:decentralised-identity

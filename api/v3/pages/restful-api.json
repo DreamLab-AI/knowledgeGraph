@@ -184,10 +184,6 @@
         "label": "API Versioning"
       },
       {
-        "id": "urn:ngm:class:interface-design",
-        "label": "Interface Design"
-      },
-      {
         "id": "urn:ngm:class:api-gateway",
         "label": "API Gateway"
       },
@@ -210,6 +206,10 @@
       {
         "id": "urn:ngm:class:data-pipeline",
         "label": "Data Pipeline"
+      },
+      {
+        "id": "urn:ngm:class:edge-computing",
+        "label": "Edge Computing"
       }
     ],
     "requires": [

@@ -94,7 +94,7 @@ standardizedBy:
   - urn:ngm:class:bluesky-pbc
   - urn:ngm:class:ietf
   - urn:ngm:class:internet-archive
-  - urn:ngm:class:open-sats
+  - urn:ngm:class:opensats
   - urn:ngm:class:trust-over-ip-foundation
   - urn:ngm:class:world-wide-web-consortium
   - urn:ngm:class:protocol-labs

@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:graphics-pipeline",
-        "label": "Graphics Pipeline"
-      }
-    ],
+    "hasPart": [],
     "requires": [
       {
         "id": "urn:ngm:class:gpu-computing",
@@ -100,6 +95,10 @@
       {
         "id": "urn:ngm:class:graphics-api",
         "label": "Graphics API"
+      },
+      {
+        "id": "urn:ngm:class:graphics-pipeline",
+        "label": "Graphics Pipeline"
       }
     ]
   },

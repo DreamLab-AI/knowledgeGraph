@@ -130,10 +130,6 @@
         "label": "Feature-Space Augmentation"
       },
       {
-        "id": "urn:ngm:class:generative-adversarial-network",
-        "label": "Generative Adversarial Network"
-      },
-      {
         "id": "urn:ngm:class:geometric-transformation",
         "label": "Geometric Transformation"
       },
@@ -144,6 +140,10 @@
       {
         "id": "urn:ngm:class:photometric-transformation",
         "label": "Photometric Transformation"
+      },
+      {
+        "id": "urn:ngm:class:randaugment",
+        "label": "RandAugment"
       }
     ],
     "requires": [
@@ -452,6 +452,10 @@
         "label": "Class Imbalance"
       },
       {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
+      },
+      {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
       },
@@ -466,10 +470,6 @@
       {
         "id": "urn:ngm:class:federated-learning",
         "label": "Federated Learning"
-      },
-      {
-        "id": "urn:ngm:class:knowledge-representation",
-        "label": "Knowledge Representation"
       }
     ]
   },

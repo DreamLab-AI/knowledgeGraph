@@ -344,6 +344,11 @@
       "slug": "digital-twin"
     },
     {
+      "id": "urn:ngm:class:mathematics",
+      "label": "Mathematics",
+      "slug": "mathematics"
+    },
+    {
       "id": "urn:ngm:class:scientific-machine-learning",
       "label": "Scientific Machine Learning",
       "slug": "scientific-machine-learning"
@@ -352,6 +357,11 @@
       "id": "urn:ngm:class:machine-learning",
       "label": "Machine Learning",
       "slug": "machine-learning"
+    },
+    {
+      "id": "urn:ngm:class:mathematical-science",
+      "label": "Mathematical Science",
+      "slug": "mathematical-science"
     },
     {
       "id": "urn:ngm:class:sc-platform-and-environment",
@@ -783,6 +793,10 @@
     {
       "slug": "computational-modelling",
       "label": "Computational Modelling"
+    },
+    {
+      "slug": "mathematical-biology",
+      "label": "Mathematical Biology"
     },
     {
       "slug": "mathematical-model",

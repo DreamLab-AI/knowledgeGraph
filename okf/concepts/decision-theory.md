@@ -12,7 +12,6 @@ is-a:
   - urn:ngm:class:operations-research
   - urn:ngm:class:probability-theory
 hasPart:
-  - urn:ngm:class:utility-theory
   - urn:ngm:class:bayesian-inference
   - urn:ngm:class:markov-decision-process
   - urn:ngm:class:heuristics
@@ -64,6 +63,7 @@ relatedTo:
   - urn:ngm:class:autonomous-agent
   - urn:ngm:class:cognitive-science
   - urn:ngm:class:decision-making
+  - urn:ngm:class:utility-theory
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-29T00:45:00Z"}
 ---
 

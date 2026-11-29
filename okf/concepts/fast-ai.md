@@ -15,7 +15,6 @@ is-a:
   - urn:ngm:class:educational-platform
   - urn:ngm:class:applied-ai-research-lab
 hasPart:
-  - urn:ngm:class:answer-ai
   - urn:ngm:class:ulmfi-t
   - urn:ngm:class:fastai-library
   - urn:ngm:class:practical-deep-learning-for-coders-course

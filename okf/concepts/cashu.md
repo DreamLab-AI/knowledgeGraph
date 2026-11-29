@@ -11,8 +11,6 @@ is-a:
   - urn:ngm:class:bc-token-and-asset
   - urn:ngm:class:bitcoin-proof-of-work-protocol-layer-2
   - urn:ngm:class:chaumian-ecash
-  - urn:ngm:class:bitcoinprivacytools
-  - urn:ngm:class:lightningapplications
   - urn:ngm:class:bearer-instrument
   - urn:ngm:class:privacy-protocol
   - urn:ngm:class:digital-cash
@@ -35,7 +33,7 @@ requires:
 enables:
   - urn:ngm:class:financial-privacy
   - urn:ngm:class:micropayment
-  - urn:ngm:class:anonymous-payments
+  - urn:ngm:class:anonymous-payment
   - urn:ngm:class:offline-transactions
   - urn:ngm:class:bearer-token-transfer
   - urn:ngm:class:multi-mint-payments
@@ -66,7 +64,7 @@ uses:
   - urn:ngm:class:bolt-11
   - urn:ngm:class:bolt-12
   - urn:ngm:class:web-socket
-  - urn:ngm:class:lightning-invoices
+  - urn:ngm:class:lightning-invoice
   - urn:ngm:class:nfc-payments
   - urn:ngm:class:qr-code
 supports:

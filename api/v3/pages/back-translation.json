@@ -595,16 +595,16 @@
         "label": "Dropout"
       },
       {
+        "id": "urn:ngm:class:generative-adversarial-network",
+        "label": "Generative Adversarial Network"
+      },
+      {
         "id": "urn:ngm:class:object-detection",
         "label": "Object Detection"
       },
       {
         "id": "urn:ngm:class:synthetic-data",
         "label": "Synthetic Data"
-      },
-      {
-        "id": "urn:ngm:class:ai-governance",
-        "label": "AI Governance"
       }
     ]
   },

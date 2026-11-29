@@ -54,7 +54,7 @@ dependsOn:
   - urn:ngm:class:text-encoder
   - urn:ngm:class:variational-autoencoder
   - urn:ngm:class:ksampler
-  - urn:ngm:class:unet-architecture
+  - urn:ngm:class:u-net-architecture
   - urn:ngm:class:python
   - urn:ngm:class:py-torch
   - urn:ngm:class:cuda

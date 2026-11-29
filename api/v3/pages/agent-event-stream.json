@@ -62,8 +62,8 @@
         "label": "ActivityStreams Vocabulary"
       },
       {
-        "id": "urn:ngm:class:event-schemas",
-        "label": "Event Schemas"
+        "id": "urn:ngm:class:event-schema",
+        "label": "Event Schema"
       }
     ],
     "enables": [
@@ -482,8 +482,8 @@
       "label": "Event Indexing"
     },
     {
-      "slug": "event-schemas",
-      "label": "Event Schemas"
+      "slug": "event-schema",
+      "label": "Event Schema"
     },
     {
       "slug": "event-subscription",

@@ -72,8 +72,8 @@
         "label": "Features"
       },
       {
-        "id": "urn:ngm:class:data-splits",
-        "label": "Data Splits"
+        "id": "urn:ngm:class:data-split",
+        "label": "Data Split"
       },
       {
         "id": "urn:ngm:class:data-cards",
@@ -896,8 +896,8 @@
       "label": "Data Quality Assurance"
     },
     {
-      "slug": "data-splits",
-      "label": "Data Splits"
+      "slug": "data-split",
+      "label": "Data Split"
     },
     {
       "slug": "dataset",

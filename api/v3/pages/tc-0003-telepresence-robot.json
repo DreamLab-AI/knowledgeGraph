@@ -892,7 +892,12 @@
       "label": "Virtual Training"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "telepresence-technology",
+      "label": "Telepresence Technology"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

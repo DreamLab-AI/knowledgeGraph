@@ -10,7 +10,6 @@ quality: 0.62
 is-a:
   - urn:ngm:class:software-architecture
 hasPart:
-  - urn:ngm:class:interface-design
   - urn:ngm:class:api-versioning
 requires:
   - urn:ngm:class:backward-compatibility

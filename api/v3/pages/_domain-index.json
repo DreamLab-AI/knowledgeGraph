@@ -271,6 +271,16 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "alternative-dispute-resolution",
+      "title": "Alternative Dispute Resolution",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "anticipatory-governance",
+      "title": "Anticipatory Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "apache-license-2-0",
       "title": "Apache License 2.0",
       "qualityScore": 0.8
@@ -279,6 +289,11 @@
       "slug": "aragon",
       "title": "Aragon",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "assessment-framework",
+      "title": "Assessment Framework",
+      "qualityScore": 0.0
     },
     {
       "slug": "attention-economy",
@@ -471,6 +486,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "certification-scheme",
+      "title": "Certification Scheme",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "certification",
       "title": "Certification",
       "qualityScore": 0.62
@@ -494,6 +514,16 @@
       "slug": "china",
       "title": "China",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "civil-liability",
+      "title": "Civil Liability",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "civil-liberties",
+      "title": "Civil Liberties",
+      "qualityScore": 0.0
     },
     {
       "slug": "climate-action",
@@ -561,6 +591,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "committee-governance",
+      "title": "Committee Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "common-pool-resources",
       "title": "Common Pool Resources",
       "qualityScore": 0.8
@@ -579,6 +614,11 @@
       "slug": "community-governance",
       "title": "Community Governance",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "competition-law",
+      "title": "Competition Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "complaint-infrastructure",
@@ -601,6 +641,11 @@
       "qualityScore": 0.68
     },
     {
+      "slug": "compliance-documentation",
+      "title": "Compliance Documentation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "compliance-evidence",
       "title": "Compliance Evidence",
       "qualityScore": 0.72
@@ -611,6 +656,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "compliance-infrastructure",
+      "title": "Compliance Infrastructure",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "compliance-layer",
       "title": "Compliance Layer",
       "qualityScore": 0.6
@@ -619,6 +669,16 @@
       "slug": "compliance-management",
       "title": "Compliance Management",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "compliance-mechanism",
+      "title": "Compliance Mechanism",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "compliance-programs",
+      "title": "Compliance Programs",
+      "qualityScore": 0.0
     },
     {
       "slug": "compliance-standards",
@@ -691,6 +751,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "continuous-control-monitoring",
+      "title": "Continuous Control Monitoring",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "continuous-monitoring",
       "title": "Continuous Monitoring",
       "qualityScore": 0.62
@@ -721,6 +786,16 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "corporate-disclosure",
+      "title": "Corporate Disclosure",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "corporate-forms",
+      "title": "Corporate Forms",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "corporate-governance",
       "title": "Corporate Governance",
       "qualityScore": 0.72
@@ -739,6 +814,11 @@
       "slug": "cross-border-authentication",
       "title": "Cross Border Authentication",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "cross-border-ai-law",
+      "title": "Cross-Border AI Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "cross-border-data-transfer",
@@ -794,6 +874,11 @@
       "slug": "data-classification",
       "title": "Data Classification",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "data-ethics",
+      "title": "Data Ethics",
+      "qualityScore": 0.0
     },
     {
       "slug": "data-governance",
@@ -866,6 +951,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "data-driven-governance",
+      "title": "Data-Driven Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "datasheets-for-datasets",
       "title": "Datasheets for Datasets",
       "qualityScore": 0.8
@@ -886,9 +976,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "decentralised-voting",
+      "title": "Decentralised Voting",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "decision-rights",
       "title": "Decision Rights",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "defence-capability",
+      "title": "Defence Capability",
+      "qualityScore": 0.0
     },
     {
       "slug": "delegation-system",
@@ -909,6 +1009,16 @@
       "slug": "diffusion-of-innovations-theory",
       "title": "Diffusion of Innovations Theory",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "digital-agreement",
+      "title": "Digital Agreement",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-asset-law",
+      "title": "Digital Asset Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-commons",
@@ -981,6 +1091,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "digital-technology-policy",
+      "title": "Digital Technology Policy",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "digital-trust",
       "title": "Digital Trust",
       "qualityScore": 0.62
@@ -1016,9 +1131,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "distributive-justice",
+      "title": "Distributive Justice",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "double-materiality",
       "title": "Double Materiality",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "dual-use-research",
+      "title": "Dual-Use Research",
+      "qualityScore": 0.0
     },
     {
       "slug": "e-waste",
@@ -1136,9 +1261,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "entrepreneurship-research",
+      "title": "Entrepreneurship Research",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "environmental-accounting",
       "title": "Environmental Accounting",
       "qualityScore": 0.68
+    },
+    {
+      "slug": "environmental-policy",
+      "title": "Environmental Policy",
+      "qualityScore": 0.0
     },
     {
       "slug": "environmental-sustainability",
@@ -1266,6 +1401,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "frontier-model-governance",
+      "title": "Frontier Model Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "frontier-model-regulation",
       "title": "Frontier Model Regulation",
       "qualityScore": 0.0
@@ -1334,6 +1474,11 @@
       "slug": "global-catastrophic-risk",
       "title": "Global Catastrophic Risk",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "governance-artifact",
+      "title": "Governance Artifact",
+      "qualityScore": 0.0
     },
     {
       "slug": "governance-framework",
@@ -1591,14 +1736,29 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "internal-control",
+      "title": "Internal Control",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "international-ai-cooperation",
       "title": "International AI Cooperation",
       "qualityScore": 0.8
     },
     {
+      "slug": "international-agreement",
+      "title": "International Agreement",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "international-cooperation",
       "title": "International Cooperation",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "international-law",
+      "title": "International Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "internet-governance",
@@ -1646,6 +1806,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "labour-market-policy",
+      "title": "Labour Market Policy",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "law-commission",
       "title": "Law Commission",
       "qualityScore": 0.6
@@ -1686,6 +1851,11 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "legal-risk-management",
+      "title": "Legal Risk Management",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "legal-system",
       "title": "Legal System",
       "qualityScore": 0.72
@@ -1694,6 +1864,11 @@
       "slug": "legal-wrapper",
       "title": "Legal Wrapper",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "legislative-instrument",
+      "title": "Legislative Instrument",
+      "qualityScore": 0.0
     },
     {
       "slug": "legitimacy",
@@ -1741,6 +1916,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "market-regulation",
+      "title": "Market Regulation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "market-surveillance",
       "title": "Market Surveillance",
       "qualityScore": 0.72
@@ -1749,6 +1929,11 @@
       "slug": "materiality-assessment",
       "title": "Materiality Assessment",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "maturity-model",
+      "title": "Maturity Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "measurement-methodology",
@@ -1816,6 +2001,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "national-security-capability",
+      "title": "National Security Capability",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "national-security",
       "title": "National Security",
       "qualityScore": 0.62
@@ -1876,6 +2066,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "online-harm",
+      "title": "Online Harm",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "online-safety-act-2023",
       "title": "Online Safety Act 2023",
       "qualityScore": 0.74
@@ -1899,6 +2094,11 @@
       "slug": "open-science",
       "title": "Open Science",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "organisational-framework",
+      "title": "Organisational Framework",
+      "qualityScore": 0.0
     },
     {
       "slug": "organisational-layer",
@@ -1966,6 +2166,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "platform-governance-system",
+      "title": "Platform Governance System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "platform-governance",
       "title": "Platform Governance",
       "qualityScore": 0.72
@@ -1984,6 +2189,11 @@
       "slug": "policy-framework",
       "title": "Policy Framework",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "policy-instrument",
+      "title": "Policy Instrument",
+      "qualityScore": 0.0
     },
     {
       "slug": "policy-layer",
@@ -2076,6 +2286,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "professional-qualification",
+      "title": "Professional Qualification",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "project-management",
       "title": "Project Management",
       "qualityScore": 0.8
@@ -2131,6 +2346,16 @@
       "qualityScore": 0.6
     },
     {
+      "slug": "regional-ai-regulation",
+      "title": "Regional AI Regulation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "regulated-data-processor",
+      "title": "Regulated Data Processor",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "regulation",
       "title": "Regulation",
       "qualityScore": 0.74
@@ -2164,6 +2389,11 @@
       "slug": "regulatory-framework",
       "title": "Regulatory Framework",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "regulatory-governance",
+      "title": "Regulatory Governance",
+      "qualityScore": 0.0
     },
     {
       "slug": "regulatory-layer",
@@ -2381,6 +2611,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "state-law",
+      "title": "State Law",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "supervisory-authority",
       "title": "Supervisory Authority",
       "qualityScore": 0.62
@@ -2474,6 +2709,11 @@
       "slug": "togaf",
       "title": "Togaf",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "tort-law",
+      "title": "Tort Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "transfer-impact-assessment",
@@ -2639,6 +2879,11 @@
       "slug": "waterfall-model",
       "title": "Waterfall Model",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "weapons-of-mass-destruction",
+      "title": "Weapons of Mass Destruction",
+      "qualityScore": 0.0
     },
     {
       "slug": "whistleblower-protection",
@@ -2828,6 +3073,11 @@
       "qualityScore": 0.65
     },
     {
+      "slug": "application-layer-protocol",
+      "title": "Application Layer Protocol",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "application-specific-blockchain",
       "title": "Application-Specific Blockchain",
       "qualityScore": 0.62
@@ -2873,6 +3123,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "asset-issuance-protocol",
+      "title": "Asset Issuance Protocol",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "asset-registry",
       "title": "Asset Registry",
       "qualityScore": 0.52
@@ -2886,6 +3141,11 @@
       "slug": "asset-trading",
       "title": "Asset Trading",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "asset-transfer-mechanism",
+      "title": "Asset Transfer Mechanism",
+      "qualityScore": 0.0
     },
     {
       "slug": "asset-transfer",
@@ -3118,6 +3378,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "bearer-instrument",
+      "title": "Bearer Instrument",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "bifrost-protocol",
       "title": "Bifrost Protocol",
       "qualityScore": 0.72
@@ -3221,6 +3486,11 @@
       "slug": "bitcoin-proof-of-work-protocol",
       "title": "Bitcoin Proof-of-Work Protocol",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "bitcoin-protocol-stack",
+      "title": "Bitcoin Protocol Stack",
+      "qualityScore": 0.0
     },
     {
       "slug": "bitcoin-protocol",
@@ -3428,6 +3698,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "blockchain-governance-risk",
+      "title": "Blockchain Governance Risk",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "blockchain-governance",
       "title": "Blockchain Governance",
       "qualityScore": 0.68
@@ -3471,6 +3746,11 @@
       "slug": "blockchain-provenance",
       "title": "Blockchain Provenance",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "blockchain-scalability-solution",
+      "title": "Blockchain Scalability Solution",
+      "qualityScore": 0.0
     },
     {
       "slug": "blockchain-scalability",
@@ -3591,6 +3871,11 @@
       "slug": "canaan",
       "title": "Canaan",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "capital-deployment",
+      "title": "Capital Deployment",
+      "qualityScore": 0.0
     },
     {
       "slug": "capital-efficiency",
@@ -3883,6 +4168,11 @@
       "qualityScore": 0.92
     },
     {
+      "slug": "continuous-decision-making",
+      "title": "Continuous Decision-Making",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "contract-code",
       "title": "Contract Code",
       "qualityScore": 0.72
@@ -3906,6 +4196,11 @@
       "slug": "conviction-voting",
       "title": "Conviction Voting",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "coordination-primitive",
+      "title": "Coordination Primitive",
+      "qualityScore": 0.0
     },
     {
       "slug": "cor-dapp",
@@ -3993,6 +4288,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "cross-chain-application",
+      "title": "Cross-Chain Application",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cross-chain-bridge",
       "title": "Cross-Chain Bridge",
       "qualityScore": 0.52
@@ -4068,6 +4368,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "cryptoasset",
+      "title": "Cryptoasset",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cryptocurrency-mining",
       "title": "Cryptocurrency Mining",
       "qualityScore": 0.7
@@ -4111,6 +4416,11 @@
       "slug": "cryptographic-privacy-activist",
       "title": "Cryptographic Privacy Activist",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "cryptographic-signalling",
+      "title": "Cryptographic Signalling",
+      "qualityScore": 0.0
     },
     {
       "slug": "cryptographic-sortition",
@@ -4181,6 +4491,11 @@
       "slug": "dao-analytics",
       "title": "DAO Analytics",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "dao-governance-mechanism",
+      "title": "DAO Governance Mechanism",
+      "qualityScore": 0.0
     },
     {
       "slug": "dao-governance",
@@ -4268,6 +4583,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "decentralised-finance-primitive",
+      "title": "Decentralised Finance Primitive",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "decentralised-finance",
       "title": "Decentralised Finance",
       "qualityScore": 0.74
@@ -4343,6 +4663,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "deterministic-function",
+      "title": "Deterministic Function",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "difficulty-adjustment",
       "title": "Difficulty Adjustment",
       "qualityScore": 0.72
@@ -4358,9 +4683,19 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "digital-artefact",
+      "title": "Digital Artefact",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "digital-asset-custody",
       "title": "Digital Asset Custody",
       "qualityScore": 0.73
+    },
+    {
+      "slug": "digital-asset-ecology",
+      "title": "Digital Asset Ecology",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-asset-ecosystem",
@@ -4436,6 +4771,16 @@
       "slug": "distributed-identity",
       "title": "Distributed Identity",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "distributed-ledger-application",
+      "title": "Distributed Ledger Application",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "distributed-ledger-native-token",
+      "title": "Distributed Ledger Native Token",
+      "qualityScore": 0.0
     },
     {
       "slug": "distributed-ledger",
@@ -4678,6 +5023,16 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "energy-efficient-computing",
+      "title": "Energy Efficient Computing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "enterprise-blockchain-framework",
+      "title": "Enterprise Blockchain Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "enterprise-blockchain",
       "title": "Enterprise Blockchain",
       "qualityScore": 0.72
@@ -4701,6 +5056,16 @@
       "slug": "enterprise-token-standards",
       "title": "Enterprise Token Standards",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "environmental-finance",
+      "title": "Environmental Finance",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "environmental-technology",
+      "title": "Environmental Technology",
+      "qualityScore": 0.0
     },
     {
       "slug": "escrow-system",
@@ -4773,6 +5138,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "executable-code",
+      "title": "Executable Code",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "exponential-moving-average",
       "title": "Exponential Moving Average",
       "qualityScore": 0.62
@@ -4843,6 +5213,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "feedback-system",
+      "title": "Feedback System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "feeless-blockchain",
       "title": "Feeless Blockchain",
       "qualityScore": 0.62
@@ -4878,9 +5253,29 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "financial-management",
+      "title": "Financial Management",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "financial-mechanism",
+      "title": "Financial Mechanism",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "financial-protocol",
+      "title": "Financial Protocol",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "financial-reporting",
       "title": "Financial Reporting",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "financial-services-technology",
+      "title": "Financial Services Technology",
+      "qualityScore": 0.0
     },
     {
       "slug": "financial-sovereignty",
@@ -4998,6 +5393,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "gasless-governance",
+      "title": "Gasless Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "gasless-transaction",
       "title": "Gasless Transaction",
       "qualityScore": 0.55
@@ -5088,6 +5488,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "governance-protocol",
+      "title": "Governance Protocol",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "governance-system",
       "title": "Governance System",
       "qualityScore": 0.72
@@ -5096,6 +5501,11 @@
       "slug": "governance-token",
       "title": "Governance Token",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "governance-tooling",
+      "title": "Governance Tooling",
+      "qualityScore": 0.0
     },
     {
       "slug": "governance-voting",
@@ -5116,6 +5526,11 @@
       "slug": "green-bond-market",
       "title": "Green Bond Market",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "green-infrastructure",
+      "title": "Green Infrastructure",
+      "qualityScore": 0.0
     },
     {
       "slug": "green-mining-pool",
@@ -5235,6 +5650,11 @@
     {
       "slug": "hybrid-consensus",
       "title": "Hybrid Consensus",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "hybrid-democracy",
+      "title": "Hybrid Democracy",
       "qualityScore": 0.0
     },
     {
@@ -5358,6 +5778,11 @@
       "qualityScore": 0.55
     },
     {
+      "slug": "industrial-process",
+      "title": "Industrial Process",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "inflation-hedging",
       "title": "Inflation Hedging",
       "qualityScore": 0.72
@@ -5418,6 +5843,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "institutional-asset-management",
+      "title": "Institutional Asset Management",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "intellectual-property-rights",
       "title": "Intellectual Property Rights",
       "qualityScore": 0.62
@@ -5446,6 +5876,11 @@
       "slug": "investment-contract-analysis",
       "title": "Investment Contract Analysis",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "investment-law",
+      "title": "Investment Law",
+      "qualityScore": 0.0
     },
     {
       "slug": "investment-management",
@@ -5538,6 +5973,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "legal-entity-wrappers",
+      "title": "Legal Entity Wrappers",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "lending-protocol",
       "title": "Lending Protocol",
       "qualityScore": 0.72
@@ -5551,6 +5991,11 @@
       "slug": "leveraged-trading",
       "title": "Leveraged Trading",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "liability-shield-mechanisms",
+      "title": "Liability Shield Mechanisms",
+      "qualityScore": 0.0
     },
     {
       "slug": "licensing-requirements",
@@ -5586,6 +6031,11 @@
       "slug": "lightning-labs",
       "title": "Lightning Labs",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "lightning-network-extension",
+      "title": "Lightning Network Extension",
+      "qualityScore": 0.0
     },
     {
       "slug": "lightning-network-layer",
@@ -5721,6 +6171,11 @@
       "slug": "maker-dao",
       "title": "MakerDAO",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "managed-service",
+      "title": "Managed Service",
+      "qualityScore": 0.0
     },
     {
       "slug": "mantle",
@@ -5863,6 +6318,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "mobile-application",
+      "title": "Mobile Application",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "modular-blockchain",
       "title": "Modular Blockchain",
       "qualityScore": 0.62
@@ -5871,6 +6331,21 @@
       "slug": "monero",
       "title": "Monero",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "monetary-law",
+      "title": "Monetary Law",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "monetary-metal",
+      "title": "Monetary Metal",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "monetary-policy-framework",
+      "title": "Monetary Policy Framework",
+      "qualityScore": 0.0
     },
     {
       "slug": "money",
@@ -5901,6 +6376,21 @@
       "slug": "multi-chain-de-fi",
       "title": "Multi-Chain DeFi",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "multi-organisation-database",
+      "title": "Multi-Organisation Database",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "multi-party-agreement",
+      "title": "Multi-Party Agreement",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "multi-party-database",
+      "title": "Multi-Party Database",
+      "qualityScore": 0.0
     },
     {
       "slug": "multi-signature-wallet",
@@ -6023,6 +6513,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "non-financial-reporting",
+      "title": "Non-Financial Reporting",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "nostr-relay-endpoint-registry",
       "title": "Nostr Relay Endpoint Registry",
       "qualityScore": 0.7
@@ -6041,6 +6536,11 @@
       "slug": "off-chain-governance",
       "title": "Off Chain Governance",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "off-chain-protocol",
+      "title": "Off-Chain Protocol",
+      "qualityScore": 0.0
     },
     {
       "slug": "off-chain-scaling",
@@ -6218,6 +6718,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "organisational-software",
+      "title": "Organisational Software",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "osmosis",
       "title": "Osmosis",
       "qualityScore": 0.72
@@ -6241,6 +6746,11 @@
       "slug": "ownership-record",
       "title": "Ownership Record",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "ownership-system",
+      "title": "Ownership System",
+      "qualityScore": 0.0
     },
     {
       "slug": "ownership-token",
@@ -6275,6 +6785,11 @@
     {
       "slug": "partition-attack",
       "title": "Partition Attack",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "passive-index-product",
+      "title": "Passive Index Product",
       "qualityScore": 0.0
     },
     {
@@ -6323,9 +6838,24 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "payment-system-standard",
+      "title": "Payment System Standard",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "payment-systems-regulation",
+      "title": "Payment Systems Regulation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "payment-token",
       "title": "Payment Token",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "payment-transparency-standard",
+      "title": "Payment Transparency Standard",
+      "qualityScore": 0.0
     },
     {
       "slug": "peer-discovery",
@@ -6363,8 +6893,18 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "permissioned-compute-artefact",
+      "title": "Permissioned Compute Artefact",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "permissioned-network",
       "title": "Permissioned Network",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "permissionless-asset",
+      "title": "Permissionless Asset",
       "qualityScore": 0.0
     },
     {
@@ -6386,6 +6926,11 @@
       "slug": "permissionless-participation",
       "title": "Permissionless Participation",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "permissionless-protocol",
+      "title": "Permissionless Protocol",
+      "qualityScore": 0.0
     },
     {
       "slug": "permissionless-trading",
@@ -6468,6 +7013,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "pooled-investment-vehicle",
+      "title": "Pooled Investment Vehicle",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "preimage-resistance",
       "title": "Preimage Resistance",
       "qualityScore": 0.8
@@ -6496,6 +7046,16 @@
       "slug": "privacy-preserving-blockchain",
       "title": "Privacy Preserving Blockchain",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "privacy-protocol",
+      "title": "Privacy Protocol",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "privacy-technology",
+      "title": "Privacy Technology",
+      "qualityScore": 0.0
     },
     {
       "slug": "private-blockchain",
@@ -6628,9 +7188,24 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "protocol-architecture",
+      "title": "Protocol Architecture",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "protocol-economics",
+      "title": "Protocol Economics",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "protocol-governance",
       "title": "Protocol Governance",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "protocol-implementation",
+      "title": "Protocol Implementation",
+      "qualityScore": 0.0
     },
     {
       "slug": "protocol-sustainability",
@@ -6670,6 +7245,11 @@
     {
       "slug": "public-goods-funding",
       "title": "Public Goods Funding",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "public-key-cryptosystem",
+      "title": "Public-Key Cryptosystem",
       "qualityScore": 0.0
     },
     {
@@ -6791,6 +7371,11 @@
       "slug": "regenerative-finance",
       "title": "Regenerative Finance",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "regulated-investment-company",
+      "title": "Regulated Investment Company",
+      "qualityScore": 0.0
     },
     {
       "slug": "regulatory-authorisation",
@@ -6983,6 +7568,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "securities-representation-format",
+      "title": "Securities Representation Format",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "securitize",
       "title": "Securitize",
       "qualityScore": 0.6
@@ -7021,6 +7611,11 @@
       "slug": "self-liquidation",
       "title": "Self-Liquidation",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "self-sovereign-identity-component",
+      "title": "Self-Sovereign Identity Component",
+      "qualityScore": 0.0
     },
     {
       "slug": "selfish-mining",
@@ -7118,6 +7713,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "smart-contract-framework",
+      "title": "Smart Contract Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "smart-contract-governance",
       "title": "Smart Contract Governance",
       "qualityScore": 0.72
@@ -7133,9 +7733,19 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "smart-contract-protocol",
+      "title": "Smart Contract Protocol",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "smart-contract-security",
       "title": "Smart Contract Security",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "smart-contract-specification",
+      "title": "Smart Contract Specification",
+      "qualityScore": 0.0
     },
     {
       "slug": "smart-contract",
@@ -7171,6 +7781,11 @@
       "slug": "snapshot",
       "title": "Snapshot",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "social-choice-mechanism",
+      "title": "Social Choice Mechanism",
+      "qualityScore": 0.0
     },
     {
       "slug": "social-consensus",
@@ -7216,6 +7831,11 @@
       "slug": "source-routing",
       "title": "Source Routing",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "sovereign-entity",
+      "title": "Sovereign Entity",
+      "qualityScore": 0.0
     },
     {
       "slug": "sovereign-keyset",
@@ -7296,6 +7916,11 @@
       "slug": "stacks",
       "title": "Stacks",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "stakeholder-reporting",
+      "title": "Stakeholder Reporting",
+      "qualityScore": 0.0
     },
     {
       "slug": "staking-reward",
@@ -7413,6 +8038,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "sustainability-disclosure",
+      "title": "Sustainability Disclosure",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "sustainable-bitcoin-certificates",
       "title": "Sustainable Bitcoin Certificates",
       "qualityScore": 0.72
@@ -7466,6 +8096,11 @@
       "slug": "tally",
       "title": "Tally",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "tangible-asset",
+      "title": "Tangible Asset",
+      "qualityScore": 0.0
     },
     {
       "slug": "taproot-assets",
@@ -7593,6 +8228,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "token-weighted-governance",
+      "title": "Token-Weighted Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "token-weighted-voting",
       "title": "Token-Weighted Voting",
       "qualityScore": 0.0
@@ -7651,6 +8291,11 @@
       "slug": "trade-finance",
       "title": "Trade Finance",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "trading-venue",
+      "title": "Trading Venue",
+      "qualityScore": 0.0
     },
     {
       "slug": "traditional-corporation",
@@ -7753,6 +8398,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "treasury-allocation-mechanism",
+      "title": "Treasury Allocation Mechanism",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "treasury-analytics",
       "title": "Treasury Analytics",
       "qualityScore": 0.72
@@ -7786,6 +8436,11 @@
       "slug": "trust-mechanism",
       "title": "Trust Mechanism",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "trust-networks",
+      "title": "Trust Networks",
+      "qualityScore": 0.0
     },
     {
       "slug": "trusted-execution-pbft",
@@ -7888,6 +8543,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "user-centric-identity",
+      "title": "User-Centric Identity",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "utility-token",
       "title": "Utility Token",
       "qualityScore": 0.72
@@ -7973,6 +8633,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "voting-instrument",
+      "title": "Voting Instrument",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "voting-mechanism",
       "title": "Voting Mechanism",
       "qualityScore": 0.74
@@ -7981,6 +8646,11 @@
       "slug": "voting-round",
       "title": "Voting Round",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "voting-theory",
+      "title": "Voting Theory",
+      "qualityScore": 0.0
     },
     {
       "slug": "votium",
@@ -8021,6 +8691,11 @@
       "slug": "web-3-infrastructure",
       "title": "Web3 Infrastructure",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "web3-stack",
+      "title": "Web3 Stack",
+      "qualityScore": 0.0
     },
     {
       "slug": "web3-wallet",
@@ -8101,6 +8776,11 @@
       "slug": "zero-knowledge-rollup",
       "title": "Zero-Knowledge Rollup",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "zero-knowledge-system",
+      "title": "Zero-Knowledge System",
+      "qualityScore": 0.0
     },
     {
       "slug": "bc-cryptographic-primitive",
@@ -8250,6 +8930,11 @@
       "qualityScore": 0.75
     },
     {
+      "slug": "attention-control",
+      "title": "Attention Control",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "augmented-reality-tracking",
       "title": "Augmented Reality Tracking",
       "qualityScore": 0.62
@@ -8310,6 +8995,11 @@
       "qualityScore": 0.48
     },
     {
+      "slug": "bellman-ford-algorithm",
+      "title": "Bellman-Ford Algorithm",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "biomechanics",
       "title": "Biomechanics",
       "qualityScore": 0.62
@@ -8328,6 +9018,11 @@
       "slug": "bipedal-balance",
       "title": "Bipedal Balance",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "bipedal-robot",
+      "title": "Bipedal Robot",
+      "qualityScore": 0.0
     },
     {
       "slug": "boston-dynamics-spot",
@@ -8380,6 +9075,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "centralized-control-architecture",
+      "title": "Centralised Control Architecture",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "centralized-swarm-control",
       "title": "Centralized Swarm Control",
       "qualityScore": 0.5
@@ -8398,6 +9098,11 @@
       "slug": "cobot-safety-levels",
       "title": "Cobot Safety Levels",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "cognitive-map",
+      "title": "Cognitive Map",
+      "qualityScore": 0.0
     },
     {
       "slug": "collaborative-operation",
@@ -8435,6 +9140,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "compliant-mechanism",
+      "title": "Compliant Mechanism",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "compliant-motion",
       "title": "Compliant Motion",
       "qualityScore": 0.55
@@ -8463,6 +9173,26 @@
       "slug": "contact-mechanics",
       "title": "Contact Mechanics",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "control-actions",
+      "title": "Control Actions",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "control-architecture",
+      "title": "Control Architecture",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "control-engineering",
+      "title": "Control Engineering",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "control-feedback-element",
+      "title": "Control Feedback Element",
+      "qualityScore": 0.0
     },
     {
       "slug": "control-interface",
@@ -8505,6 +9235,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "coordinate-robots",
+      "title": "Coordinate Robots",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "coordinate-transformation",
       "title": "Coordinate Transformation",
       "qualityScore": 0.8
@@ -8518,6 +9253,11 @@
       "slug": "current-sensor",
       "title": "Current Sensor",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "cyber-physical-control",
+      "title": "Cyber-Physical Control",
+      "qualityScore": 0.0
     },
     {
       "slug": "cybersecurity-standard",
@@ -8675,6 +9415,16 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "electromagnetic-compatibility",
+      "title": "Electromagnetic Compatibility",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "electromechanical-systems",
+      "title": "Electromechanical Systems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "electromyography",
       "title": "Electromyography",
       "qualityScore": 0.62
@@ -8800,6 +9550,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "fixed-base-manipulator",
+      "title": "Fixed-Base Manipulator",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "flexible-manufacturing",
       "title": "Flexible Manufacturing",
       "qualityScore": 0.62
@@ -8818,6 +9573,16 @@
       "slug": "fluid-power-device",
       "title": "Fluid Power Device",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "fluid-power-system",
+      "title": "Fluid Power System",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "force-control-system",
+      "title": "Force Control System",
+      "qualityScore": 0.0
     },
     {
       "slug": "force-control",
@@ -8875,6 +9640,11 @@
       "qualityScore": 0.55
     },
     {
+      "slug": "geometric-model",
+      "title": "Geometric Model",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "global-localisation",
       "title": "Global Localisation",
       "qualityScore": 0.72
@@ -8893,6 +9663,11 @@
       "slug": "gps",
       "title": "Gps",
       "qualityScore": 0.51
+    },
+    {
+      "slug": "graph-search-algorithm",
+      "title": "Graph Search Algorithm",
+      "qualityScore": 0.0
     },
     {
       "slug": "grasp-planning",
@@ -9110,6 +9885,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "industrial-safety",
+      "title": "Industrial Safety",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "industrial-automation",
       "title": "IndustrialAutomation",
       "qualityScore": 0.74
@@ -9128,6 +9908,11 @@
       "slug": "inertial-measurement-unit",
       "title": "Inertial Measurement Unit",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "informed-rrt-star",
+      "title": "Informed RRT-Star",
+      "qualityScore": 0.0
     },
     {
       "slug": "infrared-sensor",
@@ -9325,6 +10110,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "manufacturing-product",
+      "title": "Manufacturing Product",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "marine-robot",
       "title": "Marine Robot",
       "qualityScore": 0.8
@@ -9353,6 +10143,26 @@
       "slug": "mechanical-load",
       "title": "Mechanical Load",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "mechanical-transducer",
+      "title": "Mechanical Transducer",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mechatronic-component",
+      "title": "Mechatronic Component",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mechatronic-system",
+      "title": "Mechatronic System",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mechatronics",
+      "title": "Mechatronics",
+      "qualityScore": 0.0
     },
     {
       "slug": "medical-robot",
@@ -9387,6 +10197,11 @@
     {
       "slug": "mobile-manipulator",
       "title": "Mobile Manipulator",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mobile-robot-navigation",
+      "title": "Mobile Robot Navigation",
       "qualityScore": 0.0
     },
     {
@@ -9430,9 +10245,19 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "motion-control-device",
+      "title": "Motion Control Device",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "motion-control",
       "title": "Motion Control",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "motion-mathematics",
+      "title": "Motion Mathematics",
+      "qualityScore": 0.0
     },
     {
       "slug": "motion-model",
@@ -9525,9 +10350,24 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "neuroprosthetic-system",
+      "title": "Neuroprosthetic System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "newton-euler-dynamics",
       "title": "Newton-Euler Dynamics",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "nonholonomic-robot",
+      "title": "Nonholonomic Robot",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "normative-framework",
+      "title": "Normative Framework",
+      "qualityScore": 0.0
     },
     {
       "slug": "object-manipulation",
@@ -9595,6 +10435,11 @@
       "qualityScore": 0.68
     },
     {
+      "slug": "pid-control-component",
+      "title": "PID Control Component",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "pid-control",
       "title": "PID Control",
       "qualityScore": 0.76
@@ -9613,6 +10458,26 @@
       "slug": "path-planning",
       "title": "Path Planning",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "perception-transducer",
+      "title": "Perception Transducer",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "physical-system",
+      "title": "Physical System",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "physics-modelling",
+      "title": "Physics Modelling",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "physics-simulator",
+      "title": "Physics Simulator",
+      "qualityScore": 0.0
     },
     {
       "slug": "pick-and-place",
@@ -9685,9 +10550,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "predictive-control",
+      "title": "Predictive Control",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "pressure-sensor",
       "title": "Pressure Sensor",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "probabilistic-filter",
+      "title": "Probabilistic Filter",
+      "qualityScore": 0.0
     },
     {
       "slug": "probabilistic-roadmap",
@@ -9703,6 +10578,11 @@
       "slug": "process-control",
       "title": "Process Control",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "product-regulation",
+      "title": "Product Regulation",
+      "qualityScore": 0.0
     },
     {
       "slug": "programmable-logic-controller",
@@ -9742,6 +10622,11 @@
     {
       "slug": "proximity-sensor",
       "title": "Proximity Sensor",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "publish-subscribe-framework",
+      "title": "Publish-Subscribe Framework",
       "qualityScore": 0.0
     },
     {
@@ -9820,6 +10705,16 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "rrt-connect",
+      "title": "RRT-Connect",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "rrt-star",
+      "title": "RRT-Star",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "rtab-map",
       "title": "RTAB-Map",
       "qualityScore": 0.72
@@ -9853,6 +10748,11 @@
       "slug": "real-time-control",
       "title": "Real-Time Control",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "recursive-estimator",
+      "title": "Recursive Estimator",
+      "qualityScore": 0.0
     },
     {
       "slug": "reference-frames",
@@ -9960,6 +10860,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "robot-model",
+      "title": "Robot Model",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "robot-navigation",
       "title": "Robot Navigation",
       "qualityScore": 0.62
@@ -10020,6 +10925,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "robotic-actuator",
+      "title": "Robotic Actuator",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "robotic-arm",
       "title": "Robotic Arm",
       "qualityScore": 0.62
@@ -10040,6 +10950,16 @@
       "qualityScore": 0.85
     },
     {
+      "slug": "robotic-middleware",
+      "title": "Robotic Middleware",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "robotic-subsystem",
+      "title": "Robotic Subsystem",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "robotic-system",
       "title": "Robotic System",
       "qualityScore": 0.0
@@ -10047,6 +10967,11 @@
     {
       "slug": "robotics-application",
       "title": "Robotics Application",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "robotics-development-tool",
+      "title": "Robotics Development Tool",
       "qualityScore": 0.0
     },
     {
@@ -10083,6 +11008,11 @@
       "slug": "rotary-encoder",
       "title": "Rotary Encoder",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "rotating-machinery",
+      "title": "Rotating Machinery",
+      "qualityScore": 0.0
     },
     {
       "slug": "rotation-matrix",
@@ -10158,6 +11088,11 @@
       "slug": "safety-plc",
       "title": "Safety PLC",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "safety-regulation",
+      "title": "Safety Regulation",
+      "qualityScore": 0.0
     },
     {
       "slug": "sampling-based-planning",
@@ -10270,6 +11205,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "servosystem",
+      "title": "Servosystem",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "setpoint",
       "title": "Setpoint",
       "qualityScore": 0.62
@@ -10340,6 +11280,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "spatial-representation",
+      "title": "Spatial Representation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "spline-interpolation",
       "title": "Spline Interpolation",
       "qualityScore": 0.5
@@ -10353,6 +11298,11 @@
       "slug": "start-configuration",
       "title": "Start Configuration",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "state-estimation-component",
+      "title": "State Estimation Component",
+      "qualityScore": 0.0
     },
     {
       "slug": "state-estimation",
@@ -11107,6 +12057,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "ar-hardware",
+      "title": "AR Hardware",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "ar-interoperability",
       "title": "AR Interoperability",
       "qualityScore": 0.0
@@ -11365,6 +12320,11 @@
       "slug": "audio-codec",
       "title": "Audio Codec",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "audio-configuration",
+      "title": "Audio Configuration",
+      "qualityScore": 0.0
     },
     {
       "slug": "audio-driver",
@@ -11912,6 +12872,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "creative-practice",
+      "title": "Creative Practice",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "creative-software",
       "title": "Creative Software",
       "qualityScore": 0.0
@@ -12042,6 +13007,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "design-principle",
+      "title": "Design Principle",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "design-software",
       "title": "Design Software",
       "qualityScore": 0.0
@@ -12132,6 +13102,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "digital-display-layer",
+      "title": "Digital Display Layer",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "digital-dualism",
       "title": "Digital Dualism",
       "qualityScore": 0.0
@@ -12182,6 +13157,11 @@
       "qualityScore": 0.75
     },
     {
+      "slug": "digital-identity-creation",
+      "title": "Digital Identity Creation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "digital-jurisdiction",
       "title": "Digital Jurisdiction",
       "qualityScore": 0.35
@@ -12210,6 +13190,11 @@
       "slug": "digital-performance-capture",
       "title": "Digital Performance Capture",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "digital-personalization",
+      "title": "Digital Personalisation",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-platform",
@@ -12582,6 +13567,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "engineering-design",
+      "title": "Engineering Design",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "enterprise-training",
       "title": "Enterprise Training",
       "qualityScore": 0.62
@@ -12685,6 +13675,11 @@
       "slug": "extended-reality-xr",
       "title": "Extended Reality (XR)",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "extended-reality-api",
+      "title": "Extended Reality API",
+      "qualityScore": 0.0
     },
     {
       "slug": "extended-reality",
@@ -12847,6 +13842,16 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "geometric-algorithm",
+      "title": "Geometric Algorithm",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "geometric-camera-models",
+      "title": "Geometric Camera Models",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "geometry-processing",
       "title": "Geometry Processing",
       "qualityScore": 0.62
@@ -12967,6 +13972,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "hardware-interface",
+      "title": "Hardware Interface",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "hardware-platform-agnostic",
       "title": "Hardware Platform Agnostic",
       "qualityScore": 0.0
@@ -13077,6 +14087,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "image-based-rendering",
+      "title": "Image Based Rendering",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "image-processing-software",
       "title": "Image Processing Software",
       "qualityScore": 0.5
@@ -13155,6 +14170,11 @@
       "slug": "immersive-storytelling",
       "title": "Immersive Storytelling",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "immersive-technology-applications",
+      "title": "Immersive Technology Applications",
+      "qualityScore": 0.0
     },
     {
       "slug": "immersive-technology",
@@ -13375,6 +14395,11 @@
       "slug": "light-parameters",
       "title": "Light Parameters",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "light-transport",
+      "title": "Light Transport",
+      "qualityScore": 0.0
     },
     {
       "slug": "light-field",
@@ -13772,6 +14797,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "neural-image-processing",
+      "title": "Neural Image Processing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "neural-rendering",
       "title": "Neural Rendering",
       "qualityScore": 0.72
@@ -13814,6 +14844,11 @@
     {
       "slug": "non-player-character",
       "title": "Non Player Character",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "non-functional-requirement",
+      "title": "Non-Functional Requirement",
       "qualityScore": 0.0
     },
     {
@@ -13902,6 +14937,16 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "optical-representation",
+      "title": "Optical Representation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "optical-see-through-hmd",
+      "title": "Optical See-Through HMD",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "optical-tracking",
       "title": "Optical Tracking",
       "qualityScore": 0.0
@@ -13980,6 +15025,11 @@
       "slug": "perception-layer",
       "title": "Perception Layer",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "perceptual-computing",
+      "title": "Perceptual Computing",
+      "qualityScore": 0.0
     },
     {
       "slug": "performing-arts",
@@ -14307,6 +15357,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "quality-attribute",
+      "title": "Quality Attribute",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "quantum-network-node",
       "title": "Quantum Network Node",
       "qualityScore": 0.35
@@ -14324,6 +15379,11 @@
     {
       "slug": "research-summary",
       "title": "RESEARCH_SUMMARY",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "radiance-field",
+      "title": "Radiance Field",
       "qualityScore": 0.0
     },
     {
@@ -14370,6 +15430,11 @@
       "slug": "real-time-3d-graphics",
       "title": "Real-Time 3D Graphics",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "real-time-algorithm",
+      "title": "Real-Time Algorithm",
+      "qualityScore": 0.0
     },
     {
       "slug": "real-time-animation",
@@ -14445,6 +15510,11 @@
       "slug": "rendering-engine",
       "title": "Rendering Engine",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "rendering-interface",
+      "title": "Rendering Interface",
+      "qualityScore": 0.0
     },
     {
       "slug": "rendering-pipeline",
@@ -14747,6 +15817,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "signal-processing-hardware",
+      "title": "Signal Processing Hardware",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "signed-distance-function",
       "title": "Signed Distance Function",
       "qualityScore": 0.8
@@ -14807,6 +15882,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "social-computing",
+      "title": "Social Computing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "social-impact-assessment-sia",
       "title": "Social Impact Assessment (SIA)",
       "qualityScore": 0.35
@@ -14815,6 +15895,11 @@
       "slug": "social-impact",
       "title": "Social Impact",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "social-structure",
+      "title": "Social Structure",
+      "qualityScore": 0.0
     },
     {
       "slug": "social-token-economy",
@@ -15507,6 +16592,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "virtual-character-system",
+      "title": "Virtual Character System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "virtual-city-model",
       "title": "Virtual City Model",
       "qualityScore": 0.0
@@ -15717,6 +16807,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "virtual-reality-experience",
+      "title": "Virtual Reality Experience",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "virtual-reality-platform",
       "title": "Virtual Reality Platform",
       "qualityScore": 0.0
@@ -15867,6 +16962,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "volumetric-display",
+      "title": "Volumetric Display",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "volumetric-rendering",
       "title": "Volumetric Rendering",
       "qualityScore": 0.62
@@ -16005,6 +17105,11 @@
       "slug": "xr-headset",
       "title": "XR Headset",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "xr-input-technologies",
+      "title": "XR Input Technologies",
+      "qualityScore": 0.0
     },
     {
       "slug": "xr-meeting-space",
@@ -16926,6 +18031,11 @@
       "qualityScore": 0.89
     },
     {
+      "slug": "ai-audio",
+      "title": "AI Audio",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "ai-audit",
       "title": "AI Audit",
       "qualityScore": 0.7
@@ -17016,6 +18126,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "ai-documentation-framework",
+      "title": "AI Documentation Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "ai-documentation-standards",
       "title": "AI Documentation Standards",
       "qualityScore": 0.92
@@ -17034,6 +18149,11 @@
       "slug": "ai-energy-optimisation",
       "title": "AI Energy Optimisation",
       "qualityScore": 0.87
+    },
+    {
+      "slug": "ai-engineering",
+      "title": "AI Engineering",
+      "qualityScore": 0.0
     },
     {
       "slug": "ai-ethics-board",
@@ -17161,6 +18281,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "ai-productivity-tool",
+      "title": "AI Productivity Tool",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "ai-provider",
       "title": "AI Provider",
       "qualityScore": 0.5
@@ -17194,6 +18319,11 @@
       "slug": "ai-safety-research",
       "title": "AI Safety Research",
       "qualityScore": 0.88
+    },
+    {
+      "slug": "ai-safety-technique",
+      "title": "AI Safety Technique",
+      "qualityScore": 0.0
     },
     {
       "slug": "ai-safety",
@@ -17349,6 +18479,11 @@
       "slug": "albert",
       "title": "ALBERT",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "ance",
+      "title": "ANCE",
+      "qualityScore": 0.0
     },
     {
       "slug": "arc-agi",
@@ -17516,6 +18651,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "agent-architecture",
+      "title": "Agent Architecture",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "agent-artefact",
       "title": "Agent Artefact",
       "qualityScore": 0.0
@@ -17564,6 +18704,11 @@
       "slug": "agent-ecosystem",
       "title": "Agent Ecosystem",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "agent-engineering",
+      "title": "Agent Engineering",
+      "qualityScore": 0.0
     },
     {
       "slug": "agent-entity",
@@ -17661,6 +18806,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "agent-orchestration-framework",
+      "title": "Agent Orchestration Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "agent-orchestrator",
       "title": "Agent Orchestrator",
       "qualityScore": 0.91
@@ -17731,6 +18881,11 @@
       "qualityScore": 0.87
     },
     {
+      "slug": "agent-oriented-computing",
+      "title": "Agent-Oriented Computing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "agent-to-agent-protocol",
       "title": "Agent-to-Agent Protocol",
       "qualityScore": 0.92
@@ -17759,6 +18914,11 @@
       "slug": "agentic-architecture",
       "title": "Agentic Architecture",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "agentic-capability",
+      "title": "Agentic Capability",
+      "qualityScore": 0.0
     },
     {
       "slug": "agentic-coding",
@@ -17911,6 +19071,16 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "applied-ai-research-lab",
+      "title": "Applied AI Research Lab",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "applied-artificial-intelligence",
+      "title": "Applied Artificial Intelligence",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "applied-machine-learning",
       "title": "Applied Machine Learning",
       "qualityScore": 0.92
@@ -18029,6 +19199,11 @@
       "slug": "auto-ml",
       "title": "AutoML",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "automated-agent",
+      "title": "Automated Agent",
+      "qualityScore": 0.0
     },
     {
       "slug": "automated-code-review",
@@ -18171,6 +19346,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "bge-m3",
+      "title": "BGE-M3",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "bleu-score",
       "title": "BLEU Score",
       "qualityScore": 0.8
@@ -18266,6 +19446,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "behavioural-ai",
+      "title": "Behavioural AI",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "behavioural-science",
       "title": "Behavioural Science",
       "qualityScore": 0.0
@@ -18301,6 +19486,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "bi-encoder-retrieval",
+      "title": "Bi-Encoder Retrieval",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "bi-encoder",
       "title": "Bi-Encoder",
       "qualityScore": 0.0
@@ -18334,6 +19524,11 @@
       "slug": "biomarker-discovery",
       "title": "Biomarker Discovery",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "biomedical-informatics",
+      "title": "Biomedical Informatics",
+      "qualityScore": 0.0
     },
     {
       "slug": "bittensor",
@@ -18706,6 +19901,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "commercial-ai-systems",
+      "title": "Commercial AI Systems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "common-crawl",
       "title": "Common Crawl",
       "qualityScore": 0.9
@@ -18836,6 +20036,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "computer-aided-drug-design",
+      "title": "Computer-Aided Drug Design",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "concept-art",
       "title": "Concept Art",
       "qualityScore": 0.0
@@ -18844,6 +20049,11 @@
       "slug": "concept-drift",
       "title": "Concept Drift",
       "qualityScore": 0.9
+    },
+    {
+      "slug": "conceptual-model",
+      "title": "Conceptual Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "conditional-image-generation",
@@ -18926,8 +20136,18 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "consumer-ai-product",
+      "title": "Consumer AI Product",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "container",
       "title": "Container",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "content-automation",
+      "title": "Content Automation",
       "qualityScore": 0.0
     },
     {
@@ -19024,6 +20244,16 @@
       "slug": "convergence",
       "title": "Convergence",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "conversational-ai-applications",
+      "title": "Conversational AI Applications",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "conversational-ai-system",
+      "title": "Conversational AI System",
+      "qualityScore": 0.0
     },
     {
       "slug": "conversational-ai",
@@ -19151,6 +20381,11 @@
       "qualityScore": 0.9
     },
     {
+      "slug": "cybernetic-process",
+      "title": "Cybernetic Process",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cybernetics",
       "title": "Cybernetics",
       "qualityScore": 0.9
@@ -19276,6 +20511,11 @@
       "qualityScore": 0.9
     },
     {
+      "slug": "decision-intelligence",
+      "title": "Decision Intelligence",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "decision-making",
       "title": "Decision Making",
       "qualityScore": 0.9
@@ -19284,6 +20524,11 @@
       "slug": "decision-support",
       "title": "Decision Support",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "decision-system",
+      "title": "Decision System",
+      "qualityScore": 0.0
     },
     {
       "slug": "decision-theory",
@@ -19361,6 +20606,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "deliberative-system",
+      "title": "Deliberative System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "demographic-parity",
       "title": "Demographic Parity",
       "qualityScore": 0.62
@@ -19374,6 +20624,11 @@
       "slug": "dense-passage-retrieval",
       "title": "Dense Passage Retrieval",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "dense-prediction",
+      "title": "Dense Prediction",
+      "qualityScore": 0.0
     },
     {
       "slug": "dense-retrieval",
@@ -19506,6 +20761,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "distributed-artificial-intelligence",
+      "title": "Distributed Artificial Intelligence",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "distribution-shift",
       "title": "Distribution Shift",
       "qualityScore": 0.0
@@ -19546,9 +20806,19 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "domain-specific-language",
+      "title": "Domain-Specific Language",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "double-blind-review",
       "title": "Double-Blind Review",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "drqa",
+      "title": "DrQA",
+      "qualityScore": 0.0
     },
     {
       "slug": "drug-discovery",
@@ -19574,6 +20844,11 @@
       "slug": "dynamic-programming",
       "title": "Dynamic Programming",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "e5-embedding",
+      "title": "E5 Embedding",
+      "qualityScore": 0.0
     },
     {
       "slug": "eccv",
@@ -19741,6 +21016,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "educational-platform",
+      "title": "Educational Platform",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "efficiency-ai",
       "title": "Efficiency AI",
       "qualityScore": 0.35
@@ -19861,6 +21141,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "entertainment-technology",
+      "title": "Entertainment Technology",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "entity-linking",
       "title": "Entity Linking",
       "qualityScore": 0.62
@@ -19889,6 +21174,11 @@
       "slug": "equalized-odds",
       "title": "Equalized Odds",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "equilibrium-condition",
+      "title": "Equilibrium Condition",
+      "qualityScore": 0.0
     },
     {
       "slug": "ethan-mollick",
@@ -19959,6 +21249,11 @@
       "slug": "existential-ai-risk",
       "title": "Existential AI Risk",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "existential-risk-research",
+      "title": "Existential Risk Research",
+      "qualityScore": 0.0
     },
     {
       "slug": "expectation-maximisation",
@@ -20033,6 +21328,11 @@
     {
       "slug": "face-detection",
       "title": "Face Detection",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "face-manipulation",
+      "title": "Face Manipulation",
       "qualityScore": 0.0
     },
     {
@@ -20191,6 +21491,16 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "foundation-model-capability",
+      "title": "Foundation Model Capability",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "foundation-model-component",
+      "title": "Foundation Model Component",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "foundation-model-layer",
       "title": "Foundation Model Layer",
       "qualityScore": 0.6
@@ -20259,6 +21569,11 @@
       "slug": "future-of-humanity-institute",
       "title": "Future of Humanity Institute",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "futures-studies",
+      "title": "Futures Studies",
+      "qualityScore": 0.0
     },
     {
       "slug": "fuzzy-logic",
@@ -20351,8 +21666,18 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "general-intelligence",
+      "title": "General Intelligence",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "general-purpose-ai-model",
       "title": "General Purpose AI Model",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "generative-ai-application",
+      "title": "Generative AI Application",
       "qualityScore": 0.0
     },
     {
@@ -20364,6 +21689,21 @@
       "slug": "generative-ai-engineering",
       "title": "Generative AI Engineering",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "generative-ai-misuse",
+      "title": "Generative AI Misuse",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "generative-ai-pipeline",
+      "title": "Generative AI Pipeline",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "generative-ai-tool",
+      "title": "Generative AI Tool",
+      "qualityScore": 0.0
     },
     {
       "slug": "generative-ai",
@@ -20416,6 +21756,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "geometric-vision",
+      "title": "Geometric Vision",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "gesture-recognition",
       "title": "Gesture Recognition",
       "qualityScore": 0.8
@@ -20439,6 +21784,16 @@
       "slug": "goal-specification",
       "title": "Goal Specification",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "goal-directed-behavior",
+      "title": "Goal-Directed Behaviour",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "goal-directed-system",
+      "title": "Goal-Directed System",
+      "qualityScore": 0.0
     },
     {
       "slug": "goal",
@@ -20491,6 +21846,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "gradio-application",
+      "title": "Gradio Application",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "graph-algorithms",
       "title": "Graph Algorithms",
       "qualityScore": 0.0
@@ -20529,6 +21889,11 @@
       "slug": "greedy-decoding",
       "title": "Greedy Decoding",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "green-ai",
+      "title": "Green AI",
+      "qualityScore": 0.0
     },
     {
       "slug": "grounded-language-understanding",
@@ -20786,6 +22151,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "human-centred-ai",
+      "title": "Human-Centred AI",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "human-in-the-loop-learning",
       "title": "Human-in-the-Loop Learning",
       "qualityScore": 0.0
@@ -20794,6 +22164,11 @@
       "slug": "humanities-last-exam",
       "title": "Humanities Last Exam",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "hybrid-ai",
+      "title": "Hybrid AI",
+      "qualityScore": 0.0
     },
     {
       "slug": "hyper-personalisation",
@@ -20846,6 +22221,16 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "identity-transfer",
+      "title": "Identity Transfer",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "image-analysis",
+      "title": "Image Analysis",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "image-captioning",
       "title": "Image Captioning",
       "qualityScore": 0.62
@@ -20869,6 +22254,16 @@
       "slug": "image-processing",
       "title": "Image Processing",
       "qualityScore": 0.78
+    },
+    {
+      "slug": "image-quality-assessment",
+      "title": "Image Quality Assessment",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "image-restoration",
+      "title": "Image Restoration",
+      "qualityScore": 0.0
     },
     {
       "slug": "image-segmentation",
@@ -21111,6 +22506,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "interactive-computing",
+      "title": "Interactive Computing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "interactive-learning",
       "title": "Interactive Learning",
       "qualityScore": 0.0
@@ -21124,6 +22524,11 @@
       "slug": "internal-ai-harness",
       "title": "Internal AI Harness",
       "qualityScore": 0.9
+    },
+    {
+      "slug": "internet-bot",
+      "title": "Internet Bot",
+      "qualityScore": 0.0
     },
     {
       "slug": "internet-of-agents",
@@ -21151,6 +22556,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "inverse-problems",
+      "title": "Inverse Problems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "invoke-ai",
       "title": "InvokeAI",
       "qualityScore": 0.72
@@ -21169,6 +22579,11 @@
       "slug": "item-response-theory",
       "title": "Item Response Theory",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "iterative-algorithm",
+      "title": "Iterative Algorithm",
+      "qualityScore": 0.0
     },
     {
       "slug": "it-calculus",
@@ -21306,6 +22721,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "knowledge-representation-artifact",
+      "title": "Knowledge Representation Artifact",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "knowledge-representation",
       "title": "Knowledge Representation",
       "qualityScore": 0.65
@@ -21314,6 +22734,11 @@
       "slug": "knowledge-retrieval",
       "title": "Knowledge Retrieval",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "knowledge-visualisation",
+      "title": "Knowledge Visualisation",
+      "qualityScore": 0.0
     },
     {
       "slug": "knowledge-work-augmentation",
@@ -21341,9 +22766,24 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "llm-application-engineering",
+      "title": "LLM Application Engineering",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "llm-application-framework",
       "title": "LLM Application Framework",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "llm-application",
+      "title": "LLM Application",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "llm-capability",
+      "title": "LLM Capability",
+      "qualityScore": 0.0
     },
     {
       "slug": "llm-evaluation",
@@ -21354,6 +22794,11 @@
       "slug": "llm-orchestration",
       "title": "LLM Orchestration",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "llm-powered-tool",
+      "title": "LLM-Powered Tool",
+      "qualityScore": 0.0
     },
     {
       "slug": "labelled-data",
@@ -21376,6 +22821,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "language-model-augmentation",
+      "title": "Language Model Augmentation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "language-model",
       "title": "Language Model",
       "qualityScore": 0.74
@@ -21383,6 +22833,11 @@
     {
       "slug": "language-preference",
       "title": "Language Preference",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "language-technology",
+      "title": "Language Technology",
       "qualityScore": 0.0
     },
     {
@@ -21453,6 +22908,11 @@
     {
       "slug": "learning-rate-schedule",
       "title": "Learning Rate Schedule",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "learning-system",
+      "title": "Learning System",
       "qualityScore": 0.0
     },
     {
@@ -21528,6 +22988,11 @@
     {
       "slug": "local-explanation",
       "title": "Local Explanation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "local-image-generation-interface",
+      "title": "Local Image Generation Interface",
       "qualityScore": 0.0
     },
     {
@@ -21701,6 +23166,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "management-science",
+      "title": "Management Science",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "mapping",
       "title": "Mapping",
       "qualityScore": 0.75
@@ -21711,8 +23181,23 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "markov-chain-property",
+      "title": "Markov Chain Property",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "mastery-learning",
       "title": "Mastery Learning",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mathematical-biology",
+      "title": "Mathematical Biology",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mathematical-identity",
+      "title": "Mathematical Identity",
       "qualityScore": 0.0
     },
     {
@@ -21904,6 +23389,11 @@
       "slug": "mlperf",
       "title": "Mlperf",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "modal-logic",
+      "title": "Modal Logic",
+      "qualityScore": 0.0
     },
     {
       "slug": "model-architecture-layer",
@@ -22411,6 +23901,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "no-code-platform",
+      "title": "No-Code Platform",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "node-based-diffusion-pipeline-interface",
       "title": "Node-Based Diffusion Pipeline Interface",
       "qualityScore": 0.74
@@ -22431,6 +23926,16 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "non-monotonic-reasoning",
+      "title": "Non-Monotonic Reasoning",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "nonparametric-filter",
+      "title": "Nonparametric Filter",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "onnx-runtime",
       "title": "ONNX Runtime",
       "qualityScore": 0.74
@@ -22439,6 +23944,11 @@
       "slug": "onnx",
       "title": "ONNX",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "orqa",
+      "title": "ORQA",
+      "qualityScore": 0.0
     },
     {
       "slug": "owl-class-hierarchy",
@@ -22601,6 +24111,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "operational-ai",
+      "title": "Operational AI",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "operations-research",
       "title": "Operations Research",
       "qualityScore": 0.8
@@ -22708,6 +24223,11 @@
     {
       "slug": "parametric-knowledge",
       "title": "Parametric Knowledge",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "parametric-model",
+      "title": "Parametric Model",
       "qualityScore": 0.0
     },
     {
@@ -22866,6 +24386,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "platform-decay",
+      "title": "Platform Decay",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "player-modelling",
       "title": "Player Modelling",
       "qualityScore": 0.72
@@ -22921,6 +24446,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "pragmatics",
+      "title": "Pragmatics",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "pre-deployment-evaluation",
       "title": "Pre-deployment Evaluation",
       "qualityScore": 0.55
@@ -22949,6 +24479,11 @@
       "slug": "predictive-maintenance",
       "title": "Predictive Maintenance",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "predictive-model",
+      "title": "Predictive Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "predictive-personalization",
@@ -23266,6 +24801,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "question-answering-system",
+      "title": "Question Answering System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "question-answering",
       "title": "Question Answering",
       "qualityScore": 0.72
@@ -23279,6 +24819,11 @@
       "slug": "rdf-data-model",
       "title": "RDF Data Model",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "realm",
+      "title": "REALM",
+      "qualityScore": 0.0
     },
     {
       "slug": "rmsnorm",
@@ -23309,6 +24854,11 @@
       "slug": "rapid-prototyping",
       "title": "Rapid Prototyping",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "rational-agent-model",
+      "title": "Rational Agent Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "rational-agent",
@@ -23466,6 +25016,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "representational-harm",
+      "title": "Representational Harm",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "reproducible-research",
       "title": "Reproducible Research",
       "qualityScore": 0.62
@@ -23569,6 +25124,11 @@
       "slug": "retrieval-augmented-generation",
       "title": "Retrieval-Augmented Generation",
       "qualityScore": 0.76
+    },
+    {
+      "slug": "reversibility-condition",
+      "title": "Reversibility Condition",
+      "qualityScore": 0.0
     },
     {
       "slug": "reward-modelling",
@@ -23781,6 +25341,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "scientific-publication-venue",
+      "title": "Scientific Publication Venue",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "scientific-research",
       "title": "Scientific Research",
       "qualityScore": 0.72
@@ -23856,6 +25421,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "self-paced-learning",
+      "title": "Self-Paced Learning",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "self-reflection",
       "title": "Self-Reflection",
       "qualityScore": 0.0
@@ -23889,6 +25459,11 @@
       "slug": "semantic-reasoning",
       "title": "Semantic Reasoning",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "semantic-representation",
+      "title": "Semantic Representation",
+      "qualityScore": 0.0
     },
     {
       "slug": "semantic-role-labelling",
@@ -23976,6 +25551,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "signal-recovery",
+      "title": "Signal Recovery",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "simulated-annealing",
       "title": "Simulated Annealing",
       "qualityScore": 0.8
@@ -24039,6 +25619,16 @@
       "slug": "societal-and-environmental-wellbeing",
       "title": "Societal and Environmental Wellbeing",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "socio-technical-process",
+      "title": "Socio-Technical Process",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "socio-technical-transition",
+      "title": "Socio-Technical Transition",
+      "qualityScore": 0.0
     },
     {
       "slug": "sociotechnical-risk",
@@ -24186,6 +25776,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "stable-diffusion-frontend",
+      "title": "Stable Diffusion Frontend",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "stable-diffusion",
       "title": "Stable Diffusion",
       "qualityScore": 0.8
@@ -24269,6 +25864,11 @@
       "slug": "statistical-testing",
       "title": "Statistical Testing",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "stochastic-process-condition",
+      "title": "Stochastic Process Condition",
+      "qualityScore": 0.0
     },
     {
       "slug": "stochastic-process",
@@ -24371,6 +25971,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "systems-engineering-for-ai",
+      "title": "Systems Engineering for AI",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "trec-deep-learning-track",
       "title": "TREC Deep Learning Track",
       "qualityScore": 0.0
@@ -24421,6 +26026,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "task-oriented-dialogue-systems",
+      "title": "Task-Oriented Dialogue Systems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "task-oriented-dialogue",
       "title": "Task-Oriented Dialogue",
       "qualityScore": 0.55
@@ -24443,6 +26053,11 @@
     {
       "slug": "technological-leadership",
       "title": "Technological Leadership",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "technology-history",
+      "title": "Technology History",
       "qualityScore": 0.0
     },
     {
@@ -24529,6 +26144,11 @@
       "slug": "text-mining",
       "title": "Text Mining",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "text-segmentation",
+      "title": "Text Segmentation",
+      "qualityScore": 0.0
     },
     {
       "slug": "text-to-3-d",
@@ -24771,6 +26391,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "transhumanism",
+      "title": "Transhumanism",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "translation",
       "title": "Translation",
       "qualityScore": 0.52
@@ -24886,6 +26511,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "uninformed-search",
+      "title": "Uninformed Search",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "university-college-london",
       "title": "University College London",
       "qualityScore": 0.72
@@ -24924,6 +26554,11 @@
       "slug": "user-agreement-compliance",
       "title": "User Agreement Compliance",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "user-interface-model",
+      "title": "User Interface Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "user-privacy-control",
@@ -25146,6 +26781,11 @@
       "qualityScore": 0.6
     },
     {
+      "slug": "web-archive",
+      "title": "Web Archive",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "web-scraping",
       "title": "Web Scraping",
       "qualityScore": 0.8
@@ -25191,8 +26831,18 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "workflow-execution-engine",
+      "title": "Workflow Execution Engine",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "workflow-json-format",
       "title": "Workflow JSON Format",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "workflow-orchestration-system",
+      "title": "Workflow Orchestration System",
       "qualityScore": 0.0
     },
     {
@@ -25473,6 +27123,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "api-client",
+      "title": "API Client",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "api-design",
       "title": "API Design",
       "qualityScore": 0.62
@@ -25668,6 +27323,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "asset-health-management",
+      "title": "Asset Health Management",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "asset-management-system",
       "title": "Asset Management System",
       "qualityScore": 0.72
@@ -25716,6 +27376,11 @@
       "slug": "at-protocol",
       "title": "At Protocol",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "authentication-method",
+      "title": "Authentication Method",
+      "qualityScore": 0.0
     },
     {
       "slug": "automata-theory",
@@ -25818,9 +27483,19 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "binary-instruction-format",
+      "title": "Binary Instruction Format",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "bio-terror",
       "title": "Bio Terror",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "biomedical-device",
+      "title": "Biomedical Device",
+      "qualityScore": 0.0
     },
     {
       "slug": "bitcoin-fungible-token-protocols",
@@ -25883,6 +27558,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "broadcast-standards",
+      "title": "Broadcast Standards",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "broadcast-television",
       "title": "Broadcast Television",
       "qualityScore": 0.62
@@ -25906,6 +27586,11 @@
       "slug": "business-continuity",
       "title": "Business Continuity",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "business-logic-code",
+      "title": "Business Logic Code",
+      "qualityScore": 0.0
     },
     {
       "slug": "business-logic-layer",
@@ -26023,9 +27708,19 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "circular-causality",
+      "title": "Circular Causality",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "circular-economy",
       "title": "Circular Economy",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "climate-risk-management",
+      "title": "Climate Risk Management",
+      "qualityScore": 0.0
     },
     {
       "slug": "climate-tech",
@@ -26053,6 +27748,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "cloud-native-component",
+      "title": "Cloud Native Component",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cloud-native-computing-foundation",
       "title": "Cloud Native Computing Foundation",
       "qualityScore": 0.62
@@ -26066,6 +27766,11 @@
       "slug": "cloud-platform",
       "title": "Cloud Platform",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "cloud-service-model",
+      "title": "Cloud Service Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "cloud-storage-infrastructure",
@@ -26118,6 +27823,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "collective-behaviour",
+      "title": "Collective Behaviour",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "commit",
       "title": "Commit",
       "qualityScore": 0.8
@@ -26153,6 +27863,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "communications-engineering",
+      "title": "Communications Engineering",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "compiler",
       "title": "Compiler",
       "qualityScore": 0.8
@@ -26161,6 +27876,11 @@
       "slug": "complex-event-processing",
       "title": "Complex Event Processing",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "complex-systems-concept",
+      "title": "Complex Systems Concept",
+      "qualityScore": 0.0
     },
     {
       "slug": "complex-systems",
@@ -26238,14 +27958,29 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "concurrency-theory",
+      "title": "Concurrency Theory",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "concurrency",
       "title": "Concurrency",
       "qualityScore": 0.62
     },
     {
+      "slug": "concurrent-computing",
+      "title": "Concurrent Computing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "condition-monitoring",
       "title": "Condition Monitoring",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "condition-based-maintenance",
+      "title": "Condition-Based Maintenance",
+      "qualityScore": 0.0
     },
     {
       "slug": "congestion-control",
@@ -26358,9 +28093,19 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "control-mechanism",
+      "title": "Control Mechanism",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cooling-system",
       "title": "Cooling System",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "coordination-systems",
+      "title": "Coordination Systems",
+      "qualityScore": 0.0
     },
     {
       "slug": "corporate-tax-compliance-framework",
@@ -26381,6 +28126,16 @@
       "slug": "creative-commons",
       "title": "Creative Commons",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "critical-infrastructure",
+      "title": "Critical Infrastructure",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "critical-national-infrastructure",
+      "title": "Critical National Infrastructure",
+      "qualityScore": 0.0
     },
     {
       "slug": "cross-border-compliance",
@@ -26416,6 +28171,11 @@
       "slug": "cross-platform-interoperability",
       "title": "Cross-Platform Interoperability",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "cross-scale-phenomenon",
+      "title": "Cross-Scale Phenomenon",
+      "qualityScore": 0.0
     },
     {
       "slug": "cryptographic-infrastructure",
@@ -26623,6 +28383,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "decentralised-architecture",
+      "title": "Decentralised Architecture",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "decentralised-network",
       "title": "Decentralised Network",
       "qualityScore": 0.62
@@ -26658,8 +28423,18 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "dependability",
+      "title": "Dependability",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "deployer",
       "title": "Deployer",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "deployment-artifact",
+      "title": "Deployment Artifact",
       "qualityScore": 0.0
     },
     {
@@ -26741,6 +28516,11 @@
       "slug": "digital-preservation",
       "title": "Digital Preservation",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "digital-service",
+      "title": "Digital Service",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-society-monetary-theory-node",
@@ -27608,6 +29388,11 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "identified-entity",
+      "title": "Identified Entity",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "identity-federation",
       "title": "Identity Federation",
       "qualityScore": 0.35
@@ -27693,6 +29478,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "industrial-ecology",
+      "title": "Industrial Ecology",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "industrial-ethernet",
       "title": "Industrial Ethernet",
       "qualityScore": 0.8
@@ -27721,6 +29511,16 @@
       "slug": "information-governance",
       "title": "Information Governance",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "information-resource",
+      "title": "Information Resource",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "information-systems",
+      "title": "Information Systems",
+      "qualityScore": 0.0
     },
     {
       "slug": "infrastructure-architecture",
@@ -28033,6 +29833,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "latency-sensitive-infrastructure",
+      "title": "Latency-Sensitive Infrastructure",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "latency",
       "title": "Latency",
       "qualityScore": 0.72
@@ -28205,6 +30010,11 @@
     {
       "slug": "mainframe-computing",
       "title": "Mainframe Computing",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "maintenance-strategy",
+      "title": "Maintenance Strategy",
       "qualityScore": 0.0
     },
     {
@@ -28618,6 +30428,21 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "networked-embedded-systems",
+      "title": "Networked Embedded Systems",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "networked-resource",
+      "title": "Networked Resource",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "networked-systems",
+      "title": "Networked Systems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "networking-standard",
       "title": "Networking Standard",
       "qualityScore": 0.35
@@ -28636,6 +30461,11 @@
       "slug": "newcastle",
       "title": "Newcastle",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "next-generation-mobile",
+      "title": "Next Generation Mobile",
+      "qualityScore": 0.0
     },
     {
       "slug": "no-code-ai-development",
@@ -28661,6 +30491,11 @@
       "slug": "non-volatile-memory",
       "title": "Non Volatile Memory",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "non-reductive-property",
+      "title": "Non-Reductive Property",
+      "qualityScore": 0.0
     },
     {
       "slug": "non-repudiation",
@@ -28868,6 +30703,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "organisational-pattern",
+      "title": "Organisational Pattern",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "organizational-change",
       "title": "Organizational Change",
       "qualityScore": 0.35
@@ -28973,6 +30813,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "persistent-data-store",
+      "title": "Persistent Data Store",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "persistent-memory",
       "title": "Persistent Memory",
       "qualityScore": 0.8
@@ -29050,6 +30895,11 @@
     {
       "slug": "portable-document-format-standard",
       "title": "Portable Document Format Standard",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "portable-execution-environment",
+      "title": "Portable Execution Environment",
       "qualityScore": 0.0
     },
     {
@@ -29838,6 +31688,11 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "self-organising-systems",
+      "title": "Self-Organising Systems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "semantic-html",
       "title": "Semantic HTML",
       "qualityScore": 0.72
@@ -30063,9 +31918,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "software-framework",
+      "title": "Software Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "software-infrastructure",
       "title": "Software Infrastructure",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "software-layer",
+      "title": "Software Layer",
+      "qualityScore": 0.0
     },
     {
       "slug": "software-library",
@@ -30228,6 +32093,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "streaming-protocols",
+      "title": "Streaming Protocols",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "stripe-atlas",
       "title": "Stripe Atlas",
       "qualityScore": 0.35
@@ -30278,9 +32148,24 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "system-mechanism",
+      "title": "System Mechanism",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "system-tier",
+      "title": "System Tier",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "system-on-chip",
       "title": "System-on-Chip",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "systems-analysis",
+      "title": "Systems Analysis",
+      "qualityScore": 0.0
     },
     {
       "slug": "systems-engineering",
@@ -30391,6 +32276,11 @@
       "slug": "testing-infrastructure",
       "title": "Testing Infrastructure",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "text-based-authoring",
+      "title": "Text-Based Authoring",
+      "qualityScore": 0.0
     },
     {
       "slug": "thermodynamics",
@@ -30593,6 +32483,11 @@
       "qualityScore": 0.6
     },
     {
+      "slug": "urban-centre",
+      "title": "Urban Centre",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "urban-computing",
       "title": "Urban Computing",
       "qualityScore": 0.62
@@ -30641,6 +32536,11 @@
       "slug": "version-control",
       "title": "Version Control",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "version-controlled-artefact",
+      "title": "Version-Controlled Artefact",
+      "qualityScore": 0.0
     },
     {
       "slug": "versioning-system",
@@ -30721,6 +32621,11 @@
       "slug": "web-application",
       "title": "Web Application",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "web-architecture",
+      "title": "Web Architecture",
+      "qualityScore": 0.0
     },
     {
       "slug": "web-browser",
@@ -30980,6 +32885,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "art-classification",
+      "title": "Art Classification",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "audio-generation",
       "title": "Audio Generation",
       "qualityScore": 0.91
@@ -30993,6 +32903,11 @@
       "slug": "automated-decision-making",
       "title": "Automated Decision Making",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "automated-optimisation-system",
+      "title": "Automated Optimisation System",
+      "qualityScore": 0.0
     },
     {
       "slug": "automatic-differentiation",
@@ -31065,9 +32980,24 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "binary-classifier",
+      "title": "Binary Classifier",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "bioinformatics",
       "title": "Bioinformatics",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "black-box-optimisation",
+      "title": "Black-Box Optimisation",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "blind-image-restoration",
+      "title": "Blind Image Restoration",
+      "qualityScore": 0.0
     },
     {
       "slug": "bounding-box-regression",
@@ -31165,9 +33095,19 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "computational-efficiency",
+      "title": "Computational Efficiency",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "computational-linguistics",
       "title": "Computational Linguistics",
       "qualityScore": 0.9
+    },
+    {
+      "slug": "computer-vision-application",
+      "title": "Computer Vision Application",
+      "qualityScore": 0.0
     },
     {
       "slug": "computerised-adaptive-testing",
@@ -31178,6 +33118,11 @@
       "slug": "concentration-inequalities",
       "title": "Concentration Inequalities",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "conditional-generation",
+      "title": "Conditional Generation",
+      "qualityScore": 0.0
     },
     {
       "slug": "confusion-matrix",
@@ -31310,6 +33255,11 @@
       "qualityScore": 0.9
     },
     {
+      "slug": "deep-learning-library",
+      "title": "Deep Learning Library",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "deep-reinforcement-learning",
       "title": "Deep Reinforcement Learning",
       "qualityScore": 0.9
@@ -31323,6 +33273,11 @@
       "slug": "density-estimation",
       "title": "Density Estimation",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "deployment-strategy",
+      "title": "Deployment Strategy",
+      "qualityScore": 0.0
     },
     {
       "slug": "differentiability",
@@ -31348,6 +33303,11 @@
       "slug": "differential-equations",
       "title": "Differential Equations",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "diffusion-model-interface",
+      "title": "Diffusion Model Interface",
+      "qualityScore": 0.0
     },
     {
       "slug": "diffusion-transformer",
@@ -31388,6 +33348,11 @@
       "slug": "distributed-training",
       "title": "Distributed Training",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "distributional-similarity-metric",
+      "title": "Distributional Similarity Metric",
+      "qualityScore": 0.0
     },
     {
       "slug": "domain-adaptation",
@@ -31610,6 +33575,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "generalisation-theory",
+      "title": "Generalisation Theory",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "generalisation",
       "title": "Generalisation",
       "qualityScore": 0.62
@@ -31658,6 +33628,11 @@
       "slug": "gradient",
       "title": "Gradient",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "graph-analysis",
+      "title": "Graph Analysis",
+      "qualityScore": 0.0
     },
     {
       "slug": "graph-attention-network",
@@ -31830,9 +33805,19 @@
       "qualityScore": 0.6
     },
     {
+      "slug": "interpretable-model",
+      "title": "Interpretable Model",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "inverse-reinforcement-learning",
       "title": "Inverse Reinforcement Learning",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "inverse-rendering",
+      "title": "Inverse Rendering",
+      "qualityScore": 0.0
     },
     {
       "slug": "invertible-neural-network",
@@ -31965,6 +33950,11 @@
       "qualityScore": 0.6
     },
     {
+      "slug": "limit-theorems",
+      "title": "Limit Theorems",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "linear-algebra",
       "title": "Linear Algebra",
       "qualityScore": 0.72
@@ -32065,9 +34055,24 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "mathematical-analysis",
+      "title": "Mathematical Analysis",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "mathematical-foundations",
       "title": "Mathematical Foundations",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "mathematical-function",
+      "title": "Mathematical Function",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "mathematical-operation",
+      "title": "Mathematical Operation",
+      "qualityScore": 0.0
     },
     {
       "slug": "matrix-multiplication",
@@ -32123,6 +34128,11 @@
       "slug": "mini-batch",
       "title": "Mini-Batch",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "minkowski-distance",
+      "title": "Minkowski Distance",
+      "qualityScore": 0.0
     },
     {
       "slug": "mixed-precision-training",
@@ -32390,6 +34400,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "open-source-ml-framework",
+      "title": "Open Source ML Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "open-cv",
       "title": "OpenCV",
       "qualityScore": 0.8
@@ -32475,6 +34490,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "policy-learning",
+      "title": "Policy Learning",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "pooling-layer",
       "title": "Pooling Layer",
       "qualityScore": 0.8
@@ -32535,6 +34555,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "probabilistic-machine-learning",
+      "title": "Probabilistic Machine Learning",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "probabilistic-modelling",
       "title": "Probabilistic Modelling",
       "qualityScore": 0.8
@@ -32543,6 +34568,11 @@
       "slug": "probabilistic-programming",
       "title": "Probabilistic Programming",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "probabilistic-relevance-model",
+      "title": "Probabilistic Relevance Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "probability-distribution",
@@ -32555,9 +34585,19 @@
       "qualityScore": 0.76
     },
     {
+      "slug": "progressive-delivery",
+      "title": "Progressive Delivery",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "prompt-tuning",
       "title": "Prompt Tuning",
       "qualityScore": 0.68
+    },
+    {
+      "slug": "pytorch-ecosystem-project",
+      "title": "PyTorch Ecosystem Project",
+      "qualityScore": 0.0
     },
     {
       "slug": "python-programming-language",
@@ -32655,6 +34695,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "release-engineering",
+      "title": "Release Engineering",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "reparameterisation-trick",
       "title": "Reparameterisation Trick",
       "qualityScore": 0.62
@@ -32663,6 +34708,11 @@
       "slug": "representation-learning",
       "title": "Representation Learning",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "request-scheduling",
+      "title": "Request Scheduling",
+      "qualityScore": 0.0
     },
     {
       "slug": "resampling",
@@ -32820,6 +34870,16 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "statistical-object",
+      "title": "Statistical Object",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "statistical-theory",
+      "title": "Statistical Theory",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "stochastic-differential-equation",
       "title": "Stochastic Differential Equation",
       "qualityScore": 0.72
@@ -32833,6 +34893,11 @@
       "slug": "stochastic-optimisation",
       "title": "Stochastic Optimisation",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "structured-prediction",
+      "title": "Structured Prediction",
+      "qualityScore": 0.0
     },
     {
       "slug": "style-transfer",
@@ -32928,6 +34993,11 @@
       "slug": "topology",
       "title": "Topology",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "trainable-layer",
+      "title": "Trainable Layer",
+      "qualityScore": 0.0
     },
     {
       "slug": "training-corpus",
@@ -33167,6 +35237,16 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "decentralised-protocol",
+      "title": "Decentralised Protocol",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "declarative-specification",
+      "title": "Declarative Specification",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "documentation-standards",
       "title": "Documentation Standards",
       "qualityScore": 0.68
@@ -33280,6 +35360,11 @@
       "slug": "gs1-digital-link",
       "title": "Gs1 Digital Link",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "healthcare-data-standard",
+      "title": "Healthcare Data Standard",
+      "qualityScore": 0.0
     },
     {
       "slug": "iec-61508",
@@ -33652,6 +35737,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "measurement-frameworks",
+      "title": "Measurement Frameworks",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "media-authentication",
       "title": "Media Authentication",
       "qualityScore": 0.55
@@ -33762,6 +35852,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "preservation-standards",
+      "title": "Preservation Standards",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "proprietary-format",
       "title": "Proprietary Format",
       "qualityScore": 0.62
@@ -33822,6 +35917,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "rendering-standard",
+      "title": "Rendering Standard",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "request-for-comments",
       "title": "Request For Comments",
       "qualityScore": 0.62
@@ -33872,6 +35972,16 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "standardisation-domain-concept",
+      "title": "Standardisation Domain Concept",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "standardisation-framework",
+      "title": "Standardisation Framework",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "standardisation",
       "title": "Standardisation",
       "qualityScore": 0.55
@@ -33910,6 +36020,11 @@
       "slug": "vendor-neutrality",
       "title": "Vendor Neutrality",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "video-codec-standards",
+      "title": "Video Codec Standards",
+      "qualityScore": 0.0
     },
     {
       "slug": "w-3-c-2022-did-core-1-0-recommendation",
@@ -33997,6 +36112,11 @@
       "slug": "adjacency-matrix",
       "title": "Adjacency Matrix",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "analytics-platforms",
+      "title": "Analytics Platforms",
+      "qualityScore": 0.0
     },
     {
       "slug": "ansi",
@@ -34137,6 +36257,11 @@
       "slug": "dama-dmbok",
       "title": "Dama Dmbok",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "data-acquisition-pipeline",
+      "title": "Data Acquisition Pipeline",
+      "qualityScore": 0.0
     },
     {
       "slug": "data-aggregation",
@@ -34309,6 +36434,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "data-science-workflow",
+      "title": "Data Science Workflow",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "data-science",
       "title": "Data Science",
       "qualityScore": 0.62
@@ -34382,6 +36512,11 @@
       "slug": "digital-marketing",
       "title": "Digital Marketing",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "digital-metadata",
+      "title": "Digital Metadata",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-signal-processing",
@@ -34604,6 +36739,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "linked-data-platform-resource",
+      "title": "Linked Data Platform Resource",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "linked-data",
       "title": "Linked Data",
       "qualityScore": 0.74
@@ -34622,6 +36762,16 @@
       "slug": "matching-algorithm",
       "title": "Matching Algorithm",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "mathematical-statistics",
+      "title": "Mathematical Statistics",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "measurement-theory",
+      "title": "Measurement Theory",
+      "qualityScore": 0.0
     },
     {
       "slug": "metadata-schema",
@@ -34879,6 +37029,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "sequential-data-processing",
+      "title": "Sequential Data Processing",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "sh-ex",
       "title": "ShEx",
       "qualityScore": 0.72
@@ -34902,6 +37057,11 @@
       "slug": "solid-oidc",
       "title": "Solid-OIDC",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "statistical-computing",
+      "title": "Statistical Computing",
+      "qualityScore": 0.0
     },
     {
       "slug": "statistics",
@@ -35334,6 +37494,11 @@
       "slug": "deposit-return-scheme",
       "title": "Deposit Return Scheme",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "digital-customs",
+      "title": "Digital Customs",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-product-passport",
@@ -36818,9 +38983,24 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "decentralised-system",
+      "title": "Decentralised System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "decentralized-control",
       "title": "Decentralized Control",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "distributed-agreement",
+      "title": "Distributed Agreement",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "distributed-algorithm",
+      "title": "Distributed Algorithm",
+      "qualityScore": 0.0
     },
     {
       "slug": "distributed-consensus",
@@ -36841,6 +39021,11 @@
       "slug": "distributed-system",
       "title": "Distributed System",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "distributed-systems-protocol",
+      "title": "Distributed Systems Protocol",
+      "qualityScore": 0.0
     },
     {
       "slug": "distributed-systems-theory",
@@ -37625,6 +39810,16 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "cryptographic-identifier",
+      "title": "Cryptographic Identifier",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "cryptographic-key-container",
+      "title": "Cryptographic Key Container",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "cryptographic-key-management",
       "title": "Cryptographic Key Management",
       "qualityScore": 0.72
@@ -37643,6 +39838,11 @@
       "slug": "cryptographic-library",
       "title": "Cryptographic Library",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "cryptographic-proof-model",
+      "title": "Cryptographic Proof Model",
+      "qualityScore": 0.0
     },
     {
       "slug": "cryptographic-proof-system",
@@ -37688,6 +39888,11 @@
       "slug": "cvss",
       "title": "Cvss",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "cyber-operations",
+      "title": "Cyber Operations",
+      "qualityScore": 0.0
     },
     {
       "slug": "cyber-resilience",
@@ -37810,6 +40015,16 @@
       "qualityScore": 0.7
     },
     {
+      "slug": "digital-evidence",
+      "title": "Digital Evidence",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-fingerprint",
+      "title": "Digital Fingerprint",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "digital-forensics",
       "title": "Digital Forensics",
       "qualityScore": 0.72
@@ -37833,6 +40048,11 @@
       "slug": "digital-identity",
       "title": "Digital Identity",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "digital-media-authentication",
+      "title": "Digital Media Authentication",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-onboarding",
@@ -38100,6 +40320,11 @@
       "qualityScore": 0.55
     },
     {
+      "slug": "identity-fraud",
+      "title": "Identity Fraud",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "identity-layer",
       "title": "Identity Layer",
       "qualityScore": 0.6
@@ -38138,6 +40363,21 @@
       "slug": "incident-response",
       "title": "Incident Response",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "information-hiding",
+      "title": "Information Hiding",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "information-integrity-threat",
+      "title": "Information Integrity Threat",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "information-security-management",
+      "title": "Information Security Management",
+      "qualityScore": 0.0
     },
     {
       "slug": "information-security",
@@ -38273,6 +40513,11 @@
       "slug": "malware",
       "title": "Malware",
       "qualityScore": 0.55
+    },
+    {
+      "slug": "media-security",
+      "title": "Media Security",
+      "qualityScore": 0.0
     },
     {
       "slug": "memory-encryption",
@@ -38925,6 +41170,16 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "security-property",
+      "title": "Security Property",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "security-record",
+      "title": "Security Record",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "security-scanning",
       "title": "Security Scanning",
       "qualityScore": 0.35
@@ -38948,6 +41203,11 @@
       "slug": "selective-disclosure",
       "title": "Selective Disclosure",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "self-sovereign-identifier",
+      "title": "Self-Sovereign Identifier",
+      "qualityScore": 0.0
     },
     {
       "slug": "separation-of-duties",
@@ -39018,6 +41278,11 @@
       "slug": "ssl",
       "title": "Ssl",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "state-sponsored-activity",
+      "title": "State-Sponsored Activity",
+      "qualityScore": 0.0
     },
     {
       "slug": "steganography",
@@ -39173,6 +41438,16 @@
       "slug": "trust-service-provider",
       "title": "Trust Service Provider",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "trust-service",
+      "title": "Trust Service",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "trusted-computing",
+      "title": "Trusted Computing",
+      "qualityScore": 0.0
     },
     {
       "slug": "trusted-execution-environment",
@@ -39652,6 +41927,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "commercial-enterprise",
+      "title": "Commercial Enterprise",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "consumer-ai-adoption",
       "title": "Consumer AI Adoption",
       "qualityScore": 0.35
@@ -39677,14 +41957,44 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "cryptocurrency-economics",
+      "title": "Cryptocurrency Economics",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "customer-world-model",
       "title": "Customer World Model",
       "qualityScore": 0.35
     },
     {
+      "slug": "development-economics",
+      "title": "Development Economics",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-asset-economics",
+      "title": "Digital Asset Economics",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "economic-inequality",
+      "title": "Economic Inequality",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "economic-multiplier-effect",
       "title": "Economic Multiplier Effect",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "economic-philosophy",
+      "title": "Economic Philosophy",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "energy-economics",
+      "title": "Energy Economics",
+      "qualityScore": 0.0
     },
     {
       "slug": "enterprise-ai-cost-management",
@@ -39697,9 +42007,34 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "general-purpose-technology",
+      "title": "General Purpose Technology",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "industrial-competition",
+      "title": "Industrial Competition",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "industry-sector",
+      "title": "Industry Sector",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "inference-economics",
       "title": "Inference Economics",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "innovation-economics",
+      "title": "Innovation Economics",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "innovation-systems",
+      "title": "Innovation Systems",
+      "qualityScore": 0.0
     },
     {
       "slug": "llm-token-expenditure-index",
@@ -39757,9 +42092,29 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "retail-technology",
+      "title": "Retail Technology",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "revenue-management",
+      "title": "Revenue Management",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "saas-pricing-models",
       "title": "SaaS Pricing Models",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "social-science",
+      "title": "Social Science",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "social-stratification",
+      "title": "Social Stratification",
+      "qualityScore": 0.0
     },
     {
       "slug": "software-moats",
@@ -39767,9 +42122,29 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "software-vendor",
+      "title": "Software Vendor",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "technology-company",
+      "title": "Technology Company",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "technology-diffusion",
       "title": "Technology Diffusion",
       "qualityScore": 0.35
+    },
+    {
+      "slug": "technology-industry",
+      "title": "Technology Industry",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "technology-management",
+      "title": "Technology Management",
+      "qualityScore": 0.0
     },
     {
       "slug": "token-efficiency",
@@ -39822,6 +42197,11 @@
       "slug": "advertising",
       "title": "Advertising",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "anti-financial-crime-regime",
+      "title": "Anti-Financial Crime Regime",
+      "qualityScore": 0.0
     },
     {
       "slug": "anti-money-laundering",
@@ -39924,6 +42304,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "bitcoin-exposure-product",
+      "title": "Bitcoin Exposure Product",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "black-rock-buidl",
       "title": "BlackRock BUIDL",
       "qualityScore": 0.6
@@ -39969,6 +42354,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "capital-markets-regulation",
+      "title": "Capital Markets Regulation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "capital-markets",
       "title": "Capital Markets",
       "qualityScore": 0.62
@@ -40002,6 +42392,11 @@
       "slug": "central-bank-infrastructure",
       "title": "Central Bank Infrastructure",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "central-bank-money",
+      "title": "Central Bank Money",
+      "qualityScore": 0.0
     },
     {
       "slug": "central-bank",
@@ -40039,6 +42434,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "climate-aligned-finance",
+      "title": "Climate-Aligned Finance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "collateral-management",
       "title": "Collateral Management",
       "qualityScore": 0.8
@@ -40059,6 +42459,16 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "commodity",
+      "title": "Commodity",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "concentration-risk",
+      "title": "Concentration Risk",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "consumer-price-index",
       "title": "Consumer Price Index",
       "qualityScore": 0.62
@@ -40067,6 +42477,11 @@
       "slug": "copper-co",
       "title": "Copper.co",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "corporate-finance",
+      "title": "Corporate Finance",
+      "qualityScore": 0.0
     },
     {
       "slug": "correspondent-banking",
@@ -40119,9 +42534,19 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "customer-onboarding-discipline",
+      "title": "Customer Onboarding Discipline",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "dtcc",
       "title": "DTCC",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "defi-operations",
+      "title": "DeFi Operations",
+      "qualityScore": 0.0
     },
     {
       "slug": "delivery-versus-payment",
@@ -40142,6 +42567,11 @@
       "slug": "digital-asset-trading",
       "title": "Digital Asset Trading",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "digital-cash",
+      "title": "Digital Cash",
+      "qualityScore": 0.0
     },
     {
       "slug": "digital-currency",
@@ -40207,6 +42637,11 @@
       "slug": "economic-growth",
       "title": "Economic Growth",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "electronic-money-regulation",
+      "title": "Electronic Money Regulation",
+      "qualityScore": 0.0
     },
     {
       "slug": "emissions-trading-scheme",
@@ -40529,6 +42964,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "legal-tender",
+      "title": "Legal Tender",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "lender-of-last-resort",
       "title": "Lender Of Last Resort",
       "qualityScore": 0.62
@@ -40714,6 +43154,11 @@
       "qualityScore": 0.8
     },
     {
+      "slug": "payment-instrument",
+      "title": "Payment Instrument",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "payment-network",
       "title": "Payment Network",
       "qualityScore": 0.74
@@ -40894,6 +43339,11 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "sovereign-money",
+      "title": "Sovereign Money",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "store-of-value",
       "title": "Store of Value",
       "qualityScore": 0.85
@@ -41006,6 +43456,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "accessibility-tools",
+      "title": "Accessibility Tools",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "agile-software-development",
       "title": "Agile Software Development",
       "qualityScore": 0.74
@@ -41034,6 +43489,11 @@
       "slug": "avatar-embodiment",
       "title": "Avatar Embodiment",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "awareness-mechanisms",
+      "title": "Awareness Mechanisms",
+      "qualityScore": 0.0
     },
     {
       "slug": "bandwidth-adaptation",
@@ -41066,6 +43526,11 @@
       "qualityScore": 0.74
     },
     {
+      "slug": "collaboration-software",
+      "title": "Collaboration Software",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "collaboration-tools",
       "title": "Collaboration Tools",
       "qualityScore": 0.72
@@ -41079,6 +43544,16 @@
       "slug": "collaborative-design",
       "title": "Collaborative Design",
       "qualityScore": 0.72
+    },
+    {
+      "slug": "collaborative-development",
+      "title": "Collaborative Development",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "collaborative-learning-infrastructure",
+      "title": "Collaborative Learning Infrastructure",
+      "qualityScore": 0.0
     },
     {
       "slug": "collaborative-whiteboard",
@@ -41101,6 +43576,11 @@
       "qualityScore": 0.35
     },
     {
+      "slug": "commutative-data-structure",
+      "title": "Commutative Data Structure",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "computer-supported-cooperative-work",
       "title": "Computer-Supported Cooperative Work",
       "qualityScore": 0.62
@@ -41119,6 +43599,11 @@
       "slug": "content-creation-pipeline",
       "title": "Content Creation Pipeline",
       "qualityScore": 0.74
+    },
+    {
+      "slug": "coordination-technology",
+      "title": "Coordination Technology",
+      "qualityScore": 0.0
     },
     {
       "slug": "corporate-training",
@@ -41151,9 +43636,29 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "digital-workplace-technology",
+      "title": "Digital Workplace Technology",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "digital-workspace",
+      "title": "Digital Workspace",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "directed-acyclic-graph",
       "title": "Directed Acyclic Graph",
       "qualityScore": 0.62
+    },
+    {
+      "slug": "distributed-collaboration-enablers",
+      "title": "Distributed Collaboration Enablers",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "distributed-collaboration-technology",
+      "title": "Distributed Collaboration Technology",
+      "qualityScore": 0.0
     },
     {
       "slug": "distributed-collaboration",
@@ -41161,9 +43666,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "distributed-data-synchronisation",
+      "title": "Distributed Data Synchronisation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "distributed-decision-making",
       "title": "Distributed Decision Making",
       "qualityScore": 0.52
+    },
+    {
+      "slug": "distributed-software-engineering",
+      "title": "Distributed Software Engineering",
+      "qualityScore": 0.0
     },
     {
       "slug": "distributed-team-collaboration",
@@ -41181,14 +43696,29 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "employee-experience-system",
+      "title": "Employee Experience System",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "end-to-end-encrypted-collaboration",
       "title": "End-to-End Encrypted Collaboration",
       "qualityScore": 0.7
     },
     {
+      "slug": "enterprise-software-infrastructure",
+      "title": "Enterprise Software Infrastructure",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "enterprise-workflow",
       "title": "Enterprise Workflow",
       "qualityScore": 0.6
+    },
+    {
+      "slug": "eventually-consistent-data-structure",
+      "title": "Eventually Consistent Data Structure",
+      "qualityScore": 0.0
     },
     {
       "slug": "eye-contact-correction",
@@ -41219,6 +43749,11 @@
       "slug": "group-chat-channel",
       "title": "Group Chat Channel",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "group-facilitation-tools",
+      "title": "Group Facilitation Tools",
+      "qualityScore": 0.0
     },
     {
       "slug": "hand-tracking-telepresence",
@@ -41254,6 +43789,11 @@
       "slug": "instant-messaging",
       "title": "Instant Messaging",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "intranet-evolution",
+      "title": "Intranet Evolution",
+      "qualityScore": 0.0
     },
     {
       "slug": "issue-tracking",
@@ -41321,14 +43861,29 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "meeting-documentation",
+      "title": "Meeting Documentation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "meeting-recording",
       "title": "Meeting Recording",
       "qualityScore": 0.52
     },
     {
+      "slug": "meeting-support-tools",
+      "title": "Meeting Support Tools",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "mentions-and-notifications",
       "title": "Mentions and Notifications",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "mergeable-data-type",
+      "title": "Mergeable Data Type",
+      "qualityScore": 0.0
     },
     {
       "slug": "message-reactions",
@@ -41349,6 +43904,11 @@
       "slug": "mixed-reality-meeting",
       "title": "Mixed Reality Meeting",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "monotone-data-structure",
+      "title": "Monotone Data Structure",
+      "qualityScore": 0.0
     },
     {
       "slug": "noise-suppression",
@@ -41381,6 +43941,11 @@
       "qualityScore": 0.75
     },
     {
+      "slug": "organisational-governance",
+      "title": "Organisational Governance",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "organisational-learning",
       "title": "Organisational Learning",
       "qualityScore": 0.62
@@ -41388,6 +43953,16 @@
     {
       "slug": "organisational-theory",
       "title": "Organisational Theory",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "pair-programming",
+      "title": "Pair Programming",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "peer-to-peer-network-protocol",
+      "title": "Peer-to-Peer Network Protocol",
       "qualityScore": 0.0
     },
     {
@@ -41416,6 +43991,11 @@
       "qualityScore": 0.62
     },
     {
+      "slug": "quality-of-experience",
+      "title": "Quality of Experience",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "read-receipts",
       "title": "Read Receipts",
       "qualityScore": 0.7
@@ -41436,6 +44016,11 @@
       "qualityScore": 0.52
     },
     {
+      "slug": "real-time-transport-optimisation",
+      "title": "Real-time Transport Optimisation",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "remote-collaboration",
       "title": "Remote Collaboration",
       "qualityScore": 0.72
@@ -41446,14 +44031,29 @@
       "qualityScore": 0.0
     },
     {
+      "slug": "remote-desktop-technology",
+      "title": "Remote Desktop Technology",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "remote-pair-programming",
       "title": "Remote Pair Programming",
       "qualityScore": 0.52
     },
     {
+      "slug": "remote-work-technology",
+      "title": "Remote Work Technology",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "remote-work",
       "title": "Remote Work",
       "qualityScore": 0.75
+    },
+    {
+      "slug": "replicated-data-structure",
+      "title": "Replicated Data Structure",
+      "qualityScore": 0.0
     },
     {
       "slug": "research-layer",
@@ -41561,6 +44161,16 @@
       "qualityScore": 0.75
     },
     {
+      "slug": "synchronous-collaboration-infrastructure",
+      "title": "Synchronous Collaboration Infrastructure",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "synchronous-collaboration-tools",
+      "title": "Synchronous Collaboration Tools",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "synchronous-collaboration",
       "title": "Synchronous Collaboration",
       "qualityScore": 0.55
@@ -41581,6 +44191,11 @@
       "qualityScore": 0.5
     },
     {
+      "slug": "telepresence-technology",
+      "title": "Telepresence Technology",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "threaded-messaging",
       "title": "Threaded Messaging",
       "qualityScore": 0.0
@@ -41594,6 +44209,11 @@
       "slug": "unified-communications",
       "title": "Unified Communications",
       "qualityScore": 0.8
+    },
+    {
+      "slug": "user-state-management",
+      "title": "User State Management",
+      "qualityScore": 0.0
     },
     {
       "slug": "vector-clock",
@@ -41616,9 +44236,19 @@
       "qualityScore": 0.72
     },
     {
+      "slug": "video-based-communication",
+      "title": "Video-based Communication",
+      "qualityScore": 0.0
+    },
+    {
       "slug": "virtual-background",
       "title": "Virtual Background",
       "qualityScore": 0.7
+    },
+    {
+      "slug": "virtual-meeting-structure",
+      "title": "Virtual Meeting Structure",
+      "qualityScore": 0.0
     },
     {
       "slug": "virtual-meeting",
@@ -41634,6 +44264,16 @@
       "slug": "virtual-reality-telepresence",
       "title": "Virtual Reality Telepresence",
       "qualityScore": 0.5
+    },
+    {
+      "slug": "visual-collaboration-tools",
+      "title": "Visual Collaboration Tools",
+      "qualityScore": 0.0
+    },
+    {
+      "slug": "visual-communication",
+      "title": "Visual Communication",
+      "qualityScore": 0.0
     },
     {
       "slug": "voice-memo",

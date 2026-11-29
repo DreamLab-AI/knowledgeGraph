@@ -389,6 +389,11 @@
       "slug": "cat-ai-infrastructure"
     },
     {
+      "id": "urn:ngm:class:digital-trust",
+      "label": "Digital Trust",
+      "slug": "digital-trust"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
@@ -429,9 +434,19 @@
       "slug": "sc-governance-and-safety"
     },
     {
+      "id": "urn:ngm:class:trust",
+      "label": "Trust",
+      "slug": "trust"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
+    },
+    {
+      "id": "urn:ngm:class:social-contract",
+      "label": "Social Contract",
+      "slug": "social-contract"
     },
     {
       "id": "urn:ngm:class:spatial-computing",
@@ -505,12 +520,12 @@
         "label": "Trusted Time Source"
       },
       {
-        "id": "urn:ngm:class:data-centre",
-        "label": "Data Center"
+        "id": "urn:ngm:class:certificate-authority",
+        "label": "Certificate Authority"
       },
       {
-        "id": "urn:ngm:class:hardware",
-        "label": "Hardware"
+        "id": "urn:ngm:class:transparency",
+        "label": "Transparency"
       }
     ],
     "enables": [
@@ -793,6 +808,10 @@
       {
         "id": "urn:ngm:class:zero-trust-architecture",
         "label": "Zero Trust Architecture"
+      },
+      {
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       }
     ],
     "relatedTo": [
@@ -1256,6 +1275,10 @@
     {
       "slug": "trust-infrastructure",
       "label": "Trust Infrastructure"
+    },
+    {
+      "slug": "trust-service",
+      "label": "Trust Service"
     },
     {
       "slug": "universal-manifest",

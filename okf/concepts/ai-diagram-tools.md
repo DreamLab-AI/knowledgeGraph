@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:generative-ai-application
   - urn:ngm:class:llm-powered-tool
-  - urn:ngm:class:diagram-as-code
+  - urn:ngm:class:diagrams-as-code
   - urn:ngm:class:knowledge-visualisation
   - urn:ngm:class:ai-productivity-tool
 hasPart:

@@ -14,7 +14,7 @@ hasPart:
   - urn:ngm:class:encoding-specification
   - urn:ngm:class:schema-definition
   - urn:ngm:class:validation-constraints
-  - urn:ngm:class:data-elements
+  - urn:ngm:class:data-element
   - urn:ngm:class:semantics-rules
   - urn:ngm:class:dublin-core
   - urn:ngm:class:schema-org

@@ -326,6 +326,11 @@
       "slug": "ai-model-architecture"
     },
     {
+      "id": "urn:ngm:class:ai-technique",
+      "label": "AI Technique",
+      "slug": "ai-technique"
+    },
+    {
       "id": "urn:ngm:class:interdisciplinary-science",
       "label": "Interdisciplinary Science",
       "slug": "interdisciplinary-science"
@@ -339,11 +344,6 @@
       "id": "urn:ngm:class:agent-entity",
       "label": "Agent Entity",
       "slug": "agent-entity"
-    },
-    {
-      "id": "urn:ngm:class:ai-technique",
-      "label": "AI Technique",
-      "slug": "ai-technique"
     },
     {
       "id": "urn:ngm:class:complexity-science",
@@ -1343,6 +1343,10 @@
     {
       "slug": "gpt-engineer",
       "label": "GPT Engineer"
+    },
+    {
+      "slug": "hybrid-ai",
+      "label": "Hybrid AI"
     },
     {
       "slug": "knowledge-graphing",

@@ -34,10 +34,6 @@
       {
         "id": "urn:ngm:class:whitepaper",
         "label": "Whitepaper"
-      },
-      {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
       }
     ],
     "requires": [
@@ -191,6 +187,10 @@
       {
         "id": "urn:ngm:class:initial-dex-offering",
         "label": "Initial DEX Offering"
+      },
+      {
+        "id": "urn:ngm:class:tokenomics",
+        "label": "Tokenomics"
       }
     ]
   },
@@ -445,10 +445,6 @@
         "label": "Airdrop"
       },
       {
-        "id": "urn:ngm:class:tokenomics",
-        "label": "Tokenomics"
-      },
-      {
         "id": "urn:ngm:class:asset-tokenisation",
         "label": "Asset Tokenisation"
       },
@@ -471,6 +467,10 @@
       {
         "id": "urn:ngm:class:blockchain-interoperability",
         "label": "Blockchain Interoperability"
+      },
+      {
+        "id": "urn:ngm:class:cryptocurrency",
+        "label": "Cryptocurrency"
       }
     ]
   },

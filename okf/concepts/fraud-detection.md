@@ -13,7 +13,7 @@ is-a:
 requires:
   - urn:ngm:class:feature-engineering
   - urn:ngm:class:data-labelling
-  - urn:ngm:class:real-time-data-pipelines
+  - urn:ngm:class:real-time-data-pipeline
 enables:
   - urn:ngm:class:anti-money-laundering
   - urn:ngm:class:risk-management

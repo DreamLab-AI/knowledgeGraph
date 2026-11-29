@@ -42,7 +42,7 @@ dependsOn:
   - urn:ngm:class:network-theory
   - urn:ngm:class:dynamical-systems
   - urn:ngm:class:information-theory
-  - urn:ngm:class:non-linear-dynamics
+  - urn:ngm:class:nonlinear-dynamics
   - urn:ngm:class:stochastic-process
 implements:
   - urn:ngm:class:mean-field-approximation
@@ -65,7 +65,7 @@ uses:
   - urn:ngm:class:network-analysis
   - urn:ngm:class:scaling-laws
   - urn:ngm:class:phase-diagrams
-  - urn:ngm:class:order-parameters
+  - urn:ngm:class:order-parameter
   - urn:ngm:class:power-law-distributions
 supports:
   - urn:ngm:class:agent-based-modelling

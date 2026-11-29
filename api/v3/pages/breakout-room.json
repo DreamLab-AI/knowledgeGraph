@@ -355,6 +355,16 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:collaboration-platform",
+      "label": "Collaboration Platform",
+      "slug": "collaboration-platform"
+    },
+    {
+      "id": "urn:ngm:class:collaboration-tools",
+      "label": "Collaboration Tools",
+      "slug": "collaboration-tools"
+    },
+    {
       "id": "urn:ngm:class:distributed-collaboration",
       "label": "Distributed Collaboration",
       "slug": "distributed-collaboration"
@@ -365,14 +375,44 @@
       "slug": "real-time-communication"
     },
     {
+      "id": "urn:ngm:class:remote-work",
+      "label": "Remote Work",
+      "slug": "remote-work"
+    },
+    {
+      "id": "urn:ngm:class:virtual-meeting",
+      "label": "Virtual Meeting",
+      "slug": "virtual-meeting"
+    },
+    {
       "id": "urn:ngm:class:communication-protocol",
       "label": "Communication Protocol",
       "slug": "communication-protocol"
     },
     {
+      "id": "urn:ngm:class:distributed-system",
+      "label": "Distributed System",
+      "slug": "distributed-system"
+    },
+    {
+      "id": "urn:ngm:class:distributed-work",
+      "label": "Distributed Work",
+      "slug": "distributed-work"
+    },
+    {
       "id": "urn:ngm:class:infra-network-and-comms",
       "label": "Network and Communication",
       "slug": "infra-network-and-comms"
+    },
+    {
+      "id": "urn:ngm:class:software-development",
+      "label": "Software Development",
+      "slug": "software-development"
+    },
+    {
+      "id": "urn:ngm:class:telecollaboration",
+      "label": "Telecollaboration",
+      "slug": "telecollaboration"
     },
     {
       "id": "urn:ngm:class:cat-ai-infrastructure",
@@ -395,9 +435,19 @@
       "slug": "information-architecture"
     },
     {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
+    },
+    {
       "id": "urn:ngm:class:infrastructure",
       "label": "Infrastructure",
       "slug": "infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
     },
     {
       "id": "urn:ngm:class:ai-infrastructure",
@@ -413,6 +463,16 @@
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
+    },
+    {
+      "id": "urn:ngm:class:computer-science",
+      "label": "Computer Science",
+      "slug": "computer-science"
+    },
+    {
+      "id": "urn:ngm:class:infra-software-engineering",
+      "label": "Software Engineering (Infrastructure)",
+      "slug": "infra-software-engineering"
     },
     {
       "id": "urn:ngm:class:knowledge-organization-system",
@@ -433,26 +493,6 @@
       "id": "urn:ngm:class:digital-infrastructure",
       "label": "Digital Infrastructure",
       "slug": "digital-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:infra-computing-and-cloud",
-      "label": "Computing and Cloud",
-      "slug": "infra-computing-and-cloud"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
-      "id": "urn:ngm:class:computer-science",
-      "label": "Computer Science",
-      "slug": "computer-science"
-    },
-    {
-      "id": "urn:ngm:class:infra-software-engineering",
-      "label": "Software Engineering (Infrastructure)",
-      "slug": "infra-software-engineering"
     }
   ],
   "inheritedRelations": {
@@ -492,36 +532,36 @@
     ],
     "requires": [
       {
-        "id": "urn:ngm:class:communication-protocol",
-        "label": "Communication Protocol"
+        "id": "urn:ngm:class:cloud-storage",
+        "label": "Cloud Storage"
       },
       {
         "id": "urn:ngm:class:identity-and-access-management",
         "label": "Identity and Access Management"
       },
       {
+        "id": "urn:ngm:class:web-rtc",
+        "label": "WebRTC"
+      },
+      {
+        "id": "urn:ngm:class:authentication",
+        "label": "Authentication"
+      },
+      {
+        "id": "urn:ngm:class:network-architecture",
+        "label": "Network Architecture"
+      },
+      {
+        "id": "urn:ngm:class:real-time-communication",
+        "label": "Real-Time Communication"
+      },
+      {
+        "id": "urn:ngm:class:communication-protocol",
+        "label": "Communication Protocol"
+      },
+      {
         "id": "urn:ngm:class:network-infrastructure",
         "label": "Network Infrastructure"
-      },
-      {
-        "id": "urn:ngm:class:audio-codec",
-        "label": "Audio Codec"
-      },
-      {
-        "id": "urn:ngm:class:latency",
-        "label": "Latency"
-      },
-      {
-        "id": "urn:ngm:class:nat-traversal",
-        "label": "NAT Traversal"
-      },
-      {
-        "id": "urn:ngm:class:network-latency",
-        "label": "Network Latency"
-      },
-      {
-        "id": "urn:ngm:class:network-protocol",
-        "label": "Network Protocol"
       }
     ],
     "enables": [
@@ -534,28 +574,28 @@
         "label": "Virtual Collaboration"
       },
       {
-        "id": "urn:ngm:class:open-source-development",
-        "label": "Open Source Development"
+        "id": "urn:ngm:class:augmented-reality-collaboration",
+        "label": "Augmented Reality Collaboration"
+      },
+      {
+        "id": "urn:ngm:class:digital-twin-collaboration",
+        "label": "Digital Twin Collaboration"
       },
       {
         "id": "urn:ngm:class:remote-work",
         "label": "Remote Work"
       },
       {
-        "id": "urn:ngm:class:telecollaboration",
-        "label": "Telecollaboration"
+        "id": "urn:ngm:class:tc-0080-team-coordination",
+        "label": "Distributed Team Coordination"
       },
       {
-        "id": "urn:ngm:class:virtual-team",
-        "label": "Virtual Team"
+        "id": "urn:ngm:class:distributed-teams",
+        "label": "Distributed Teams"
       },
       {
-        "id": "urn:ngm:class:collaborative-editing",
-        "label": "Collaborative Editing"
-      },
-      {
-        "id": "urn:ngm:class:immersive-communication",
-        "label": "Immersive Communication"
+        "id": "urn:ngm:class:knowledge-sharing",
+        "label": "Knowledge Sharing"
       }
     ],
     "dependsOn": [
@@ -566,6 +606,10 @@
       {
         "id": "urn:ngm:class:presence",
         "label": "Presence"
+      },
+      {
+        "id": "urn:ngm:class:access-control",
+        "label": "Access Control"
       },
       {
         "id": "urn:ngm:class:consensus-algorithm",
@@ -586,10 +630,6 @@
       {
         "id": "urn:ngm:class:wireless-connectivity",
         "label": "Wireless Connectivity"
-      },
-      {
-        "id": "urn:ngm:class:computer-vision",
-        "label": "Computer Vision"
       }
     ],
     "implements": [
@@ -618,18 +658,30 @@
         "label": "OSI Model"
       },
       {
-        "id": "urn:ngm:class:containerisation",
-        "label": "Containerisation"
+        "id": "urn:ngm:class:byzantine-fault-tolerance",
+        "label": "Byzantine Fault Tolerance"
       },
       {
-        "id": "urn:ngm:class:infrastructure-as-code",
-        "label": "Infrastructure as Code"
+        "id": "urn:ngm:class:cap-theorem",
+        "label": "CAP Theorem"
       }
     ],
     "contrastsWith": [
       {
         "id": "urn:ngm:class:asynchronous-communication",
         "label": "Asynchronous Communication"
+      },
+      {
+        "id": "urn:ngm:class:email-system",
+        "label": "Email System"
+      },
+      {
+        "id": "urn:ngm:class:point-to-point-communication",
+        "label": "Point-to-Point Communication"
+      },
+      {
+        "id": "urn:ngm:class:email",
+        "label": "Email"
       },
       {
         "id": "urn:ngm:class:centralised-workflow",
@@ -646,52 +698,40 @@
       {
         "id": "urn:ngm:class:store-and-forward",
         "label": "Store and Forward"
-      },
-      {
-        "id": "urn:ngm:class:proprietary-interface",
-        "label": "Proprietary Interface"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-robot",
-        "label": "Autonomous Robot"
-      },
-      {
-        "id": "urn:ngm:class:data-architecture",
-        "label": "Data Architecture"
       }
     ],
     "bridgesTo": [
       {
-        "id": "urn:ngm:class:ai-assisted-collaboration",
-        "label": "AI-Assisted Collaboration"
+        "id": "urn:ngm:class:ai-assistant",
+        "label": "AI Assistant"
       },
       {
-        "id": "urn:ngm:class:decentralised-autonomous-organisation",
-        "label": "Decentralised Autonomous Organisation"
+        "id": "urn:ngm:class:digital-twin",
+        "label": "Digital Twin"
       },
       {
-        "id": "urn:ngm:class:distributed-system",
-        "label": "Distributed System"
+        "id": "urn:ngm:class:metaverse-and-telecollaboration",
+        "label": "Metaverse and Telecollaboration"
+      },
+      {
+        "id": "urn:ngm:class:artificial-intelligence",
+        "label": "Artificial Intelligence"
+      },
+      {
+        "id": "urn:ngm:class:crdt",
+        "label": "CRDT"
       },
       {
         "id": "urn:ngm:class:spatial-computing",
         "label": "Spatial Computing"
       },
       {
-        "id": "urn:ngm:class:ai-voice-synthesis",
-        "label": "AI Voice Synthesis"
+        "id": "urn:ngm:class:version-control",
+        "label": "Version Control"
       },
       {
-        "id": "urn:ngm:class:avatar-streaming",
-        "label": "Avatar Streaming"
-      },
-      {
-        "id": "urn:ngm:class:extended-reality",
-        "label": "Extended Reality"
-      },
-      {
-        "id": "urn:ngm:class:spatial-audio",
-        "label": "Spatial Audio"
+        "id": "urn:ngm:class:ai-assisted-collaboration",
+        "label": "AI-Assisted Collaboration"
       }
     ],
     "uses": [
@@ -712,20 +752,20 @@
         "label": "Message Passing"
       },
       {
-        "id": "urn:ngm:class:crdt",
-        "label": "Conflict-Free Replicated Data Type"
+        "id": "urn:ngm:class:api-gateway",
+        "label": "API Gateway"
       },
       {
         "id": "urn:ngm:class:end-to-end-encryption",
         "label": "End-to-End Encryption"
       },
       {
-        "id": "urn:ngm:class:operational-transformation",
-        "label": "Operational Transformation"
+        "id": "urn:ngm:class:microservices",
+        "label": "Microservices"
       },
       {
-        "id": "urn:ngm:class:real-time-messaging",
-        "label": "Real-Time Messaging"
+        "id": "urn:ngm:class:crdt",
+        "label": "CRDT"
       }
     ],
     "supports": [
@@ -738,28 +778,28 @@
         "label": "Telepresence"
       },
       {
+        "id": "urn:ngm:class:compliance-and-governance",
+        "label": "Compliance and Governance"
+      },
+      {
+        "id": "urn:ngm:class:enterprise-security",
+        "label": "Enterprise Security"
+      },
+      {
         "id": "urn:ngm:class:knowledge-management",
         "label": "Knowledge Management"
       },
       {
+        "id": "urn:ngm:class:agile-software-development",
+        "label": "Agile Development"
+      },
+      {
+        "id": "urn:ngm:class:open-source-development",
+        "label": "Open Source Development"
+      },
+      {
         "id": "urn:ngm:class:project-management",
         "label": "Project Management"
-      },
-      {
-        "id": "urn:ngm:class:cloud-computing",
-        "label": "Cloud Computing"
-      },
-      {
-        "id": "urn:ngm:class:edge-computing",
-        "label": "Edge Computing"
-      },
-      {
-        "id": "urn:ngm:class:internet-of-things",
-        "label": "Internet of Things"
-      },
-      {
-        "id": "urn:ngm:class:assistive-robotics",
-        "label": "Assistive Robotics"
       }
     ],
     "standardizedBy": [
@@ -806,6 +846,10 @@
         "label": "Real-Time Communication"
       },
       {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
         "id": "urn:ngm:class:robotics",
         "label": "Robotics"
       }
@@ -836,12 +880,12 @@
         "label": "WebRTC"
       },
       {
-        "id": "urn:ngm:class:computer-supported-cooperative-work",
-        "label": "Computer-Supported Cooperative Work"
+        "id": "urn:ngm:class:enterprise-resource-planning",
+        "label": "Enterprise Resource Planning"
       },
       {
-        "id": "urn:ngm:class:groupware",
-        "label": "Groupware"
+        "id": "urn:ngm:class:social-network",
+        "label": "Social Network"
       }
     ]
   },
@@ -1117,12 +1161,20 @@
       "label": "AI Group Formation"
     },
     {
+      "slug": "collaborative-learning-infrastructure",
+      "label": "Collaborative Learning Infrastructure"
+    },
+    {
       "slug": "collaborative-whiteboard",
       "label": "Collaborative Whiteboard"
     },
     {
       "slug": "corporate-training",
       "label": "Corporate Training"
+    },
+    {
+      "slug": "group-facilitation-tools",
+      "label": "Group Facilitation Tools"
     },
     {
       "slug": "meeting-recording",
@@ -1133,8 +1185,16 @@
       "label": "Presence Indicator"
     },
     {
+      "slug": "remote-work-technology",
+      "label": "Remote Work Technology"
+    },
+    {
       "slug": "screen-sharing",
       "label": "Screen Sharing"
+    },
+    {
+      "slug": "virtual-meeting-structure",
+      "label": "Virtual Meeting Structure"
     }
   ],
   "reviewBinding": {

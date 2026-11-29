@@ -19,12 +19,11 @@ requires:
   - urn:ngm:class:shader
   - urn:ngm:class:gpu-shader
   - urn:ngm:class:texture-coordinates
-  - urn:ngm:class:mathematical-functions
+  - urn:ngm:class:mathematical-function
 enables:
   - urn:ngm:class:dynamic-surface-detail
   - urn:ngm:class:memory-efficient-texturing
   - urn:ngm:class:resolution-independent-graphics
-  - urn:ngm:class:procedural-materials
 dependsOn:
   - urn:ngm:class:gpu
   - urn:ngm:class:shader-language

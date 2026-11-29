@@ -100,7 +100,7 @@
         "label": "Probabilistic Reasoning"
       },
       {
-        "id": "urn:ngm:class:error-correcting-code",
+        "id": "urn:ngm:class:error-correction",
         "label": "Error Correcting Code"
       }
     ]

@@ -632,6 +632,10 @@
       "label": "Bayesian Optimisation"
     },
     {
+      "slug": "black-box-optimisation",
+      "label": "Black-Box Optimisation"
+    },
+    {
       "slug": "hyper-personalisation",
       "label": "Hyper personalisation"
     },

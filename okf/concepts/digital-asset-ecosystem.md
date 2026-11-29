@@ -19,7 +19,7 @@ requires:
   - urn:ngm:class:smart-contract
   - urn:ngm:class:cryptographic-key-management
   - urn:ngm:class:wallet-infrastructure
-  - urn:ngm:class:exchange-platforms
+  - urn:ngm:class:exchange-platform
 enables:
   - urn:ngm:class:asset-tokenisation
   - urn:ngm:class:de-fi-services

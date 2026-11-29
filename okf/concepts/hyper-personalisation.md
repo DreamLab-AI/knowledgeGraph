@@ -11,7 +11,7 @@ is-a:
   - urn:ngm:class:ai-application
   - urn:ngm:class:ai-agent
   - urn:ngm:class:machine-learning
-  - urn:ngm:class:recommender-systems
+  - urn:ngm:class:recommendation-system
   - urn:ngm:class:predictive-personalization
   - urn:ngm:class:behavioural-ai
   - urn:ngm:class:customer-experience-management
@@ -53,7 +53,7 @@ implements:
   - urn:ngm:class:reinforcement-learning-from-human-feedback
   - urn:ngm:class:neural-collaborative-filtering
   - urn:ngm:class:transformer-sequential-recommendation
-  - urn:ngm:class:contextual-bandits
+  - urn:ngm:class:contextual-bandit
 contrastsWith:
   - urn:ngm:class:segment-based-marketing
   - urn:ngm:class:rules-based-personalisation

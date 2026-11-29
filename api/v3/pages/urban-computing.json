@@ -26,12 +26,7 @@
   "qualityScore": 0.62,
   "maturity": "established",
   "relationships": {
-    "hasPart": [
-      {
-        "id": "urn:ngm:class:ubiquitous-computing",
-        "label": "Ubiquitous Computing"
-      }
-    ],
+    "hasPart": [],
     "requires": [],
     "enables": [
       {
@@ -105,6 +100,10 @@
       {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
+      },
+      {
+        "id": "urn:ngm:class:ubiquitous-computing",
+        "label": "Ubiquitous Computing"
       }
     ]
   },

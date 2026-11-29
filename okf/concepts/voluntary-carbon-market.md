@@ -28,7 +28,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:decentralised-finance
   - urn:ngm:class:blockchain-carbon-tokens
-  - urn:ngm:class:digital-mrvs
+  - urn:ngm:class:digital-mrv
 uses:
   - urn:ngm:class:carbon-offsetting
   - urn:ngm:class:esg-reporting

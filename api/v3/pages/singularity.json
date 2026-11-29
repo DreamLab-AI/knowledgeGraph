@@ -271,6 +271,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:academic-research",
+      "label": "Academic Research",
+      "slug": "academic-research"
+    },
+    {
       "id": "urn:ngm:class:artificial-intelligence",
       "label": "Artificial Intelligence",
       "slug": "artificial-intelligence"
@@ -284,6 +289,11 @@
       "id": "urn:ngm:class:cognitive-science",
       "label": "Cognitive Science",
       "slug": "cognitive-science"
+    },
+    {
+      "id": "urn:ngm:class:ethics",
+      "label": "Ethics",
+      "slug": "ethics"
     },
     {
       "id": "urn:ngm:class:foundation-model-capability",
@@ -301,6 +311,11 @@
       "slug": "general-intelligence"
     },
     {
+      "id": "urn:ngm:class:ai-governance-and-ethics",
+      "label": "AI Governance and Ethics",
+      "slug": "ai-governance-and-ethics"
+    },
+    {
       "id": "urn:ngm:class:ai-safety",
       "label": "AI Safety",
       "slug": "ai-safety"
@@ -316,6 +331,11 @@
       "slug": "foundation-model-layer"
     },
     {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
+    },
+    {
       "id": "urn:ngm:class:interdisciplinary-science",
       "label": "Interdisciplinary Science",
       "slug": "interdisciplinary-science"
@@ -329,11 +349,6 @@
       "id": "urn:ngm:class:risk-assessment",
       "label": "Risk Assessment",
       "slug": "risk-assessment"
-    },
-    {
-      "id": "urn:ngm:class:ai-governance-and-ethics",
-      "label": "AI Governance and Ethics",
-      "slug": "ai-governance-and-ethics"
     },
     {
       "id": "urn:ngm:class:ai-model-architecture",
@@ -429,6 +444,11 @@
       "id": "urn:ngm:class:robo-safety-and-standards",
       "label": "Safety and Standards",
       "slug": "robo-safety-and-standards"
+    },
+    {
+      "id": "urn:ngm:class:systems-engineering",
+      "label": "Systems Engineering",
+      "slug": "systems-engineering"
     },
     {
       "id": "urn:ngm:class:accountability",
@@ -697,12 +717,12 @@
         "label": "Machine Learning"
       },
       {
-        "id": "urn:ngm:class:blockchain",
-        "label": "Blockchain"
+        "id": "urn:ngm:class:knowledge-graph",
+        "label": "Knowledge Graph"
       },
       {
-        "id": "urn:ngm:class:digital-twin",
-        "label": "Digital Twin"
+        "id": "urn:ngm:class:open-access",
+        "label": "Open Access"
       }
     ],
     "uses": [
@@ -765,12 +785,12 @@
         "label": "Natural Language Processing"
       },
       {
-        "id": "urn:ngm:class:ai-alignment",
-        "label": "AI Alignment"
+        "id": "urn:ngm:class:governance",
+        "label": "Governance"
       },
       {
-        "id": "urn:ngm:class:ai-safety",
-        "label": "AI Safety"
+        "id": "urn:ngm:class:ai-alignment",
+        "label": "AI Alignment"
       }
     ],
     "standardizedBy": [
@@ -799,12 +819,12 @@
         "label": "California SB53"
       },
       {
-        "id": "urn:ngm:class:frontier-model-forum",
-        "label": "Frontier Model Forum"
+        "id": "urn:ngm:class:council-of-europe-ai-convention",
+        "label": "Council of Europe AI Convention"
       },
       {
-        "id": "urn:ngm:class:bletchley-declaration",
-        "label": "Bletchley Declaration"
+        "id": "urn:ngm:class:oecd-ai-principles",
+        "label": "OECD AI Principles"
       }
     ],
     "partOf": [
@@ -829,16 +849,16 @@
         "label": "AI Governance"
       },
       {
+        "id": "urn:ngm:class:ai-safety",
+        "label": "AI Safety"
+      },
+      {
+        "id": "urn:ngm:class:responsible-ai",
+        "label": "Responsible AI"
+      },
+      {
         "id": "urn:ngm:class:risk-assessment",
         "label": "Risk Assessment"
-      },
-      {
-        "id": "urn:ngm:class:machine-learning-discipline-pipeline",
-        "label": "Machine Learning Pipeline"
-      },
-      {
-        "id": "urn:ngm:class:deep-learning",
-        "label": "Deep Learning"
       }
     ],
     "relatedTo": [
@@ -1096,8 +1116,16 @@
       "label": "Artificial Intelligence"
     },
     {
+      "slug": "futures-studies",
+      "label": "Futures Studies"
+    },
+    {
       "slug": "superintelligence",
       "label": "Superintelligence"
+    },
+    {
+      "slug": "transhumanism",
+      "label": "Transhumanism"
     },
     {
       "slug": "rb-0031-singularity",

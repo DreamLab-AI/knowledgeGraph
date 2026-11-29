@@ -12,7 +12,6 @@ is-a:
 hasPart:
   - urn:ngm:class:token-sale
   - urn:ngm:class:whitepaper
-  - urn:ngm:class:tokenomics
 requires:
   - urn:ngm:class:cryptocurrency-wallet
   - urn:ngm:class:smart-contract
@@ -56,6 +55,7 @@ relatedTo:
   - urn:ngm:class:financial-regulation
   - urn:ngm:class:blockchain-economics
   - urn:ngm:class:initial-dex-offering
+  - urn:ngm:class:tokenomics
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:fill-mesh/1.0","at":"2026-11-28T19:00:00Z"}
 ---
 

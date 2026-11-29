@@ -159,10 +159,6 @@
         "label": "Error Budget"
       },
       {
-        "id": "urn:ngm:class:postmortem",
-        "label": "Postmortem"
-      },
-      {
         "id": "urn:ngm:class:service-level-objective",
         "label": "Service Level Objective"
       },
@@ -185,6 +181,10 @@
       {
         "id": "urn:ngm:class:reliability-block-diagram",
         "label": "Reliability Block Diagram"
+      },
+      {
+        "id": "urn:ngm:class:interface-management",
+        "label": "Interface Management"
       }
     ],
     "requires": [

@@ -736,6 +736,10 @@
       "label": "Automatic Differentiation"
     },
     {
+      "slug": "inverse-rendering",
+      "label": "Inverse Rendering"
+    },
+    {
       "slug": "pose-estimation",
       "label": "Pose Estimation"
     },

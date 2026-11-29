@@ -41,7 +41,7 @@ enables:
 dependsOn:
   - urn:ngm:class:distributed-systems-theory
   - urn:ngm:class:information-theory
-  - urn:ngm:class:error-correcting-codes
+  - urn:ngm:class:error-correction
   - urn:ngm:class:cryptography
   - urn:ngm:class:network-protocol
 implements:

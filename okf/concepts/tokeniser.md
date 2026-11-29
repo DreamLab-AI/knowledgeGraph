@@ -35,7 +35,7 @@ uses:
   - urn:ngm:class:token-embedding
 supports:
   - urn:ngm:class:transformer-architecture
-  - urn:ngm:class:multilingual-models
+  - urn:ngm:class:multilingual-model
   - urn:ngm:class:code-generation
 partOf:
   - urn:ngm:class:natural-language-processing

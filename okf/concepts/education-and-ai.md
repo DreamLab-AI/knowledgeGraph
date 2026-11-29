@@ -9,7 +9,7 @@ maturity: established
 quality: 0.52
 is-a:
   - urn:ngm:class:ai-application
-  - urn:ngm:class:applied-ai
+  - urn:ngm:class:applied-artificial-intelligence
   - urn:ngm:class:education-technology
   - urn:ngm:class:human-centred-ai
   - urn:ngm:class:conversational-ai-applications

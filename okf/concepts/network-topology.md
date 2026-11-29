@@ -16,7 +16,6 @@ hasPart:
   - urn:ngm:class:archival-node
   - urn:ngm:class:bootstrap-node
   - urn:ngm:class:gossip-protocol
-  - urn:ngm:class:blockchain-network
 enables:
   - urn:ngm:class:block-propagation
   - urn:ngm:class:distributed-ledger
@@ -27,6 +26,7 @@ relatedTo:
   - urn:ngm:class:distributed-system
   - urn:ngm:class:network-latency
   - urn:ngm:class:blockchain-scalability
+  - urn:ngm:class:blockchain-network
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:owl-lift/1.0","at":"2026-11-28T00:00:00Z"}
 ---
 

@@ -599,8 +599,8 @@
         "label": "Feature Selection"
       },
       {
-        "id": "urn:ngm:class:bayesian-networks",
-        "label": "Bayesian Networks"
+        "id": "urn:ngm:class:bayesian-network",
+        "label": "Bayesian Network"
       },
       {
         "id": "urn:ngm:class:graphical-model",

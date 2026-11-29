@@ -623,8 +623,8 @@
         "label": "Variational Inference"
       },
       {
-        "id": "urn:ngm:class:ai-application",
-        "label": "AI Application"
+        "id": "urn:ngm:class:bayesian-inference",
+        "label": "Bayesian Inference"
       }
     ]
   },
@@ -774,6 +774,10 @@
     {
       "slug": "proprioceptive-sensor",
       "label": "Proprioceptive Sensor"
+    },
+    {
+      "slug": "recursive-estimator",
+      "label": "Recursive Estimator"
     },
     {
       "slug": "sensor-fusion-layer",

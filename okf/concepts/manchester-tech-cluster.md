@@ -9,8 +9,6 @@ maturity: established
 quality: 0
 is-a:
   - urn:ngm:class:infra-computing-and-cloud
-hasPart:
-  - urn:ngm:class:north-england-innovation-corridor
 enables:
   - urn:ngm:class:ai-development
   - urn:ngm:class:research-methods
@@ -22,6 +20,7 @@ relatedTo:
   - urn:ngm:class:digital-economy
   - urn:ngm:class:artificial-intelligence
   - urn:ngm:class:machine-learning
+  - urn:ngm:class:north-england-innovation-corridor
 generated: {"by":"did:nostr:b41654017f6850b13857d19d8ae0e3f88f1365600cab0321e8101c9e92682f7a","via":"agent:ontology-mesh/1","process":"process:vault-migrate/1.0","at":"2026-09-22T12:41:39.024503178Z"}
 ---
 

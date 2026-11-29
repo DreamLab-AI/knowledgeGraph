@@ -64,7 +64,7 @@ contrastsWith:
 bridgesTo:
   - urn:ngm:class:statistical-physics
   - urn:ngm:class:quantum-thermodynamics
-  - urn:ngm:class:non-equilibrium-thermodynamics
+  - urn:ngm:class:nonequilibrium-thermodynamics
   - urn:ngm:class:computational-biology
   - urn:ngm:class:active-matter-physics
   - urn:ngm:class:lattice-qcd

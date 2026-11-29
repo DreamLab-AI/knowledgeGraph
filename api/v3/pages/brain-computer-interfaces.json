@@ -420,6 +420,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:medical-devices",
+      "label": "Medical Devices",
+      "slug": "medical-devices"
+    },
+    {
+      "id": "urn:ngm:class:prosthetics",
+      "label": "Prosthetics",
+      "slug": "prosthetics"
+    },
+    {
       "id": "urn:ngm:class:sc-interaction",
       "label": "Interaction Technology",
       "slug": "sc-interaction"
@@ -470,9 +480,19 @@
       "slug": "spatial-computing"
     },
     {
+      "id": "urn:ngm:class:system-architecture",
+      "label": "System Architecture",
+      "slug": "system-architecture"
+    },
+    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:design-thinking",
+      "label": "Design Thinking",
+      "slug": "design-thinking"
     },
     {
       "id": "urn:ngm:class:human-computer-interaction",
@@ -485,9 +505,29 @@
       "slug": "interaction-design"
     },
     {
+      "id": "urn:ngm:class:quality-assurance",
+      "label": "Quality Assurance",
+      "slug": "quality-assurance"
+    },
+    {
+      "id": "urn:ngm:class:requirements-engineering",
+      "label": "Requirements Engineering",
+      "slug": "requirements-engineering"
+    },
+    {
+      "id": "urn:ngm:class:software-architecture",
+      "label": "Software Architecture",
+      "slug": "software-architecture"
+    },
+    {
       "id": "urn:ngm:class:systems-engineering",
       "label": "Systems Engineering",
       "slug": "systems-engineering"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
     },
     {
       "id": "urn:ngm:class:computer-science",
@@ -495,9 +535,19 @@
       "slug": "computer-science"
     },
     {
+      "id": "urn:ngm:class:knowledge-representation",
+      "label": "Knowledge Representation",
+      "slug": "knowledge-representation"
+    },
+    {
       "id": "urn:ngm:class:software-engineering",
       "label": "Software Engineering",
       "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
     },
     {
       "id": "urn:ngm:class:infra-software-engineering",
@@ -670,6 +720,10 @@
       {
         "id": "urn:ngm:class:wcag-2-2",
         "label": "WCAG 2.2"
+      },
+      {
+        "id": "urn:ngm:class:fault-tolerance",
+        "label": "Fault Tolerance"
       }
     ],
     "contrastsWith": [
@@ -694,16 +748,16 @@
         "label": "Application Layer"
       },
       {
+        "id": "urn:ngm:class:exoskeleton",
+        "label": "Exoskeleton"
+      },
+      {
         "id": "urn:ngm:class:pervasive-computing",
         "label": "Pervasive Computing"
       },
       {
-        "id": "urn:ngm:class:human-in-the-loop",
-        "label": "Human in the Loop"
-      },
-      {
-        "id": "urn:ngm:class:autonomous-agent",
-        "label": "Autonomous Agent"
+        "id": "urn:ngm:class:model-architecture",
+        "label": "Model Architecture"
       }
     ],
     "bridgesTo": [
@@ -852,12 +906,24 @@
         "label": "Robotics"
       },
       {
+        "id": "urn:ngm:class:assistive-technology",
+        "label": "Assistive Technology"
+      },
+      {
         "id": "urn:ngm:class:human-computer-interaction",
         "label": "Human Computer Interaction"
       },
       {
         "id": "urn:ngm:class:user-experience-design",
         "label": "User Experience Design"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
+      },
+      {
+        "id": "urn:ngm:class:systems-engineering",
+        "label": "Systems Engineering"
       }
     ],
     "relatedTo": [
@@ -882,16 +948,16 @@
         "label": "3D User Interface"
       },
       {
+        "id": "urn:ngm:class:biomedical-engineering",
+        "label": "Biomedical Engineering"
+      },
+      {
         "id": "urn:ngm:class:cognitive-load",
         "label": "Cognitive Load"
       },
       {
         "id": "urn:ngm:class:disability-rights",
         "label": "Disability Rights"
-      },
-      {
-        "id": "urn:ngm:class:internationalisation",
-        "label": "Internationalisation"
       }
     ]
   },
@@ -1407,6 +1473,10 @@
       "label": "Bio Terror"
     },
     {
+      "slug": "biomedical-device",
+      "label": "Biomedical Device"
+    },
+    {
       "slug": "cortex-agent",
       "label": "Cortex Agent"
     },
@@ -1445,6 +1515,10 @@
     {
       "slug": "mixed-reality",
       "label": "Mixed Reality"
+    },
+    {
+      "slug": "neuroprosthetic-system",
+      "label": "Neuroprosthetic System"
     },
     {
       "slug": "proprietary-large-language-models",

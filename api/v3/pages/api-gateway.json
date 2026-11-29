@@ -368,6 +368,16 @@
       "slug": "infrastructure"
     },
     {
+      "id": "urn:ngm:class:software-architecture",
+      "label": "Software Architecture",
+      "slug": "software-architecture"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -759,6 +769,10 @@
       {
         "id": "urn:ngm:class:digital-infrastructure",
         "label": "Digital Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:software-engineering",
+        "label": "Software Engineering"
       }
     ],
     "relatedTo": [
@@ -1398,6 +1412,10 @@
     {
       "slug": "cbdc-frameworks",
       "label": "CBDC Frameworks"
+    },
+    {
+      "slug": "cloud-native-component",
+      "label": "Cloud Native Component"
     },
     {
       "slug": "cortex-agent",

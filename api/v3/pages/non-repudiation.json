@@ -387,6 +387,11 @@
       "id": "urn:ngm:class:organisational-framework",
       "label": "Organisational Framework",
       "slug": "organisational-framework"
+    },
+    {
+      "id": "urn:ngm:class:governance",
+      "label": "Governance",
+      "slug": "governance"
     }
   ],
   "inheritedRelations": {
@@ -508,6 +513,14 @@
       {
         "id": "urn:ngm:class:risk-management",
         "label": "Risk Management"
+      },
+      {
+        "id": "urn:ngm:class:information-asymmetry",
+        "label": "Information Asymmetry"
+      },
+      {
+        "id": "urn:ngm:class:rule-of-law",
+        "label": "Rule of Law"
       }
     ],
     "implements": [
@@ -556,6 +569,14 @@
       {
         "id": "urn:ngm:class:application-layer",
         "label": "Application Layer"
+      },
+      {
+        "id": "urn:ngm:class:anarchy",
+        "label": "Anarchy"
+      },
+      {
+        "id": "urn:ngm:class:self-organisation",
+        "label": "Self-Organisation"
       }
     ],
     "bridgesTo": [
@@ -1079,6 +1100,10 @@
       "label": "Digital Evidence Chain of Custody"
     },
     {
+      "slug": "digital-evidence",
+      "label": "Digital Evidence"
+    },
+    {
       "slug": "digital-signature-verification",
       "label": "Digital Signature Verification"
     },
@@ -1089,6 +1114,10 @@
     {
       "slug": "meeting-recording",
       "label": "Meeting Recording"
+    },
+    {
+      "slug": "security-property",
+      "label": "Security Property"
     },
     {
       "slug": "trust-infrastructure",

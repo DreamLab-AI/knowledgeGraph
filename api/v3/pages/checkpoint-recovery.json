@@ -196,6 +196,11 @@
       "slug": "pre-trained-model"
     },
     {
+      "id": "urn:ngm:class:reliability",
+      "label": "Reliability",
+      "slug": "reliability"
+    },
+    {
       "id": "urn:ngm:class:systems-engineering",
       "label": "Systems Engineering",
       "slug": "systems-engineering"
@@ -209,6 +214,21 @@
       "id": "urn:ngm:class:model",
       "label": "Model",
       "slug": "model"
+    },
+    {
+      "id": "urn:ngm:class:sc-content-and-assets",
+      "label": "Content and Assets",
+      "slug": "sc-content-and-assets"
+    },
+    {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     }
   ],
   "inheritedRelations": {
@@ -532,7 +552,7 @@
         "label": "Linux Foundation"
       },
       {
-        "id": "urn:ngm:class:py-torch-foundation",
+        "id": "urn:ngm:class:pytorch-foundation",
         "label": "PyTorch Foundation"
       },
       {

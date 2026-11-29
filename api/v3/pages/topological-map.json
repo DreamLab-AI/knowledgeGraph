@@ -279,6 +279,11 @@
   },
   "inferredSuperClasses": [
     {
+      "id": "urn:ngm:class:cognitive-modelling",
+      "label": "Cognitive Modelling",
+      "slug": "cognitive-modelling"
+    },
+    {
       "id": "urn:ngm:class:data-management",
       "label": "Data Management",
       "slug": "data-management"
@@ -304,14 +309,39 @@
       "slug": "persistent-data-store"
     },
     {
+      "id": "urn:ngm:class:robot-navigation",
+      "label": "Robot Navigation",
+      "slug": "robot-navigation"
+    },
+    {
       "id": "urn:ngm:class:robotics",
       "label": "Robotics",
       "slug": "robotics"
     },
     {
+      "id": "urn:ngm:class:spatial-data-structure",
+      "label": "Spatial Data Structure",
+      "slug": "spatial-data-structure"
+    },
+    {
       "id": "urn:ngm:class:automation",
       "label": "Automation",
       "slug": "automation"
+    },
+    {
+      "id": "urn:ngm:class:cognitive-science",
+      "label": "Cognitive Science",
+      "slug": "cognitive-science"
+    },
+    {
+      "id": "urn:ngm:class:data-storage",
+      "label": "Data Storage",
+      "slug": "data-storage"
+    },
+    {
+      "id": "urn:ngm:class:data-structure",
+      "label": "Data Structure",
+      "slug": "data-structure"
     },
     {
       "id": "urn:ngm:class:database-management-system",
@@ -329,16 +359,6 @@
       "slug": "infrastructure"
     },
     {
-      "id": "urn:ngm:class:cat-ai-infrastructure",
-      "label": "AI Infrastructure (Artificial Intelligence)",
-      "slug": "cat-ai-infrastructure"
-    },
-    {
-      "id": "urn:ngm:class:software-engineering",
-      "label": "Software Engineering",
-      "slug": "software-engineering"
-    },
-    {
       "id": "urn:ngm:class:ai-research-area",
       "label": "AI Research Area",
       "slug": "ai-research-area"
@@ -349,6 +369,31 @@
       "slug": "artificial-intelligence"
     },
     {
+      "id": "urn:ngm:class:cat-ai-infrastructure",
+      "label": "AI Infrastructure (Artificial Intelligence)",
+      "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:interdisciplinary-science",
+      "label": "Interdisciplinary Science",
+      "slug": "interdisciplinary-science"
+    },
+    {
+      "id": "urn:ngm:class:software-engineering",
+      "label": "Software Engineering",
+      "slug": "software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:technology-infrastructure-domain-component",
+      "label": "Infrastructure Component",
+      "slug": "technology-infrastructure-domain-component"
+    },
+    {
+      "id": "urn:ngm:class:ai-infrastructure",
+      "label": "AI Infrastructure",
+      "slug": "ai-infrastructure"
+    },
+    {
       "id": "urn:ngm:class:computer-science",
       "label": "Computer Science",
       "slug": "computer-science"
@@ -357,6 +402,16 @@
       "id": "urn:ngm:class:infra-software-engineering",
       "label": "Software Engineering (Infrastructure)",
       "slug": "infra-software-engineering"
+    },
+    {
+      "id": "urn:ngm:class:digital-infrastructure",
+      "label": "Digital Infrastructure",
+      "slug": "digital-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:infra-computing-and-cloud",
+      "label": "Computing and Cloud",
+      "slug": "infra-computing-and-cloud"
     }
   ],
   "inheritedRelations": {
@@ -544,10 +599,6 @@
         "label": "Columnar Database"
       },
       {
-        "id": "urn:ngm:class:columnar-databases",
-        "label": "Columnar Databases"
-      },
-      {
         "id": "urn:ngm:class:document-store",
         "label": "Document Store"
       },
@@ -562,6 +613,10 @@
       {
         "id": "urn:ngm:class:vector-database",
         "label": "Vector Database"
+      },
+      {
+        "id": "urn:ngm:class:data-hoarding",
+        "label": "Data Hoarding"
       }
     ],
     "bridgesTo": [
@@ -706,8 +761,28 @@
         "label": "Spatial Computing"
       },
       {
+        "id": "urn:ngm:class:cognitive-science",
+        "label": "Cognitive Science"
+      },
+      {
         "id": "urn:ngm:class:database-management-system",
         "label": "Database Management System"
+      },
+      {
+        "id": "urn:ngm:class:robotics",
+        "label": "Robotics"
+      },
+      {
+        "id": "urn:ngm:class:data-centre",
+        "label": "Data Centre Infrastructure"
+      },
+      {
+        "id": "urn:ngm:class:computer-science",
+        "label": "Computer Science"
+      },
+      {
+        "id": "urn:ngm:class:digital-infrastructure",
+        "label": "Digital Infrastructure"
       }
     ],
     "relatedTo": [
@@ -991,7 +1066,20 @@
       "label": "Scene Understanding"
     }
   ],
-  "backlinks": [],
+  "backlinks": [
+    {
+      "slug": "cognitive-map",
+      "label": "Cognitive Map"
+    },
+    {
+      "slug": "mobile-robot-navigation",
+      "label": "Mobile Robot Navigation"
+    },
+    {
+      "slug": "spatial-representation",
+      "label": "Spatial Representation"
+    }
+  ],
   "reviewBinding": {
     "current": 0,
     "stale": 0,

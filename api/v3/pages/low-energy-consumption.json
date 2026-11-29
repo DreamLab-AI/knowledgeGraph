@@ -98,14 +98,9 @@
       "slug": "blockchain"
     },
     {
-      "id": "urn:ngm:class:blockchainperformance",
-      "label": "BlockchainPerformance",
-      "slug": "blockchainperformance"
-    },
-    {
-      "id": "urn:ngm:class:environmentalimpact",
-      "label": "EnvironmentalImpact",
-      "slug": "environmentalimpact"
+      "id": "urn:ngm:class:environmental-impact-metric",
+      "label": "Environmental Impact Metric",
+      "slug": "environmental-impact-metric"
     },
     {
       "id": "urn:ngm:class:sustainability",
@@ -118,14 +113,29 @@
       "slug": "governance"
     },
     {
+      "id": "urn:ngm:class:sc-governance-and-safety",
+      "label": "Governance and Safety",
+      "slug": "sc-governance-and-safety"
+    },
+    {
       "id": "urn:ngm:class:infra-legal-and-regulatory",
       "label": "Legal and Regulatory",
       "slug": "infra-legal-and-regulatory"
     },
     {
+      "id": "urn:ngm:class:spatial-computing",
+      "label": "Spatial Computing",
+      "slug": "spatial-computing"
+    },
+    {
       "id": "urn:ngm:class:cat-ai-infrastructure",
       "label": "AI Infrastructure (Artificial Intelligence)",
       "slug": "cat-ai-infrastructure"
+    },
+    {
+      "id": "urn:ngm:class:human-computer-interaction",
+      "label": "Human Computer Interaction",
+      "slug": "human-computer-interaction"
     },
     {
       "id": "urn:ngm:class:infrastructure",
@@ -204,12 +214,12 @@
         "label": "Peer-to-Peer Network"
       },
       {
-        "id": "urn:ngm:class:carbon-footprint-measurement",
-        "label": "Carbon Footprint Measurement"
+        "id": "urn:ngm:class:carbon-calculator",
+        "label": "Carbon Calculator"
       },
       {
-        "id": "urn:ngm:class:esg-reporting",
-        "label": "ESG Reporting"
+        "id": "urn:ngm:class:data-collection",
+        "label": "Data Collection System"
       }
     ],
     "enables": [
@@ -256,10 +266,6 @@
         "label": "Energy Source"
       },
       {
-        "id": "urn:ngm:class:energysource",
-        "label": "EnergySource"
-      },
-      {
         "id": "urn:ngm:class:mining-hardware",
         "label": "Mining Hardware"
       },
@@ -268,16 +274,20 @@
         "label": "NetworkSize"
       },
       {
-        "id": "urn:ngm:class:energy-efficiency",
-        "label": "Energy Efficiency"
+        "id": "urn:ngm:class:benchmark-standard",
+        "label": "Benchmark Standard"
       },
       {
-        "id": "urn:ngm:class:regulatory-compliance",
-        "label": "Regulatory Compliance"
+        "id": "urn:ngm:class:emissions-database",
+        "label": "Emissions Database"
       },
       {
-        "id": "urn:ngm:class:supply-chain-transparency",
-        "label": "Supply Chain Transparency"
+        "id": "urn:ngm:class:energy-metering",
+        "label": "Energy Metering"
+      },
+      {
+        "id": "urn:ngm:class:resource-tracking",
+        "label": "Resource Tracking"
       }
     ],
     "contrastsWith": [
@@ -396,6 +406,14 @@
         "label": "Net Zero"
       },
       {
+        "id": "urn:ngm:class:ai-ethics",
+        "label": "AI Ethics"
+      },
+      {
+        "id": "urn:ngm:class:explainable-ai",
+        "label": "Explainable AI"
+      },
+      {
         "id": "urn:ngm:class:fault-tolerance",
         "label": "Fault Tolerance"
       },
@@ -440,6 +458,20 @@
       {
         "id": "urn:ngm:class:oecd-ai-principles",
         "label": "OECD Principles on AI"
+      }
+    ],
+    "partOf": [
+      {
+        "id": "urn:ngm:class:esg-reporting",
+        "label": "ESG Reporting System"
+      },
+      {
+        "id": "urn:ngm:class:green-computing-initiative",
+        "label": "Green Computing Initiative"
+      },
+      {
+        "id": "urn:ngm:class:sustainability-framework",
+        "label": "Sustainability Framework"
       }
     ],
     "relatedTo": [

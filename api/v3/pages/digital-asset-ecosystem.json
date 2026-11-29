@@ -62,8 +62,8 @@
         "label": "Wallet Infrastructure"
       },
       {
-        "id": "urn:ngm:class:exchange-platforms",
-        "label": "Exchange Platforms"
+        "id": "urn:ngm:class:exchange-platform",
+        "label": "Exchange Platform"
       }
     ],
     "enables": [
@@ -442,8 +442,8 @@
   },
   "wikilinks": [
     {
-      "slug": "exchange-platforms",
-      "label": "Exchange Platforms"
+      "slug": "exchange-platform",
+      "label": "Exchange Platform"
     },
     {
       "slug": "wallet-infrastructure",
